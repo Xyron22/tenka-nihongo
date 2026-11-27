@@ -301,6 +301,34 @@ const rows=[
   "extraExampleReading": "どの へや を つかう か、あした みんな で きめましょう。",
   "extraExampleMeaning": "Besok mari kita putuskan bersama ruangan mana yang akan dipakai.",
   "note": "Pakai Nを決める untuk tindakan memilih atau menetapkan. Dalam 日を六月十日に決める, を menandai hal yang ditentukan dan に menandai hasil pilihan. Untuk mengabarkan hasil saja, gunakan 日が決まった."
+},
+{
+  "id": "n4-v-40",
+  "term": "集まる",
+  "reading": "あつまる",
+  "meaning": "berkumpul atau terkumpul",
+  "category": "Kegiatan bersama",
+  "example": "朝八時に、学生が駅の前に集まりました。",
+  "exampleReading": "あさ はちじ に、がくせい が えき の まえ に あつまりました。",
+  "exampleMeaning": "Pukul delapan pagi, para siswa berkumpul di depan stasiun.",
+  "extraExample": "お祭りの写真がたくさん集まりました。",
+  "extraExampleReading": "おまつり の しゃしん が たくさん あつまりました。",
+  "extraExampleMeaning": "Banyak foto festival sudah terkumpul.",
+  "note": "Gunakan が untuk orang atau benda yang berkumpul: 学生が集まる. に menunjukkan tempat berkumpul. Kalimat ini tidak menyebut siapa yang mengumpulkan mereka."
+},
+{
+  "id": "n4-v-41",
+  "term": "集める",
+  "reading": "あつめる",
+  "meaning": "mengumpulkan orang atau benda",
+  "category": "Kegiatan bersama",
+  "example": "先生は駅の前に学生を集めました。",
+  "exampleReading": "せんせい は えき の まえ に がくせい を あつめました。",
+  "exampleMeaning": "Guru mengumpulkan para siswa di depan stasiun.",
+  "extraExample": "クラスの新聞を作るために、お祭りの写真を集めています。",
+  "extraExampleReading": "くらす の しんぶん を つくる ため に、おまつり の しゃしん を あつめて います。",
+  "extraExampleMeaning": "Untuk membuat koran kelas, kami sedang mengumpulkan foto-foto festival.",
+  "note": "Gunakan を untuk yang dikumpulkan: 写真を集める. Pelakunya boleh tidak disebut jika sudah jelas. Kalau yang ingin dikabarkan adalah hasilnya, gunakan 写真が集まった."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

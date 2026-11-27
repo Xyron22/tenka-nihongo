@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-11-27",
+  "checked": "2026-11-28",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "39 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "41 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -824,6 +824,56 @@
           "level": "N4",
           "topic": "決める",
           "url": "https://www.e-japanese.jp/n4.pdf"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-40",
+      "term": "集まる",
+      "role": "introduced",
+      "scope": "People gather or items accumulate; the people/items are the subject.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "集まる",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "集る (atsumaru)",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-41",
+      "term": "集める",
+      "role": "introduced",
+      "scope": "A person gathers others or collects objects; what is gathered is the object.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "集める",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "集める",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
         }
       ],
       "practice": [
