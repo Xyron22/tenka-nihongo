@@ -1,9 +1,9 @@
 {
-  "status": "OPEN",
+  "status": "RECONCILED_CAPTURED_SCOPE",
   "checked": "2026-11-27",
   "officialJlptInventory": false,
   "fullReferenceInventoryCaptured": true,
-  "fullReferenceReconciliation": false,
+  "fullReferenceReconciliation": true,
   "snapshotPolicy": "185 Bunpro rows and 132 JLPT Sensei rows were observed in the linked publisher inventories. These are source snapshot counts, include overlapping constructions/lexical items, and are neither unique lesson counts nor official JLPT totals. Short topic names are factual mappings; explanations, examples and quizzes in TENKA are original.",
   "sources": [
     {
@@ -1251,9 +1251,11 @@
         "snapshotLine": 434
       },
       "scope": "The named introductory construction or lexical sense; broader uses are not inferred from a matching string.",
-      "disposition": "pending_lexical",
-      "lessons": [],
-      "reason": "Requires meaning-specific N4 vocabulary/examples and practice; a matching word alone is insufficient."
+      "disposition": "covered_n4",
+      "lessons": [
+        "n4-v-26"
+      ],
+      "reason": "All four noun-modifying demonstratives are taught across two original contexts, distinct from degree-marking そんなに."
     },
     {
       "id": "bp-n4-L436",
@@ -1430,9 +1432,11 @@
         "snapshotLine": 456
       },
       "scope": "The named introductory construction or lexical sense; broader uses are not inferred from a matching string.",
-      "disposition": "pending_lexical",
-      "lessons": [],
-      "reason": "Requires meaning-specific N4 vocabulary/examples and practice; a matching word alone is insufficient."
+      "disposition": "covered_n4",
+      "lessons": [
+        "n4-v-27"
+      ],
+      "reason": "Fixed emphatic compounds are taught with sound-shape caution; the prefix is not presented as freely productive."
     },
     {
       "id": "bp-n4-L458",
@@ -2043,9 +2047,11 @@
         "snapshotLine": 538
       },
       "scope": "The named introductory construction or lexical sense; broader uses are not inferred from a matching string.",
-      "disposition": "pending_lexical",
-      "lessons": [],
-      "reason": "Requires meaning-specific N4 vocabulary/examples and practice; a matching word alone is insufficient."
+      "disposition": "covered_n4",
+      "lessons": [
+        "n4-v-28"
+      ],
+      "reason": "Particle combinations for addition and other alternatives extend the real N5 ほか card without recounting its headword."
     },
     {
       "id": "bp-n4-L540",
@@ -2509,9 +2515,11 @@
         "snapshotLine": 598
       },
       "scope": "The named introductory construction or lexical sense; broader uses are not inferred from a matching string.",
-      "disposition": "pending_lexical",
-      "lessons": [],
-      "reason": "Requires meaning-specific N4 vocabulary/examples and practice; a matching word alone is insufficient."
+      "disposition": "covered_n4",
+      "lessons": [
+        "n4-v-29"
+      ],
+      "reason": "Change suffix is taught in a transitive automation context and an ongoing internationalization context, without claiming free attachment."
     },
     {
       "id": "bp-n4-L600",
@@ -2627,9 +2635,11 @@
         "snapshotLine": 615
       },
       "scope": "The named introductory construction or lexical sense; broader uses are not inferred from a matching string.",
-      "disposition": "pending_lexical",
-      "lessons": [],
-      "reason": "Requires meaning-specific N4 vocabulary/examples and practice; a matching word alone is insufficient."
+      "disposition": "covered_n4",
+      "lessons": [
+        "n4-v-30"
+      ],
+      "reason": "Style suffix is taught with の/に functions and explicitly separated from wind 風（かぜ）."
     },
     {
       "id": "bp-n4-L617",
@@ -3956,9 +3966,11 @@
         "ordinal": 76
       },
       "scope": "The named introductory construction or lexical sense; broader uses are not inferred from a matching string.",
-      "disposition": "pending_lexical",
-      "lessons": [],
-      "reason": "Requires meaning-specific N4 vocabulary/examples and practice; a matching word alone is insufficient."
+      "disposition": "covered_n4",
+      "lessons": [
+        "n4-v-31"
+      ],
+      "reason": "Expectation/reputation and さすがのNも limitation are taught; JLPT Sensei N4 versus Bunpro N2 placement is retained."
     },
     {
       "id": "js-n4-077",
@@ -4807,5 +4819,6 @@
       ],
       "reason": "Mapped to an authored rich N4 lesson with contextual practice; application/session closure is tracked separately."
     }
-  ]
+  ],
+  "reconciliationBoundary": "Every row in the captured Bunpro N4 grammar-library section and four-page JLPT Sensei N4 grammar list has an explicit disposition and real teaching evidence or prerequisite. This is not a full N4 vocabulary inventory, an official JLPT list or N4 closure."
 }

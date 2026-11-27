@@ -259,3 +259,11 @@ Five original cards (n4-v-15 through n4-v-19) distinguish natural perception, wr
 - Resolve six captured publisher rows with actual card/practice evidence; six remain. This closes neither full N4 vocabulary reconciliation nor N4. Require local syntax/full regressions, every-card wrong/timeout/correct flows, five-width N4/N5/Kaigo browser audits, persisted current reports and final-head CI. N5 CLOSED; N4/N3 OPEN; PR #16 draft; no production deployment.
 
 Stage 10A-21 content checkpoint: `7499bdb0132249d40d0a217805902796111167ef`; CI [45925505232](https://github.com/Xyron22/tenka-nihongo/actions/runs/45925505232) passed syntax/full regressions, every installed N4 grammar and vocabulary target's wrong/timeout/correct flows, and N4/N5/Kaigo browser audits at 320/390/720/1280/1440 px. Runner reports verify 149 N4 grammar lessons and 25 vocabulary cards with 60/60/73 current source hashes. Production configuration, upload and deployment were skipped. Persist runner-produced reports in a final evidence checkpoint without changing runtime inputs; require final-head CI before accepting Stage 10A-21.
+
+
+## Stage 10A-22 — Demonstrative kinds, fixed prefixes, alternatives, transformation, style and expectation
+
+- Add six original cards: こんな・そんな・あんな・どんな, fixed 真（ま・まっ・まん）～ compounds, ほかに（も）・ほかには, ～化する, ～風 and さすが. Each card has two Japanese/kana/Indonesian contexts, usage boundaries and contrast. Preserve the N5 ほか prerequisite without recounting its headword.
+- Retain publisher disagreement for さすが: JLPT Sensei places it at N4 while Bunpro places its dedicated item at N2. TENKA teaches only the introductory expectation/reputation and さすがのNも scope; this does not expand the N2 curriculum.
+- Every one of the 317 rows in the captured Bunpro/JLPT Sensei grammar inventories now has a reviewed disposition backed by actual teaching or prerequisite evidence. Call this reconciled only within the captured scope. It is not an official JLPT inventory, full vocabulary coverage or N4 closure. Independent vocabulary/Kanji inventory capture, reading/listening and mature exam audits remain OPEN.
+- Require syntax/full regressions, all-target wrong/timeout/correct lexical flows, five-width N4/N5/Kaigo browser audits, current persisted reports and final-head CI. N5 CLOSED; N4/N3 OPEN; PR #16 draft; no merge or production deployment.

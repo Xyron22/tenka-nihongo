@@ -26,4 +26,5 @@ for(const s of inventory.sources)assert.equal(inventory.records.filter(r=>r.sour
 for(const e of coverage.entries.filter(e=>e.role==='introduced'))assert(inventory.records.some(r=>r.lessons.includes(e.lessonId)),e.lessonId+': source reconciliation evidence required');
 const unresolved=inventory.records.filter(r=>r.disposition==='partial'||r.disposition.startsWith('pending_'));
 if(unresolved.length){assert.equal(inventory.status,'OPEN');assert.equal(inventory.fullReferenceReconciliation,false);assert.equal(coverage.fullReferenceReconciliation,false);}
+else{assert.equal(inventory.status,'RECONCILED_CAPTURED_SCOPE');assert.equal(inventory.fullReferenceReconciliation,true);assert.equal(coverage.fullReferenceReconciliation,true);}
 console.log('N4 full source snapshot: '+inventory.records.length+' publisher rows; '+unresolved.length+' unresolved rows across overlapping inventories; no official count or closure inferred.');

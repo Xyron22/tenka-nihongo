@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
   "checked": "2026-11-05",
-  "scope": "149 installed N4 grammar lessons plus lexical application batches; 6 captured publisher rows and the full N4 curriculum remain OPEN",
+  "scope": "149 installed N4 grammar lessons plus lexical applications; all 317 rows in the two captured publisher grammar inventories are reconciled within their recorded scope. The full N4 curriculum and independent vocabulary/Kanji inventories remain OPEN.",
   "officialJlptInventory": false,
-  "fullReferenceReconciliation": false,
+  "fullReferenceReconciliation": true,
   "references": [
     {
       "id": "bunpro",

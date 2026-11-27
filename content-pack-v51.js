@@ -179,6 +179,42 @@ const rows=[
     example:'自転車で駅へ行く人は少なくありません。',exampleReading:'じてんしゃ で えき へ いく ひと は すくなく ありません。',exampleMeaning:'Orang yang pergi ke stasiun dengan sepeda tidak sedikit.',
     extraExample:'この仕事に興味を持つ学生も少なくないです。',extraExampleReading:'この しごと に きょうみ を もつ がくせい も すくなくない です。',extraExampleMeaning:'Cukup banyak pelajar yang tertarik pada pekerjaan ini.',
     note:'少なくない secara harfiah menegasikan 少ない dan menyampaikan jumlah yang cukup banyak. Bentuk ini tidak memberi angka pasti dan dapat terdengar lebih tidak langsung daripada 多い. 少しも～ない justru menekankan ketiadaan; keduanya tidak boleh dipertukarkan.'
+  },
+  {
+    id:'n4-v-26',term:'こんな・そんな・あんな・どんな',reading:'こんな・そんな・あんな・どんな',meaning:'jenis seperti ini/itu / jenis apa',category:'Penunjuk dan jenis',
+    example:'私はこんな軽いかばんを探しています。妹はそんなかばんが好きです。',exampleReading:'わたし は こんな かるい かばん を さがして います。いもうと は そんな かばん が すき です。',exampleMeaning:'Saya sedang mencari tas ringan seperti ini. Adik perempuan saya menyukai tas semacam itu.',
+    extraExample:'あんな遠い店まで行くなら、どんな靴を買いたいですか。',extraExampleReading:'あんな とおい みせ まで いく なら、どんな くつ を かいたい です か。',extraExampleMeaning:'Kalau pergi sampai ke toko sejauh itu, sepatu jenis apa yang ingin Anda beli?',
+    note:'Keempat bentuk ini langsung menerangkan nomina. こんな mengarah pada jenis yang dekat dengan pembicara, そんな pada hal yang terkait lawan bicara atau baru disebut, あんな pada yang jauh dari keduanya, dan どんな menanyakan jenis. Bedakan そんなかばん (tas seperti itu) dari そんなに重い (seberat itu), yang menerangkan derajat.'
+  },
+  {
+    id:'n4-v-27',term:'真（ま・まっ・まん）～',reading:'ま・まっ・まん～',meaning:'sepenuhnya / tepat di ... (dalam gabungan tetap)',category:'Jumlah dan derajat',
+    example:'朝起きたら、庭が雪で真っ白でした。',exampleReading:'あさ おきたら、にわ が ゆき で まっしろ でした。',exampleMeaning:'Ketika bangun pagi, halaman sepenuhnya putih karena salju.',
+    extraExample:'机を部屋の真ん中に置きました。',extraExampleReading:'つくえ を へや の まんなか に おきました。',extraExampleMeaning:'Saya meletakkan meja tepat di tengah kamar.',
+    note:'真 menguatkan arti dalam gabungan tetap seperti 真っ白 dan 真ん中. Bentuk bunyinya mengikuti kata yang sudah lazim: ま・まっ・まん tidak dipilih bebas. Jangan menambahkan 真っ ke semua warna atau posisi tanpa memastikan katanya memang digunakan.'
+  },
+  {
+    id:'n4-v-28',term:'ほかに（も）・ほかには',reading:'ほかに（も）・ほかには',meaning:'selain itu / yang lain / selain ...',category:'Hubungan informasi',
+    example:'牛乳のほかに、卵も買ってください。',exampleReading:'ぎゅうにゅう の ほか に、たまご も かって ください。',exampleMeaning:'Selain susu, tolong beli telur juga.',
+    extraExample:'質問はほかにはありませんか。',extraExampleReading:'しつもん は ほか には ありません か。',extraExampleMeaning:'Apakah tidak ada pertanyaan lain?',
+    note:'Nのほかに menambahkan hal di luar N; も dapat menegaskan bahwa hal lain juga termasuk. ほかには sering menyoroti apakah masih ada alternatif lain. N5 ほかの langsung menerangkan nomina, misalnya ほかの本; kartu ini melatih gabungan partikel dan fokusnya.'
+  },
+  {
+    id:'n4-v-29',term:'～化する',reading:'～かする',meaning:'mengubah atau menjadi ... / proses ...isasi',category:'Perubahan dan gaya',
+    example:'来月から、受付を自動化する予定です。',exampleReading:'らいげつ から、うけつけ を じどうか する よてい です。',exampleMeaning:'Mulai bulan depan, bagian penerimaan direncanakan akan diotomatisasi.',
+    extraExample:'この町は少しずつ国際化しています。',extraExampleReading:'この まち は すこし ずつ こくさいか して います。',extraExampleMeaning:'Kota ini sedikit demi sedikit menjadi semakin internasional.',
+    note:'化 membentuk kata yang menyatakan perubahan keadaan; 化する dapat bersifat transitif seperti 受付を自動化する atau menggambarkan perubahan seperti 町が国際化する. Pola ini umum pada gabungan kanji dan kata serapan tertentu, tetapi bukan akhiran yang dapat ditempelkan bebas ke setiap nomina.'
+  },
+  {
+    id:'n4-v-30',term:'～風',reading:'～ふう',meaning:'bergaya / ala ...',category:'Perubahan dan gaya',
+    example:'この部屋は日本風に作られています。',exampleReading:'この へや は にほんふう に つくられて います。',exampleMeaning:'Kamar ini dibuat dengan gaya Jepang.',
+    extraExample:'母はインドネシア風の焼き飯を作りました。',extraExampleReading:'はは は インドネシアふう の やきめし を つくりました。',extraExampleMeaning:'Ibu membuat nasi goreng ala Indonesia.',
+    note:'N風 menyatakan gaya atau corak yang menyerupai N. N風の menerangkan nomina, sedangkan N風に dapat menerangkan cara atau hasil. Bacaan ふう pada akhiran ini berbeda dari 風（かぜ） yang berarti angin; kesamaan kanji tidak membuat maknanya sama.'
+  },
+  {
+    id:'n4-v-31',term:'さすが',reading:'さすが',meaning:'sesuai dugaan atau reputasi / bahkan ... pun',category:'Hasil dan harapan',
+    example:'さすが田中さん、難しい問題もすぐに解けました。',exampleReading:'さすが たなかさん、むずかしい もんだい も すぐ に とけました。',exampleMeaning:'Sesuai dugaan dari Tanaka, soal sulit pun langsung dapat diselesaikannya.',
+    extraExample:'さすがの先生も、この質問には答えられませんでした。',extraExampleReading:'さすが の せんせい も、この しつもん には こたえられません でした。',extraExampleMeaning:'Bahkan guru sehebat itu pun tidak dapat menjawab pertanyaan ini.',
+    note:'さすが dapat menyatakan bahwa hasil cocok dengan reputasi atau harapan, sering dengan rasa kagum. Bentuk さすがのNも menyoroti bahwa bahkan orang atau hal yang biasanya andal memiliki batas. きっと adalah keyakinan sebelum hasil diketahui; さすが menilai kecocokan dengan harapan atau reputasi dalam konteks.'
   }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

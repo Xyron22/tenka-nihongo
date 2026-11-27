@@ -20,7 +20,7 @@ for(const c of byId.values()){
 }
 assert.equal(coverage.status,'OPEN');assert.equal(coverage.officialJlptInventory,false);assert.equal(coverage.fullReferenceReconciliation,false);
 assert.equal(new Set(coverage.entries.map(e=>e.cardId)).size,byId.size);
-for(const e of coverage.entries){assert(byId.has(e.cardId)&&e.scope&&e.practice.length);assert(e.referenceMatches.some(r=>r.level==='N4'&&/^https:\/\//.test(r.url)));if(e.role==='application-extension'){assert.equal(e.countAsNewN4Word,false);assert(D.jlpt.N5.vocab.some(c=>c.id===e.canonicalCardId&&c.term===e.term),'real prerequisite');}}
+for(const e of coverage.entries){assert(byId.has(e.cardId)&&e.scope&&e.practice.length);assert(e.referenceMatches.some(r=>r.level==='N4'&&/^https:\/\//.test(r.url)));if(e.role==='application-extension'){assert.equal(e.countAsNewN4Word,false);assert(D.jlpt.N5.vocab.some(c=>c.id===e.canonicalCardId&&c.term===(e.canonicalTerm||e.term)),'real prerequisite');}}
 const outward=coverage.entries.find(e=>e.cardId==='n4-v-14');assert(outward.referenceMatches.some(r=>r.source==='bunpro'&&r.level==='N2'),'retain the publisher level disagreement, not fabricated N4 lexical support');
 const byTerm=t=>D.jlpt.N4.vocab.find(c=>c.term===t);
 assert(!policy.allowed(byTerm('とうとう'),byTerm('やっと'))&&!policy.allowed(byTerm('やっと'),byTerm('とうとう')),'overlapping eventual outcomes cannot compete');
@@ -29,6 +29,12 @@ assert(!policy.allowed(byTerm('少しも～ない'),byTerm('少なくない'))&&
 assert(byTerm('～代').example.includes('七十代')&&byTerm('～代').extraExample.includes('九十年代'),'age decade and chronological decade are both contextualized');
 assert(byTerm('ほとんど').example&&!byTerm('ほとんど').example.includes('ありません')&&byTerm('ほとんど').extraExample.includes('ありません'),'positive and negative almost-all senses');
 assert(byTerm('ずっと').note.includes('perbandingan')&&byTerm('ずっと').note.includes('di luar sasaran'),'continuous-time scope explicitly excludes the comparison sense');
+assert(['こんな','そんな','あんな','どんな'].every(x=>(byTerm('こんな・そんな・あんな・どんな').example+byTerm('こんな・そんな・あんな・どんな').extraExample).includes(x)),'all four noun-modifying demonstratives reach examples');
+assert(byTerm('真（ま・まっ・まん）～').example.includes('真っ白')&&byTerm('真（ま・まっ・まん）～').extraExample.includes('真ん中'),'fixed emphatic forms are contextualized');
+assert(byTerm('ほかに（も）・ほかには').example.includes('のほかに')&&byTerm('ほかに（も）・ほかには').extraExample.includes('ほかには'),'addition and other-alternative focus');
+assert(byTerm('～化する').example.includes('を自動化')&&byTerm('～化する').extraExample.includes('国際化'),'transitive and changing-state contexts');
+assert(byTerm('～風').note.includes('かぜ')&&byTerm('～風').example.includes('日本風'),'style suffix cannot be confused with wind');
+assert(byTerm('さすが').extraExample.includes('さすがの先生も'),'expected excellence and even-that-person scope');
 assert.equal(byTerm('だいたい').example.includes('十五分'),true,'actual numeric-approximation context');
 assert(byTerm('また').example.includes('また、公園'),'actual additive connection, not only repetition');
 assert(byTerm('取り出す').example.includes('から')&&byTerm('取り出す').extraExample.includes('から'),'outward contexts');

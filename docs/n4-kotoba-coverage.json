@@ -3,7 +3,7 @@
   "checked": "2026-11-27",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "25 installed vocabulary cards, including legacy cards and reviewed sense/application cards. Full independent vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "31 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -501,6 +501,129 @@
           "level": "N4",
           "topic": "少なくない",
           "url": "https://bunpro.jp/ja/grammar_points/%E3%81%99%E3%81%8F%E3%81%AA%E3%81%8F%E3%81%AA%E3%81%84"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-26",
+      "term": "こんな・そんな・あんな・どんな",
+      "role": "introduced",
+      "scope": "All four noun-modifying demonstratives are taught across two original contexts, distinct from degree-marking そんなに.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "そんな・こんな・あんな・どんな",
+          "url": "https://bunpro.jp/grammar_points/%E3%81%9D%E3%82%93%E3%81%AA-%E3%81%93%E3%82%93%E3%81%AA-%E3%81%82%E3%82%93%E3%81%AA-%E3%81%A9%E3%82%93%E3%81%AA"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-27",
+      "term": "真（ま・まっ・まん）～",
+      "role": "introduced",
+      "scope": "Fixed emphatic compounds are taught with sound-shape caution; the prefix is not presented as freely productive.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "真(っ)",
+          "url": "https://bunpro.jp/ja/grammar_points/%E7%9C%9F%28%E3%81%A3%29"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-28",
+      "term": "ほかに（も）・ほかには",
+      "role": "application-extension",
+      "canonicalCardId": "n5-v-21-location-016",
+      "canonicalTerm": "ほか",
+      "countAsNewN4Word": false,
+      "scope": "Particle combinations for addition and other alternatives extend the real N5 ほか card without recounting its headword.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "ほかに(も)・ほか(に)は",
+          "url": "https://bunpro.jp/grammar_points/%E3%81%BB%E3%81%8B%E3%81%AB%E3%82%82-%E3%81%BB%E3%81%8B%E3%81%AB%E3%81%AF"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-29",
+      "term": "～化する",
+      "role": "introduced",
+      "scope": "Change suffix is taught in a transitive automation context and an ongoing internationalization context, without claiming free attachment.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "化する",
+          "url": "https://bunpro.jp/grammar_points/635"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-30",
+      "term": "～風",
+      "role": "introduced",
+      "scope": "Style suffix is taught with の/に functions and explicitly separated from wind 風（かぜ）.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "風（ふう）",
+          "url": "https://bunpro.jp/grammar_points/%E9%A2%A8"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-31",
+      "term": "さすが",
+      "role": "introduced",
+      "scope": "Expectation/reputation and さすがのNも limitation are taught; JLPT Sensei N4 versus Bunpro N2 placement is retained.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "さすが",
+          "url": "https://jlptsensei.com/learn-japanese-grammar/%E3%81%95%E3%81%99%E3%81%8C%E3%81%AB-sasuga-ni-meaning/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N2",
+          "topic": "さすが",
+          "url": "https://bunpro.jp/ja/grammar_points/%E3%81%95%E3%81%99%E3%81%8C"
         }
       ],
       "practice": [
