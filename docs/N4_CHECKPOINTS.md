@@ -285,3 +285,5 @@ New cards n4-v-34/35 contrast 学校に入学する (enrollment, not entering a 
 ## Stage 10A-25 — Changing transport and naming vehicles
 
 New cards n4-v-36/37 teach transferring from A to B versus simply boarding, and a vehicle versus its boarding point. Two original contexts each enter the existing written/listening practice and flashcards. JapaneseTest4You lists the headwords consecutively; Japanese Compass independently lists both in its N4 travel section. The vocabulary ledger records both references per sense. Neither headword nor reading duplicated an installed N5/N4 card. N5 remains CLOSED; independent N4 vocabulary reconciliation remains OPEN.
+
+[Content CI 46006172869](https://github.com/Xyron22/tenka-nihongo/actions/runs/46006172869) passed on `5ee4385`. Syntax and full regressions passed; 108 written/listening sessions reached all 37 vocabulary cards across correct, wrong and timeout paths. N4/N5/Kaigo reports at 320/390/720/1280/1440 px had no errors and matched source hashes. Deployment skipped.
