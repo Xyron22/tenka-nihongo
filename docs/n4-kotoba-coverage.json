@@ -3,7 +3,7 @@
   "checked": "2026-11-27",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "31 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "33 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -631,11 +631,60 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-32",
+      "term": "予習",
+      "role": "introduced",
+      "scope": "Study new material ahead of instruction, not preparing equipment.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "予習",
+          "url": "https://jlptsensei.com/learn-japanese-vocabulary/%E4%BA%88%E7%BF%92-yoshuu-preparation-for-a-lesson/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "予習",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-33",
+      "term": "復習",
+      "role": "introduced",
+      "scope": "Revisit taught material, even before the next class.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "復習",
+          "url": "https://jlptsensei.com/learn-japanese-vocabulary/%E5%BE%A9%E7%BF%92-fukushuu-review/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "復習",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
     "Capture and reconcile full independent N4 vocabulary inventories and actual N5 overlaps.",
-    "Resolve remaining lexical rows in n4-grammar-reference-audit.json without treating word-string matches as scope coverage.",
     "Expand contextual comprehension, Kanji/Bushu and reading/listening objectives before N4 closure."
   ]
 }

@@ -269,3 +269,7 @@ Stage 10A-21 content checkpoint: `7499bdb0132249d40d0a217805902796111167ef`; CI 
 - Require syntax/full regressions, all-target wrong/timeout/correct lexical flows, five-width N4/N5/Kaigo browser audits, current persisted reports and final-head CI. N5 CLOSED; N4/N3 OPEN; PR #16 draft; no merge or production deployment.
 
 Stage 10A-22 acceptance: [CI 45927499914](https://github.com/Xyron22/tenka-nihongo/actions/runs/45927499914) passed on content commit `8f87f8f8394e151188b82d0769c8cc664644ad51`. All 31 vocabulary cards were reached across 60 written/listening sessions. Browser reports for N4, N5 and Kaigo passed at five widths (320–1440 px); all 73 distinct source hashes matched this commit. Deployment was skipped. Next: independent N4 vocabulary inventories and sense-by-sense comparison with existing lessons.
+
+## Stage 10A-23 — Preparing a lesson versus reviewing it
+
+Two independent vocabulary references (JLPT Sensei and JapaneseTest4You, linked per sense in the Kotoba ledger) list 予習 and 復習 at N4. Neither was an installed N5 or N4 headword. New IDs n4-v-32/33 teach the distinction with two original contexts each: studying before class can still be 復習 when the material was already taught. Both enter flashcards and written/listening practice. No progress IDs were reassigned. This is a two-sense comparison; full inventory reconciliation remains open.
