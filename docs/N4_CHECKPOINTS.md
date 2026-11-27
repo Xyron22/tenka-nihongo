@@ -281,3 +281,7 @@ Validation: [content CI 45966253469](https://github.com/Xyron22/tenka-nihongo/ac
 New cards n4-v-34/35 contrast 学校に入学する (enrollment, not entering a building) with 学校を卒業する (graduating, not passing an individual exam). Two original Japanese/kana/Indonesian examples per card feed the existing flashcard and contextual practice flows. Both headwords were absent from installed N5/N4 vocabulary before this batch. The ledger links both publisher mappings for each sense. These scoped comparisons do not close the independent inventory review or N4.
 
 [Content CI 45977014338](https://github.com/Xyron22/tenka-nihongo/actions/runs/45977014338) passed at `1bdcde4`. Local syntax and regressions passed; all 35 vocabulary cards were reached in 81 written/listening sessions across correct, wrong and timeout paths. Runner browser reports verified N4/N5/Kaigo at 320/390/720/1280/1440 px with zero errors; source hashes matched. Deployment skipped.
+
+## Stage 10A-25 — Changing transport and naming vehicles
+
+New cards n4-v-36/37 teach transferring from A to B versus simply boarding, and a vehicle versus its boarding point. Two original contexts each enter the existing written/listening practice and flashcards. JapaneseTest4You lists the headwords consecutively; Japanese Compass independently lists both in its N4 travel section. The vocabulary ledger records both references per sense. Neither headword nor reading duplicated an installed N5/N4 card. N5 remains CLOSED; independent N4 vocabulary reconciliation remains OPEN.

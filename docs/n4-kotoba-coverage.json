@@ -3,7 +3,7 @@
   "checked": "2026-11-27",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "35 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "37 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -724,6 +724,56 @@
           "level": "N4",
           "topic": "卒業",
           "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E5%8D%92%E6%A5%AD-sotsugyou/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-36",
+      "term": "乗り換える",
+      "role": "introduced",
+      "scope": "Transferring between services during a journey, distinct from simply boarding.",
+      "referenceMatches": [
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "乗り換える",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "japanesecompass",
+          "level": "N4",
+          "topic": "乗り換える",
+          "url": "https://japanesecompass.com/learn/vocabulary/n4/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-37",
+      "term": "乗り物",
+      "role": "introduced",
+      "scope": "Vehicle as a category; distinguished from the boarding location.",
+      "referenceMatches": [
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "乗り物",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "japanesecompass",
+          "level": "N4",
+          "topic": "乗り物",
+          "url": "https://japanesecompass.com/learn/vocabulary/n4/"
         }
       ],
       "practice": [

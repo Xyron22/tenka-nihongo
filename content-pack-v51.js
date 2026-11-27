@@ -245,6 +245,34 @@ const rows=[
   "extraExampleReading": "そつぎょう して から も、まいつき くらす の ともだち に あって います。",
   "extraExampleMeaning": "Setelah lulus pun saya masih bertemu teman sekelas setiap bulan.",
   "note": "Nama sekolah biasanya diikuti を: 高校を卒業する. Lulus dari sekolah berbeda dengan lulus satu ujian, yang disebut 試験に合格する."
+},
+{
+  "id": "n4-v-36",
+  "term": "乗り換える",
+  "reading": "のりかえる",
+  "meaning": "berganti kendaraan dalam perjalanan",
+  "category": "Perjalanan",
+  "example": "駅で電車からバスに乗り換えました。",
+  "exampleReading": "えき で でんしゃ から ばす に のりかえました。",
+  "exampleMeaning": "Di stasiun saya turun dari kereta lalu melanjutkan perjalanan dengan bus.",
+  "extraExample": "この電車なら、乗り換えないで空港まで行けます。",
+  "extraExampleReading": "この でんしゃ なら、のりかえないで くうこう まで いけます。",
+  "extraExampleMeaning": "Kalau naik kereta ini, kita bisa sampai ke bandara tanpa berganti kereta.",
+  "note": "Untuk menjelaskan rute, pakai AからBに乗り換える: A kendaraan pertama, B kendaraan berikutnya. 乗る saja berarti naik; tidak harus ada perpindahan dari kendaraan lain."
+},
+{
+  "id": "n4-v-37",
+  "term": "乗り物",
+  "reading": "のりもの",
+  "meaning": "kendaraan atau alat transportasi",
+  "category": "Perjalanan",
+  "example": "この島には、バスやタクシーなどの乗り物がありません。",
+  "exampleReading": "この しま には、ばす や たくしー など の のりもの が ありません。",
+  "exampleMeaning": "Di pulau ini tidak ada kendaraan seperti bus atau taksi.",
+  "extraExample": "弟は乗り物が好きで、よく船の絵を描きます。",
+  "extraExampleReading": "おとうと は のりもの が すき で、よく ふね の え を かきます。",
+  "extraExampleMeaning": "Adik laki-laki saya suka kendaraan dan sering menggambar kapal.",
+  "note": "乗り物 menyebut kategori benda yang dinaiki, termasuk kapal. Kalau menanyakan tempat naik bus, gunakan バス乗り場, bukan バスの乗り物."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
