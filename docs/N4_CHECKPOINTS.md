@@ -297,3 +297,5 @@ Cards n4-v-38/39 contrast 日が決まる and 日を決める using the same tri
 ## Stage 10A-27 — Gathering versus gathering others
 
 Cards n4-v-40/41 teach the same station scene from two perspectives: 学生が集まる versus 先生が学生を集める. A second context contrasts photos accumulating with collecting photos for a class newspaper. Each example has kana and an Indonesian translation. JLPT Sensei lists the pair in rows 21–22; JapaneseTest4You spells the first entry 集る and explicitly reads it atsumaru. We reconciled that spelling by reading and sense rather than adding another card. Neither reading duplicated installed N5/N4 vocabulary. Independent inventory reconciliation remains open.
+
+[Content CI 46023601147](https://github.com/Xyron22/tenka-nihongo/actions/runs/46023601147) passed on `9889183`. All 41 vocabulary cards were reached across 78 written/listening sessions covering correct, wrong and timeout paths. The N4/N5/Kaigo browser audits passed at 320/390/720/1280/1440 px, and their recorded source hashes matched this commit. Deployment skipped.
