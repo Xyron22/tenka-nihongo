@@ -3,7 +3,7 @@
   "checked": "2026-11-27",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "19 installed vocabulary cards, including legacy cards and sense/application cards. Full vocabulary and wider exercise coverage remain OPEN.",
+  "scope": "25 installed vocabulary cards, including legacy cards and reviewed sense/application cards. Full independent vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -387,6 +387,120 @@
           "level": "N4",
           "topic": "そんなに",
           "url": "https://jlptsensei.com/jlpt-n4-grammar-list/page/2/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-20",
+      "term": "～代",
+      "role": "introduced",
+      "scope": "Age decade and chronological decade are both taught; exact age and fee-suffix uses are not inferred.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "～代",
+          "url": "https://bunpro.jp/grammar_points/668"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-21",
+      "term": "ほとんど",
+      "role": "introduced",
+      "scope": "Positive almost-all and negative almost-none contexts are both taught, distinct from numeric approximation.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "ほとんど",
+          "url": "https://bunpro.jp/grammar_points/%E3%81%BB%E3%81%A8%E3%82%93%E3%81%A9"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-22",
+      "term": "各",
+      "role": "introduced",
+      "scope": "Prefix use before a group noun is taught with per-member distribution contrasted explicitly.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "各",
+          "url": "https://bunpro.jp/ja/grammar_points/%E5%90%84"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-23",
+      "term": "ずっと",
+      "role": "introduced",
+      "scope": "Continuous time and ever-since use are taught; comparison-degree ずっと is explicitly excluded.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "ずっと",
+          "url": "https://bunpro.jp/grammar_points/%E3%81%9A%E3%81%A3%E3%81%A81"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-24",
+      "term": "少しも～ない",
+      "role": "introduced",
+      "scope": "Emphatic negative is taught with verb and adjective contexts and contrasted with positive 少し.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "少しも～ない",
+          "url": "https://bunpro.jp/ja/grammar_points/%E3%81%99%E3%81%93%E3%81%97%E3%82%82-%E3%81%AA%E3%81%84"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-25",
+      "term": "少なくない",
+      "role": "introduced",
+      "scope": "Not-few quantity is taught as quite many, contrasted with absence in 少しも～ない.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "少なくない",
+          "url": "https://bunpro.jp/ja/grammar_points/%E3%81%99%E3%81%8F%E3%81%AA%E3%81%8F%E3%81%AA%E3%81%84"
         }
       ],
       "practice": [

@@ -25,6 +25,10 @@ const outward=coverage.entries.find(e=>e.cardId==='n4-v-14');assert(outward.refe
 const byTerm=t=>D.jlpt.N4.vocab.find(c=>c.term===t);
 assert(!policy.allowed(byTerm('とうとう'),byTerm('やっと'))&&!policy.allowed(byTerm('やっと'),byTerm('とうとう')),'overlapping eventual outcomes cannot compete');
 assert(!policy.allowed(byTerm('または'),{id:'other',term:'別',meaning:'atau (pilihan lain)'}),'two conjunction glosses must not compete');
+assert(!policy.allowed(byTerm('少しも～ない'),byTerm('少なくない'))&&!policy.allowed(byTerm('少なくない'),byTerm('少しも～ない')),'opposite quantity forms cannot compete as translations');
+assert(byTerm('～代').example.includes('七十代')&&byTerm('～代').extraExample.includes('九十年代'),'age decade and chronological decade are both contextualized');
+assert(byTerm('ほとんど').example&&!byTerm('ほとんど').example.includes('ありません')&&byTerm('ほとんど').extraExample.includes('ありません'),'positive and negative almost-all senses');
+assert(byTerm('ずっと').note.includes('perbandingan')&&byTerm('ずっと').note.includes('di luar sasaran'),'continuous-time scope explicitly excludes the comparison sense');
 assert.equal(byTerm('だいたい').example.includes('十五分'),true,'actual numeric-approximation context');
 assert(byTerm('また').example.includes('また、公園'),'actual additive connection, not only repetition');
 assert(byTerm('取り出す').example.includes('から')&&byTerm('取り出す').extraExample.includes('から'),'outward contexts');

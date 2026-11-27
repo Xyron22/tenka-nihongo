@@ -251,3 +251,9 @@ Stage 10A-19 local acceptance: 97 syntax checks, all 29 content/runtime regressi
 ## Stage 10A-20 — Perception, alternatives, examples and degree
 
 Five original cards (n4-v-15 through n4-v-19) distinguish natural perception, written alternatives, exemplification and degree. Each supplies two Japanese/kana/Indonesian contexts and a usage contrast. Six previously pending source rows now have playable evidence; twelve remain. The local regression script now includes the same lexical quiz gate as CI. N5 CLOSED; N4 and N3 OPEN.
+
+## Stage 10A-21 — Age ranges, quantity and continuous time
+
+- Add six original cards: ～代, ほとんど, 各, continuous-time ずっと, 少しも～ない and 少なくない. Each has two Japanese/kana/Indonesian contexts and explicit contrast. Preserve chronological-decade versus age-decade scope, positive versus negative ほとんど, per-member 各, and the boundary between continuous-time and comparison ずっと.
+- Mark 少しも～ない and 少なくない as opposite quantity expressions so they never compete as interchangeable quiz answers. Keep their distinct negative morphology and meaning visible in both examples and notes.
+- Resolve six captured publisher rows with actual card/practice evidence; six remain. This closes neither full N4 vocabulary reconciliation nor N4. Require local syntax/full regressions, every-card wrong/timeout/correct flows, five-width N4/N5/Kaigo browser audits, persisted current reports and final-head CI. N5 CLOSED; N4/N3 OPEN; PR #16 draft; no production deployment.

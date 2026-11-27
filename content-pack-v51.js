@@ -143,6 +143,42 @@ const rows=[
     "extraExampleReading": "そんなに おもい なら、ふたり で もちましょう。",
     "extraExampleMeaning": "Kalau seberat itu, mari kita angkat berdua.",
     "note": "そんなに menerangkan derajat sifat atau tindakan. Bentuk negatif berarti tidak sampai sebegitu; pada kalimat positif maknanya tetap sebegitu. Bedakan そんな荷物 (barang seperti itu) dari そんなに重い荷物 (barang yang seberat itu)."
+  },
+  {
+    id:'n4-v-20',term:'～代',reading:'～だい',meaning:'kelompok usia …-an / dekade tahun …-an',category:'Usia dan kelompok',
+    example:'祖父は七十代ですが、毎朝散歩しています。',exampleReading:'そふ は ななじゅうだい です が、まいあさ さんぽ して います。',exampleMeaning:'Kakek saya berusia tujuh puluhan, tetapi berjalan-jalan setiap pagi.',
+    extraExample:'母は九十年代の音楽をよく聞きます。',extraExampleReading:'はは は きゅうじゅうねんだい の おんがく を よく ききます。',extraExampleMeaning:'Ibu saya sering mendengarkan musik era 1990-an.',
+    note:'Angka puluhan + 代 menyebut kelompok usia, misalnya 七十代. Tahun atau angka dekade + 年代 menyebut suatu era, misalnya 九十年代. Ini bukan umur tepat: 七十代 tidak menyatakan tepat 70 tahun. Bedakan 電気代, yang memakai 代 dengan arti biaya.'
+  },
+  {
+    id:'n4-v-21',term:'ほとんど',reading:'ほとんど',meaning:'hampir semua / hampir tidak ada (dengan negatif)',category:'Jumlah dan derajat',
+    example:'会議の資料は、ほとんどできました。',exampleReading:'かいぎ の しりょう は、ほとんど できました。',exampleMeaning:'Bahan rapat hampir semuanya sudah selesai.',
+    extraExample:'冷蔵庫には、野菜がほとんどありません。',extraExampleReading:'れいぞうこ には、やさい が ほとんど ありません。',extraExampleMeaning:'Di kulkas hampir tidak ada sayuran.',
+    note:'ほとんど melihat keseluruhan lalu menyatakan bagian yang mendekati semuanya. Dengan bentuk negatif, artinya mendekati tidak ada. だいたい dapat berarti kira-kira di depan angka; ほとんど tidak menggantikan だいたい pada だいたい十五分.'
+  },
+  {
+    id:'n4-v-22',term:'各',reading:'かく',meaning:'setiap / masing-masing (awalan pada nomina)',category:'Jumlah dan derajat',
+    example:'この電車は各駅に止まります。',exampleReading:'この でんしゃ は かくえき に とまります。',exampleMeaning:'Kereta ini berhenti di setiap stasiun.',
+    extraExample:'各グループから一人ずつ発表してください。',extraExampleReading:'かく グループ から ひとり ずつ はっぴょう して ください。',extraExampleMeaning:'Dari setiap kelompok, satu orang silakan melakukan presentasi.',
+    note:'各 ditempatkan langsung sebelum nomina untuk melihat anggota satu per satu dalam suatu kelompok, misalnya 各駅 dan 各グループ. ～ずつ dapat menyatakan pembagian jumlah; pada 各グループから一人ずつ, 各 menandai setiap kelompok dan 一人ずつ menandai satu orang per kelompok.'
+  },
+  {
+    id:'n4-v-23',term:'ずっと',reading:'ずっと',meaning:'terus-menerus sepanjang waktu',category:'Waktu dan perkiraan',
+    example:'朝からずっと雨が降っています。',exampleReading:'あさ から ずっと あめ が ふって います。',exampleMeaning:'Sejak pagi hujan terus turun.',
+    extraExample:'高校を卒業してから、ずっと福岡に住んでいます。',extraExampleReading:'こうこう を そつぎょう して から、ずっと ふくおか に すんで います。',extraExampleMeaning:'Sejak lulus SMA, saya terus tinggal di Fukuoka.',
+    note:'Kartu ini melatih kelanjutan tanpa putus selama rentang waktu, sering bersama から. Jangan mencampurnya dengan perbandingan ずっと seperti こちらのほうがずっと安い (jauh lebih murah), yang merupakan pemakaian derajat dan berada di luar sasaran kartu ini.'
+  },
+  {
+    id:'n4-v-24',term:'少しも～ない',reading:'すこしも～ない',meaning:'sama sekali tidak / sedikit pun tidak',category:'Jumlah dan derajat',quizGroup:'opposite-quantity',
+    example:'説明を聞きましたが、少しも分かりませんでした。',exampleReading:'せつめい を ききました が、すこしも わかりません でした。',exampleMeaning:'Saya sudah mendengar penjelasannya, tetapi sama sekali tidak mengerti.',
+    extraExample:'今日は風が弱くて、少しも寒くありません。',extraExampleReading:'きょう は かぜ が よわくて、すこしも さむく ありません。',extraExampleMeaning:'Hari ini anginnya lemah dan sama sekali tidak dingin.',
+    note:'少しも menguatkan bentuk negatif: bahkan sedikit pun tidak. Predikatnya harus menyatakan negasi pada sasaran ini. 少し分かる berarti mengerti sedikit dan maknanya berlawanan arah. Jangan tertukar dengan 少なくない, yang berarti jumlahnya tidak sedikit.'
+  },
+  {
+    id:'n4-v-25',term:'少なくない',reading:'すくなくない',meaning:'tidak sedikit / cukup banyak',category:'Jumlah dan derajat',quizGroup:'opposite-quantity',
+    example:'自転車で駅へ行く人は少なくありません。',exampleReading:'じてんしゃ で えき へ いく ひと は すくなく ありません。',exampleMeaning:'Orang yang pergi ke stasiun dengan sepeda tidak sedikit.',
+    extraExample:'この仕事に興味を持つ学生も少なくないです。',extraExampleReading:'この しごと に きょうみ を もつ がくせい も すくなくない です。',extraExampleMeaning:'Cukup banyak pelajar yang tertarik pada pekerjaan ini.',
+    note:'少なくない secara harfiah menegasikan 少ない dan menyampaikan jumlah yang cukup banyak. Bentuk ini tidak memberi angka pasti dan dapat terdengar lebih tidak langsung daripada 多い. 少しも～ない justru menekankan ketiadaan; keduanya tidak boleh dipertukarkan.'
   }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
