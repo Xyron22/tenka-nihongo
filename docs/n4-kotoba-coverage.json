@@ -3,7 +3,7 @@
   "checked": "2026-11-28",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "43 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "45 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -923,6 +923,56 @@
           "source": "japanesetest4you",
           "level": "N4",
           "topic": "治る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-44",
+      "term": "落ちる",
+      "role": "introduced",
+      "scope": "An object falls; source and landing place can be specified.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "落ちる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "落ちる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-45",
+      "term": "落とす",
+      "role": "introduced",
+      "scope": "Someone drops an object, including by accident; contrasted with observing a fall.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "落とす",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "落とす",
           "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
         }
       ],

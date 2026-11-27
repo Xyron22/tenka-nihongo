@@ -359,6 +359,34 @@ const rows=[
   "extraExampleReading": "あし の けが は まだ なおって いません。",
   "extraExampleMeaning": "Cedera kaki saya belum sembuh.",
   "note": "Pakai 治る untuk penyakit atau cedera yang sembuh: けがが治った. Subjeknya ditandai が. Untuk sepeda atau jam yang kembali berfungsi, bacaannya sama tetapi tulisannya 直る."
+},
+{
+  "id": "n4-v-44",
+  "term": "落ちる",
+  "reading": "おちる",
+  "meaning": "jatuh dari suatu tempat",
+  "category": "Gerak dan kejadian",
+  "example": "かばんから鍵が落ちました。",
+  "exampleReading": "かばん から かぎ が おちました。",
+  "exampleMeaning": "Kunci jatuh dari tas.",
+  "extraExample": "窓を開けたら、机の上の紙が床に落ちました。",
+  "extraExampleReading": "まど を あけたら、つくえ の うえ の かみ が ゆか に おちました。",
+  "extraExampleMeaning": "Saat jendela dibuka, kertas di atas meja jatuh ke lantai.",
+  "note": "Dalam 鍵が落ちる, が menandai benda yang jatuh. から menunjukkan asal dan に menunjukkan tempat jatuhnya. Gunakan bentuk ini saat menceritakan apa yang terjadi pada bendanya."
+},
+{
+  "id": "n4-v-45",
+  "term": "落とす",
+  "reading": "おとす",
+  "meaning": "menjatuhkan sesuatu",
+  "category": "Gerak dan kejadian",
+  "example": "かばんを開けたとき、鍵を落としました。",
+  "exampleReading": "かばん を あけた とき、かぎ を おとしました。",
+  "exampleMeaning": "Saat membuka tas, saya tidak sengaja menjatuhkan kunci.",
+  "extraExample": "この箱は重いですよ。落とさないでください。",
+  "extraExampleReading": "この はこ は おもい です よ。おとさないで ください。",
+  "extraExampleMeaning": "Kotak ini berat. Tolong jangan sampai menjatuhkannya.",
+  "note": "Dalam 鍵を落とす, を menandai benda yang dijatuhkan. 落とす bisa dipakai untuk kejadian yang tidak disengaja. Jika hanya melihat kuncinya jatuh tanpa menyebut pelakunya, katakan 鍵が落ちた."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
