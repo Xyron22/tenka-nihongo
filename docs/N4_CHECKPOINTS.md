@@ -275,3 +275,7 @@ Stage 10A-22 acceptance: [CI 45927499914](https://github.com/Xyron22/tenka-nihon
 Two independent vocabulary references (JLPT Sensei and JapaneseTest4You, linked per sense in the Kotoba ledger) list 予習 and 復習 at N4. Neither was an installed N5 or N4 headword. New IDs n4-v-32/33 teach the distinction with two original contexts each: studying before class can still be 復習 when the material was already taught. Both enter flashcards and written/listening practice. No progress IDs were reassigned. This is a two-sense comparison; full inventory reconciliation remains open.
 
 Validation: [content CI 45966253469](https://github.com/Xyron22/tenka-nihongo/actions/runs/45966253469) passed at `bb729e0`. Local syntax and full regressions passed; all 33 vocabulary cards were exercised in 87 written/listening sessions. N4/N5/Kaigo browser reports at 320/390/720/1280/1440 px matched the checked-out sources. Deployment skipped.
+
+## Stage 10A-24 — Starting school and graduating
+
+New cards n4-v-34/35 contrast 学校に入学する (enrollment, not entering a building) with 学校を卒業する (graduating, not passing an individual exam). Two original Japanese/kana/Indonesian examples per card feed the existing flashcard and contextual practice flows. Both headwords were absent from installed N5/N4 vocabulary before this batch. The ledger links both publisher mappings for each sense. These scoped comparisons do not close the independent inventory review or N4.

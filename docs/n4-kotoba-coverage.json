@@ -3,7 +3,7 @@
   "checked": "2026-11-27",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "33 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "35 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -674,6 +674,56 @@
           "level": "N4",
           "topic": "復習",
           "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-34",
+      "term": "入学",
+      "role": "introduced",
+      "scope": "Enrollment as a new student, distinct from entering a building.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "入学",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "入学",
+          "url": "https://japanesetest4you.com/flashcard/%E5%85%A5%E5%AD%A6-nyuugaku/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-35",
+      "term": "卒業",
+      "role": "introduced",
+      "scope": "Graduation after completing schooling, distinct from passing an exam.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "卒業",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "卒業",
+          "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E5%8D%92%E6%A5%AD-sotsugyou/"
         }
       ],
       "practice": [

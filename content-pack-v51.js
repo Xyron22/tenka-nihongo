@@ -217,7 +217,35 @@ const rows=[
     note:'さすが dapat menyatakan bahwa hasil cocok dengan reputasi atau harapan, sering dengan rasa kagum. Bentuk さすがのNも menyoroti bahwa bahkan orang atau hal yang biasanya andal memiliki batas. きっと adalah keyakinan sebelum hasil diketahui; さすが menilai kecocokan dengan harapan atau reputasi dalam konteks.'
   },
   {"id":"n4-v-32","term":"予習","reading":"よしゅう","meaning":"mempelajari materi sebelum diajarkan","category":"Kegiatan belajar","example":"明日の授業の予習で、新しい言葉を調べました。","exampleReading":"あした の じゅぎょう の よしゅう で、あたらしい ことば を しらべました。","exampleMeaning":"Untuk mempersiapkan pelajaran besok, saya mencari arti kata-kata baru.","extraExample":"授業の前に次のページを読んで予習します。","extraExampleReading":"じゅぎょう の まえ に つぎ の ぺーじ を よんで よしゅう します。","extraExampleMeaning":"Sebelum kelas, saya membaca halaman berikutnya untuk mempelajarinya lebih dulu.","note":"予習 atau 予習する berarti mempelajari isi pelajaran terlebih dahulu. Menyiapkan tas saja bukan 予習. Patokannya kapan materi diajarkan: membaca bab untuk kelas besok adalah 予習 jika bab itu belum dibahas."},
-  {"id":"n4-v-33","term":"復習","reading":"ふくしゅう","meaning":"mengulang materi yang sudah diajarkan","category":"Kegiatan belajar","example":"家で今日の授業の復習をしました。","exampleReading":"いえ で きょう の じゅぎょう の ふくしゅう を しました。","exampleMeaning":"Di rumah saya mengulang pelajaran dari kelas hari ini.","extraExample":"次の授業の前に、昨日習った漢字を復習します。","extraExampleReading":"つぎ の じゅぎょう の まえ に、きのう ならった かんじ を ふくしゅう します。","extraExampleMeaning":"Sebelum kelas berikutnya, saya mengulang kanji yang dipelajari kemarin.","note":"Gunakan 復習する untuk meninjau kembali pelajaran. Belajar sebelum kelas pun bisa disebut 復習 kalau yang diulang sudah pernah diajarkan; 予習 khusus untuk materi yang akan dibahas."}
+  {"id":"n4-v-33","term":"復習","reading":"ふくしゅう","meaning":"mengulang materi yang sudah diajarkan","category":"Kegiatan belajar","example":"家で今日の授業の復習をしました。","exampleReading":"いえ で きょう の じゅぎょう の ふくしゅう を しました。","exampleMeaning":"Di rumah saya mengulang pelajaran dari kelas hari ini.","extraExample":"次の授業の前に、昨日習った漢字を復習します。","extraExampleReading":"つぎ の じゅぎょう の まえ に、きのう ならった かんじ を ふくしゅう します。","extraExampleMeaning":"Sebelum kelas berikutnya, saya mengulang kanji yang dipelajari kemarin.","note":"Gunakan 復習する untuk meninjau kembali pelajaran. Belajar sebelum kelas pun bisa disebut 復習 kalau yang diulang sudah pernah diajarkan; 予習 khusus untuk materi yang akan dibahas."},
+{
+  "id": "n4-v-34",
+  "term": "入学",
+  "reading": "にゅうがく",
+  "meaning": "mulai bersekolah sebagai siswa baru",
+  "category": "Kehidupan sekolah",
+  "example": "妹は四月に高校に入学します。",
+  "exampleReading": "いもうと は しがつ に こうこう に にゅうがく します。",
+  "exampleMeaning": "Adik perempuan saya mulai bersekolah di SMA pada bulan April.",
+  "extraExample": "入学する前に、学校から手紙が来ました。",
+  "extraExampleReading": "にゅうがく する まえ に、がっこう から てがみ が きました。",
+  "extraExampleMeaning": "Sebelum saya mulai bersekolah, ada surat dari sekolah.",
+  "note": "Pakai 学校に入学する untuk mulai menjadi siswa di sekolah itu. Sekadar masuk ke gedung sekolah disebut 学校に入る; itu belum tentu 入学."
+},
+{
+  "id": "n4-v-35",
+  "term": "卒業",
+  "reading": "そつぎょう",
+  "meaning": "lulus dari sekolah setelah menyelesaikan pendidikan",
+  "category": "Kehidupan sekolah",
+  "example": "姉は去年、大学を卒業しました。",
+  "exampleReading": "あね は きょねん、だいがく を そつぎょう しました。",
+  "exampleMeaning": "Kakak perempuan saya lulus dari universitas tahun lalu.",
+  "extraExample": "卒業してからも、毎月クラスの友達に会っています。",
+  "extraExampleReading": "そつぎょう して から も、まいつき くらす の ともだち に あって います。",
+  "extraExampleMeaning": "Setelah lulus pun saya masih bertemu teman sekelas setiap bulan.",
+  "note": "Nama sekolah biasanya diikuti を: 高校を卒業する. Lulus dari sekolah berbeda dengan lulus satu ujian, yang disebut 試験に合格する."
+}
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
 // Exclude competing translations while retaining every card for study and SRS.
