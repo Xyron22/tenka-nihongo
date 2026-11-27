@@ -273,6 +273,34 @@ const rows=[
   "extraExampleReading": "おとうと は のりもの が すき で、よく ふね の え を かきます。",
   "extraExampleMeaning": "Adik laki-laki saya suka kendaraan dan sering menggambar kapal.",
   "note": "乗り物 menyebut kategori benda yang dinaiki, termasuk kapal. Kalau menanyakan tempat naik bus, gunakan バス乗り場, bukan バスの乗り物."
+},
+{
+  "id": "n4-v-38",
+  "term": "決まる",
+  "reading": "きまる",
+  "meaning": "menjadi pasti atau sudah ditetapkan",
+  "category": "Rencana dan keputusan",
+  "example": "旅行の日が決まりました。六月十日です。",
+  "exampleReading": "りょこう の ひ が きまりました。ろくがつ とおか です。",
+  "exampleMeaning": "Tanggal perjalanan sudah ditetapkan, yaitu 10 Juni.",
+  "extraExample": "集合場所はまだ決まっていません。",
+  "extraExampleReading": "しゅうごう ばしょ は まだ きまって いません。",
+  "extraExampleMeaning": "Tempat berkumpulnya belum ditentukan.",
+  "note": "Pakai Nが決まる ketika mengabarkan hasilnya. Tidak perlu menyebut siapa yang memutuskan. Untuk mengatakan bahwa kamu sendiri menentukan tanggal, gunakan 日を決める."
+},
+{
+  "id": "n4-v-39",
+  "term": "決める",
+  "reading": "きめる",
+  "meaning": "menentukan pilihan atau menetapkan sesuatu",
+  "category": "Rencana dan keputusan",
+  "example": "私たちは旅行の日を六月十日に決めました。",
+  "exampleReading": "わたしたち は りょこう の ひ を ろくがつ とおか に きめました。",
+  "exampleMeaning": "Kami menetapkan tanggal 10 Juni sebagai hari perjalanan.",
+  "extraExample": "どの部屋を使うか、明日みんなで決めましょう。",
+  "extraExampleReading": "どの へや を つかう か、あした みんな で きめましょう。",
+  "extraExampleMeaning": "Besok mari kita putuskan bersama ruangan mana yang akan dipakai.",
+  "note": "Pakai Nを決める untuk tindakan memilih atau menetapkan. Dalam 日を六月十日に決める, を menandai hal yang ditentukan dan に menandai hasil pilihan. Untuk mengabarkan hasil saja, gunakan 日が決まった."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
