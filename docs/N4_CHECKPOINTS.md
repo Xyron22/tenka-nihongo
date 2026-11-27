@@ -303,3 +303,5 @@ Cards n4-v-40/41 teach the same station scene from two perspectives: 学生が�
 ## Stage 10A-28 — Hearing なおる in context
 
 Cards n4-v-42/43 contrast a broken object returning to service (直る) with illness or injury healing (治る). Four original contexts include authored kana and Indonesian. Both publishers list the two senses separately; neither headword or reading was present in the installed N5/N4 vocabulary. The two cards share a distractor exclusion group so an isolated homophone is never the competing answer, while the listening prompts retain the distinguishing sentence. Both remain individual progress targets. Full independent inventory reconciliation remains open.
+
+[Content CI 46050018721](https://github.com/Xyron22/tenka-nihongo/actions/runs/46050018721) passed on `6093c42`. All 43 vocabulary cards were reached across 105 written/listening sessions, including correct, wrong and timeout paths. N4/N5/Kaigo browser reports passed at 320/390/720/1280/1440 px and matched source hashes. Deployment skipped.
