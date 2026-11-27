@@ -23,6 +23,10 @@ assert.equal(new Set(coverage.entries.map(e=>e.cardId)).size,byId.size);
 for(const e of coverage.entries){assert(byId.has(e.cardId)&&e.scope&&e.practice.length);assert(e.referenceMatches.some(r=>r.level==='N4'&&/^https:\/\//.test(r.url)));if(e.role==='application-extension'){assert.equal(e.countAsNewN4Word,false);assert(D.jlpt.N5.vocab.some(c=>c.id===e.canonicalCardId&&c.term===(e.canonicalTerm||e.term)),'real prerequisite');}}
 const outward=coverage.entries.find(e=>e.cardId==='n4-v-14');assert(outward.referenceMatches.some(r=>r.source==='bunpro'&&r.level==='N2'),'retain the publisher level disagreement, not fabricated N4 lexical support');
 const byTerm=t=>D.jlpt.N4.vocab.find(c=>c.term===t);
+const repaired=byTerm('直る'),healed=byTerm('治る');
+assert.equal(policy.primaryReading(repaired),policy.primaryReading(healed));
+assert.notEqual(policy.voice(repaired),policy.voice(healed),'spoken context distinguishes the two naoru senses');
+assert(!policy.allowed(repaired,healed)&&!policy.allowed(healed,repaired),'identical isolated readings must not compete');
 assert(!policy.allowed(byTerm('とうとう'),byTerm('やっと'))&&!policy.allowed(byTerm('やっと'),byTerm('とうとう')),'overlapping eventual outcomes cannot compete');
 assert(!policy.allowed(byTerm('または'),{id:'other',term:'別',meaning:'atau (pilihan lain)'}),'two conjunction glosses must not compete');
 assert(!policy.allowed(byTerm('少しも～ない'),byTerm('少なくない'))&&!policy.allowed(byTerm('少なくない'),byTerm('少しも～ない')),'opposite quantity forms cannot compete as translations');

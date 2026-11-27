@@ -329,6 +329,36 @@ const rows=[
   "extraExampleReading": "くらす の しんぶん を つくる ため に、おまつり の しゃしん を あつめて います。",
   "extraExampleMeaning": "Untuk membuat koran kelas, kami sedang mengumpulkan foto-foto festival.",
   "note": "Gunakan を untuk yang dikumpulkan: 写真を集める. Pelakunya boleh tidak disebut jika sudah jelas. Kalau yang ingin dikabarkan adalah hasilnya, gunakan 写真が集まった."
+},
+{
+  "id": "n4-v-42",
+  "term": "直る",
+  "reading": "なおる",
+  "meaning": "kembali berfungsi setelah rusak",
+  "category": "Kondisi dan perubahan",
+  "quizGroup": "naoru",
+  "example": "昨日、壊れた時計が直りました。",
+  "exampleReading": "きのう、こわれた とけい が なおりました。",
+  "exampleMeaning": "Kemarin, jam yang rusak itu kembali berfungsi.",
+  "extraExample": "自転車はもう直ったので、明日は自転車で行きます。",
+  "extraExampleReading": "じてんしゃ は もう なおった ので、あした は じてんしゃ で いきます。",
+  "extraExampleMeaning": "Sepeda saya sudah beres diperbaiki, jadi besok saya akan naik sepeda.",
+  "note": "Pakai 直る saat melaporkan kondisi benda: 時計が直った. Untuk menyebut tindakan orang yang memperbaikinya, gunakan 時計を直した. Bunyi なおる juga dapat ditulis 治る bila yang pulih adalah tubuh."
+},
+{
+  "id": "n4-v-43",
+  "term": "治る",
+  "reading": "なおる",
+  "meaning": "sembuh dari sakit atau cedera",
+  "category": "Kondisi dan perubahan",
+  "quizGroup": "naoru",
+  "example": "風邪が治って、また学校に行けるようになりました。",
+  "exampleReading": "かぜ が なおって、また がっこう に いける よう に なりました。",
+  "exampleMeaning": "Saya sudah sembuh dari pilek dan bisa kembali ke sekolah.",
+  "extraExample": "足のけがはまだ治っていません。",
+  "extraExampleReading": "あし の けが は まだ なおって いません。",
+  "extraExampleMeaning": "Cedera kaki saya belum sembuh.",
+  "note": "Pakai 治る untuk penyakit atau cedera yang sembuh: けがが治った. Subjeknya ditandai が. Untuk sepeda atau jam yang kembali berfungsi, bacaannya sama tetapi tulisannya 直る."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
