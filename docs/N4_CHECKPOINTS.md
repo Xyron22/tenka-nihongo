@@ -273,3 +273,5 @@ Stage 10A-22 acceptance: [CI 45927499914](https://github.com/Xyron22/tenka-nihon
 ## Stage 10A-23 — Preparing a lesson versus reviewing it
 
 Two independent vocabulary references (JLPT Sensei and JapaneseTest4You, linked per sense in the Kotoba ledger) list 予習 and 復習 at N4. Neither was an installed N5 or N4 headword. New IDs n4-v-32/33 teach the distinction with two original contexts each: studying before class can still be 復習 when the material was already taught. Both enter flashcards and written/listening practice. No progress IDs were reassigned. This is a two-sense comparison; full inventory reconciliation remains open.
+
+Validation: [content CI 45966253469](https://github.com/Xyron22/tenka-nihongo/actions/runs/45966253469) passed at `bb729e0`. Local syntax and full regressions passed; all 33 vocabulary cards were exercised in 87 written/listening sessions. N4/N5/Kaigo browser reports at 320/390/720/1280/1440 px matched the checked-out sources. Deployment skipped.
