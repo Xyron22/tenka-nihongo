@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-11-05",
+  "checked": "2026-11-27",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "First N4 lexical batch: two retained cards and twelve authored sense/application cards. Full N4 vocabulary inventory, wider senses and contextual exercise depth remain OPEN.",
+  "scope": "19 installed vocabulary cards, including legacy cards and sense/application cards. Full vocabulary and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -286,6 +286,107 @@
           "level": "N2",
           "topic": "取り出す (meaning verification and recorded level difference)",
           "url": "https://bunpro.jp/vocabs/%E5%8F%96%E3%82%8A%E5%87%BA%E3%81%99?deck_id=3467"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-15",
+      "term": "聞こえる",
+      "role": "introduced",
+      "scope": "Audibility with が, including loss of audibility; distinct from intentional listening.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "聞こえる",
+          "url": "https://bunpro.jp/ja/grammar_points/767"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-16",
+      "term": "見える",
+      "role": "introduced",
+      "scope": "Visibility from a position, not appearance with an adjective or deliberate viewing.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "見える",
+          "url": "https://bunpro.jp/grammar_points/768"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-17",
+      "term": "または",
+      "role": "introduced",
+      "scope": "Coordinates alternatives in written instructions; distinct from additive また.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "または",
+          "url": "https://jlptsensei.com/learn-japanese-grammar/または-matawa-meaning/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-18",
+      "term": "たとえば",
+      "role": "introduced",
+      "scope": "Introduces a concrete example, not an exhaustive list or first step.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "たとえば",
+          "url": "https://bunpro.jp/ja/grammar_points/たとえば"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-19",
+      "term": "そんなに",
+      "role": "introduced",
+      "scope": "Refers to degree with negative and affirmative predicates; distinct from noun-modifying そんな.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "そんなに",
+          "url": "https://bunpro.jp/grammar_points/144"
+        },
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "そんなに",
+          "url": "https://jlptsensei.com/jlpt-n4-grammar-list/page/2/"
         }
       ],
       "practice": [

@@ -24,6 +24,7 @@ for(const e of coverage.entries){assert(byId.has(e.cardId)&&e.scope&&e.practice.
 const outward=coverage.entries.find(e=>e.cardId==='n4-v-14');assert(outward.referenceMatches.some(r=>r.source==='bunpro'&&r.level==='N2'),'retain the publisher level disagreement, not fabricated N4 lexical support');
 const byTerm=t=>D.jlpt.N4.vocab.find(c=>c.term===t);
 assert(!policy.allowed(byTerm('とうとう'),byTerm('やっと'))&&!policy.allowed(byTerm('やっと'),byTerm('とうとう')),'overlapping eventual outcomes cannot compete');
+assert(!policy.allowed(byTerm('または'),{id:'other',term:'別',meaning:'atau (pilihan lain)'}),'two conjunction glosses must not compete');
 assert.equal(byTerm('だいたい').example.includes('十五分'),true,'actual numeric-approximation context');
 assert(byTerm('また').example.includes('また、公園'),'actual additive connection, not only repetition');
 assert(byTerm('取り出す').example.includes('から')&&byTerm('取り出す').extraExample.includes('から'),'outward contexts');

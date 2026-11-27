@@ -1,6 +1,6 @@
 {
   "status": "OPEN",
-  "checked": "2026-11-05",
+  "checked": "2026-11-27",
   "officialJlptInventory": false,
   "fullReferenceInventoryCaptured": true,
   "fullReferenceReconciliation": false,
@@ -1130,9 +1130,11 @@
         "snapshotLine": 418
       },
       "scope": "The named introductory construction or lexical sense; broader uses are not inferred from a matching string.",
-      "disposition": "pending_lexical",
-      "lessons": [],
-      "reason": "Requires meaning-specific N4 vocabulary/examples and practice; a matching word alone is insufficient."
+      "disposition": "covered_n4",
+      "lessons": [
+        "n4-v-15"
+      ],
+      "reason": "Audibility with が, including loss of audibility; distinct from intentional listening."
     },
     {
       "id": "bp-n4-L419",
@@ -1143,9 +1145,11 @@
         "snapshotLine": 419
       },
       "scope": "The named introductory construction or lexical sense; broader uses are not inferred from a matching string.",
-      "disposition": "pending_lexical",
-      "lessons": [],
-      "reason": "Requires meaning-specific N4 vocabulary/examples and practice; a matching word alone is insufficient."
+      "disposition": "covered_n4",
+      "lessons": [
+        "n4-v-16"
+      ],
+      "reason": "Visibility from a position, not appearance with an adjective or deliberate viewing."
     },
     {
       "id": "bp-n4-L421",
@@ -2055,9 +2059,11 @@
         "snapshotLine": 542
       },
       "scope": "The named introductory construction or lexical sense; broader uses are not inferred from a matching string.",
-      "disposition": "pending_lexical",
-      "lessons": [],
-      "reason": "Requires meaning-specific N4 vocabulary/examples and practice; a matching word alone is insufficient."
+      "disposition": "covered_n4",
+      "lessons": [
+        "n4-v-19"
+      ],
+      "reason": "Refers to degree with negative and affirmative predicates; distinct from noun-modifying そんな."
     },
     {
       "id": "bp-n4-L544",
@@ -2083,9 +2089,11 @@
         "snapshotLine": 546
       },
       "scope": "The named introductory construction or lexical sense; broader uses are not inferred from a matching string.",
-      "disposition": "pending_lexical",
-      "lessons": [],
-      "reason": "Requires meaning-specific N4 vocabulary/examples and practice; a matching word alone is insufficient."
+      "disposition": "covered_n4",
+      "lessons": [
+        "n4-v-18"
+      ],
+      "reason": "Introduces a concrete example, not an exhaustive list or first step."
     },
     {
       "id": "bp-n4-L547",
@@ -3436,9 +3444,11 @@
         "ordinal": 43
       },
       "scope": "The named introductory construction or lexical sense; broader uses are not inferred from a matching string.",
-      "disposition": "pending_lexical",
-      "lessons": [],
-      "reason": "Lexical coordinator または means or and will receive a meaning-specific vocabulary card/example and practice; do not invent a separate grammatical conjugation objective or mark it covered yet."
+      "disposition": "covered_n4",
+      "lessons": [
+        "n4-v-17"
+      ],
+      "reason": "Coordinates alternatives in written instructions; distinct from additive また."
     },
     {
       "id": "js-n4-044",
@@ -3962,9 +3972,11 @@
         "ordinal": 78
       },
       "scope": "The named introductory construction or lexical sense; broader uses are not inferred from a matching string.",
-      "disposition": "pending_lexical",
-      "lessons": [],
-      "reason": "Requires meaning-specific N4 vocabulary/examples and practice; a matching word alone is insufficient."
+      "disposition": "covered_n4",
+      "lessons": [
+        "n4-v-19"
+      ],
+      "reason": "Refers to degree with negative and affirmative predicates; distinct from noun-modifying そんな."
     },
     {
       "id": "js-n4-079",

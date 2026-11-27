@@ -1,7 +1,7 @@
 {
   "browser": "Chromium",
   "font": "Noto Sans JP",
-  "scope": "Current N4 grammar and first lexical batch; full N4 curriculum remains OPEN",
+  "scope": "Current N4 grammar and installed vocabulary; full N4 curriculum remains OPEN",
   "errors": [],
   "results": [
     {
@@ -43,27 +43,27 @@
   "vocabularyResults": [
     {
       "width": 320,
-      "vocabularyCardsChecked": 14,
+      "vocabularyCardsChecked": 19,
       "bad": []
     },
     {
       "width": 390,
-      "vocabularyCardsChecked": 14,
+      "vocabularyCardsChecked": 19,
       "bad": []
     },
     {
       "width": 720,
-      "vocabularyCardsChecked": 14,
+      "vocabularyCardsChecked": 19,
       "bad": []
     },
     {
       "width": 1280,
-      "vocabularyCardsChecked": 14,
+      "vocabularyCardsChecked": 19,
       "bad": []
     },
     {
       "width": 1440,
-      "vocabularyCardsChecked": 14,
+      "vocabularyCardsChecked": 19,
       "bad": []
     }
   ],
@@ -138,7 +138,7 @@
     "content-pack-v48.js": "a5e34bb289c3337c46c95f0bce5127f688c88ea3610bbd788df706ad2c216bd5",
     "content-pack-v49.js": "bada5e16481bfe6f1e344b239376665d788ce1a0c96970cbfeb6bd3e97451327",
     "content-pack-v50.js": "1873210c913f5c86f144c3dcab4bbb005062828a79d6c45f10230da46b91b161",
-    "content-pack-v51.js": "1ae982d12c7d13cc43f4b7d5d64dcbf618a29fa73e84cd066432d0ccc34c5a8d",
+    "content-pack-v51.js": "ce27affef21d95dd38a5ba6d042b40c781f623afacc3f3245790064d740f7671",
     "houkoku-pack-v1.js": "6752aed020dd6ee8811b45dbd708f25806dafdf1eba37a7ecb8cb50f7190089d",
     "houkoku-pack-v2.js": "271ffec2c6bbd3e278378a7c3c887f476a7da8520340ff2c7e262db5a65231fd",
     "houkoku-pack-v3.js": "b3609744cf5f214dfcc6f77b016c7650190a9367080ab187db93183f8142c795",

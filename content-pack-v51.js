@@ -73,6 +73,76 @@ const rows=[
     example:'かばんから財布を取り出しました。',exampleReading:'かばん から さいふ を とりだしました。',exampleMeaning:'Saya mengambil dompet dari dalam tas.',
     extraExample:'ポケットから鍵を取り出してください。',extraExampleReading:'ポケット から かぎ を とりだして ください。',extraExampleMeaning:'Tolong keluarkan kunci dari saku.',
     note:'取り出す melatih makna keluar pada kata majemuk: sumber + から, benda + を. Ini bukan mulai mengambil secara mendadak. 泣き出す pada bunpou menyoroti mulai menangis; jangan menyimpulkan semua kata berakhiran 出す selalu berarti mulai atau selalu berarti keluar. Pelajari arti tiap kata majemuk.'
+  },
+  {
+    "id": "n4-v-15",
+    "term": "聞こえる",
+    "reading": "きこえる",
+    "meaning": "terdengar",
+    "category": "Suara dan penglihatan",
+    "example": "台所にいても、玄関のベルが聞こえます。",
+    "exampleReading": "だいどころ に いても、げんかん の ベル が きこえます。",
+    "exampleMeaning": "Meski berada di dapur, saya bisa mendengar bel pintu depan.",
+    "extraExample": "窓を閉めたら、雨の音が聞こえなくなりました。",
+    "extraExampleReading": "まど を しめたら、あめ の おと が きこえなく なりました。",
+    "extraExampleMeaning": "Setelah jendela ditutup, suara hujan tidak terdengar lagi.",
+    "note": "音が聞こえる menyatakan suara sampai ke telinga. 音楽を聞く menyatakan tindakan mendengarkan musik; objek tindakan itu memakai を."
+  },
+  {
+    "id": "n4-v-16",
+    "term": "見える",
+    "reading": "みえる",
+    "meaning": "terlihat dari posisi pengamat",
+    "category": "Suara dan penglihatan",
+    "example": "橋の上から、学校の時計が見えます。",
+    "exampleReading": "はし の うえ から、がっこう の とけい が みえます。",
+    "exampleMeaning": "Dari atas jembatan, jam sekolah terlihat.",
+    "extraExample": "前の人が座って、舞台がよく見えるようになりました。",
+    "extraExampleReading": "まえ の ひと が すわって、ぶたい が よく みえる ように なりました。",
+    "extraExampleMeaning": "Setelah orang di depan duduk, panggung terlihat jelas.",
+    "note": "舞台が見える menjelaskan apa yang tampak dari tempat kita berada. 舞台を見る berarti sengaja menonton panggung. Bedakan juga 広く見える: ruangan tampak luas, yaitu kesan tentang sifatnya."
+  },
+  {
+    "id": "n4-v-17",
+    "term": "または",
+    "reading": "または",
+    "meaning": "atau (menghubungkan pilihan)",
+    "category": "Hubungan informasi",
+    "example": "名前は鉛筆またはペンで書いてください。",
+    "exampleReading": "なまえ は えんぴつ または ペン で かいて ください。",
+    "exampleMeaning": "Tulislah nama dengan pensil atau pena.",
+    "extraExample": "申し込みは電話またはメールで受け付けます。",
+    "extraExampleReading": "もうしこみ は でんわ または メール で うけつけます。",
+    "extraExampleMeaning": "Pendaftaran diterima lewat telepon atau surel.",
+    "note": "または menawarkan alternatif, lazim pada petunjuk tertulis. Pada contoh pendaftaran, satu cara cukup. また di awal kalimat dapat menambahkan informasi; jangan menghilangkan は jika maksudnya menyajikan pilihan."
+  },
+  {
+    "id": "n4-v-18",
+    "term": "たとえば",
+    "reading": "たとえば",
+    "meaning": "misalnya (memberi contoh)",
+    "category": "Hubungan informasi",
+    "example": "この店では、たとえば古い時計を直してもらえます。",
+    "exampleReading": "この みせ では、たとえば ふるい とけい を なおして もらえます。",
+    "exampleMeaning": "Di toko ini, misalnya, kita bisa meminta jam lama diperbaiki.",
+    "extraExample": "白い花、たとえば白いバラを飾りましょう。",
+    "extraExampleReading": "しろい はな、たとえば しろい バラ を かざりましょう。",
+    "extraExampleMeaning": "Mari kita pasang bunga putih, misalnya mawar putih, sebagai hiasan.",
+    "note": "たとえば memperkenalkan satu contoh dari kemungkinan yang ada. Mawar bukan satu-satunya bunga putih. Berbeda dengan まず yang memperkenalkan langkah pertama."
+  },
+  {
+    "id": "n4-v-19",
+    "term": "そんなに",
+    "reading": "そんなに",
+    "meaning": "sampai sebegitu / sedemikian",
+    "category": "Derajat dan perbandingan",
+    "example": "この坂は長いですが、そんなに急ではありません。",
+    "exampleReading": "この さか は ながい です が、そんなに きゅう では ありません。",
+    "exampleMeaning": "Tanjakan ini panjang, tapi tidak securam itu.",
+    "extraExample": "そんなに重いなら、二人で持ちましょう。",
+    "extraExampleReading": "そんなに おもい なら、ふたり で もちましょう。",
+    "extraExampleMeaning": "Kalau seberat itu, mari kita angkat berdua.",
+    "note": "そんなに menerangkan derajat sifat atau tindakan. Bentuk negatif berarti tidak sampai sebegitu; pada kalimat positif maknanya tetap sebegitu. Bedakan そんな荷物 (barang seperti itu) dari そんなに重い荷物 (barang yang seberat itu)."
   }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
@@ -80,7 +150,11 @@ for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)O
 const stop=new Set(['yang','atau','dari','untuk','dengan','secara','dalam','menurut','pembicara']);
 function allowed(a,b){
   if(a.id===b.id||(a.term||a.kanji)===(b.term||b.kanji)||a.quizGroup&&a.quizGroup===b.quizGroup)return false;
-  const words=c=>String(c.meaning||'').toLowerCase().replace(/\([^)]*\)/g,' ').split(/[^a-z]+/).filter(w=>w.length>=4&&!stop.has(w));
+  const words=c=>{
+    const gloss=String(c.meaning||'').toLowerCase().replace(/\([^)]*\)/g,' ').trim();
+    const tokens=gloss.split(/[^a-z]+/).filter(w=>w.length>=4&&!stop.has(w));
+    return tokens.length?tokens:gloss?[gloss]:[]; // A short conjunction such as ‘atau’ is itself the gloss.
+  };
   const x=words(a),y=words(b);return x.length>0&&y.length>0&&!x.some(w=>y.includes(w));
 }
 function primaryReading(c){return String(c.reading||c.term||c.kanji||'').split('・')[0].trim()}
