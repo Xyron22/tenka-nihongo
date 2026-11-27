@@ -279,3 +279,5 @@ Validation: [content CI 45966253469](https://github.com/Xyron22/tenka-nihongo/ac
 ## Stage 10A-24 — Starting school and graduating
 
 New cards n4-v-34/35 contrast 学校に入学する (enrollment, not entering a building) with 学校を卒業する (graduating, not passing an individual exam). Two original Japanese/kana/Indonesian examples per card feed the existing flashcard and contextual practice flows. Both headwords were absent from installed N5/N4 vocabulary before this batch. The ledger links both publisher mappings for each sense. These scoped comparisons do not close the independent inventory review or N4.
+
+[Content CI 45977014338](https://github.com/Xyron22/tenka-nihongo/actions/runs/45977014338) passed at `1bdcde4`. Local syntax and regressions passed; all 35 vocabulary cards were reached in 81 written/listening sessions across correct, wrong and timeout paths. Runner browser reports verified N4/N5/Kaigo at 320/390/720/1280/1440 px with zero errors; source hashes matched. Deployment skipped.
