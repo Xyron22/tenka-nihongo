@@ -291,3 +291,5 @@ New cards n4-v-36/37 teach transferring from A to B versus simply boarding, and 
 ## Stage 10A-26 — Announcing a decision versus making one
 
 Cards n4-v-38/39 contrast 日が決まる and 日を決める using the same trip date from two perspectives. The second contexts cover an unresolved meeting place and a group choosing a room. Each example has authored kana and Indonesian meaning. JLPT Sensei rows 216–217 and the E-Japanese N4 vocabulary reference independently list both verbs; links are recorded per sense. Neither headword/reading duplicated an installed N5 or N4 vocabulary card. Full inventory reconciliation remains open; progress IDs retained.
+
+[Content CI 46008063686](https://github.com/Xyron22/tenka-nihongo/actions/runs/46008063686) passed on `3fc6cba`. Local syntax and full regressions passed. All 39 vocabulary cards were exercised in 102 written/listening sessions across correct, wrong and timeout paths. The N4/N5/Kaigo browser reports passed at 320/390/720/1280/1440 px and matched the tested sources. Deployment skipped.
