@@ -387,6 +387,48 @@ const rows=[
   "extraExampleReading": "この はこ は おもい です よ。おとさないで ください。",
   "extraExampleMeaning": "Kotak ini berat. Tolong jangan sampai menjatuhkannya.",
   "note": "Dalam 鍵を落とす, を menandai benda yang dijatuhkan. 落とす bisa dipakai untuk kejadian yang tidak disengaja. Jika hanya melihat kuncinya jatuh tanpa menyebut pelakunya, katakan 鍵が落ちた."
+},
+{
+  "id": "n4-v-46",
+  "term": "案内",
+  "reading": "あんない",
+  "meaning": "memandu atau menunjukkan jalan",
+  "category": "Tempat dan situasi",
+  "example": "受付の人が私を会議室まで案内してくれました。",
+  "exampleReading": "うけつけ の ひと が わたし を かいぎしつ まで あんない して くれました。",
+  "exampleMeaning": "Petugas resepsionis mengantar saya sampai ke ruang rapat.",
+  "extraExample": "初めて来た友達に町を案内します。",
+  "extraExampleReading": "はじめて きた ともだち に まち を あんない します。",
+  "extraExampleMeaning": "Saya akan mengajak teman yang baru pertama kali datang berkeliling kota.",
+  "note": "Dalam 人を場所まで案内する, を menandai orang yang dipandu. Dalam 友達に町を案内する, に menandai orangnya dan を menandai tempat yang diperkenalkan. 道を教える cukup memberi petunjuk arah, tanpa harus ikut berjalan."
+},
+{
+  "id": "n4-v-47",
+  "term": "安心",
+  "reading": "あんしん",
+  "meaning": "rasa lega atau tenang setelah kekhawatiran berkurang",
+  "category": "Tempat dan situasi",
+  "example": "弟から電話が来て、安心しました。",
+  "exampleReading": "おとうと から でんわ が きて、あんしん しました。",
+  "exampleMeaning": "Saya merasa lega setelah adik laki-laki saya menelepon.",
+  "extraExample": "先生がそばにいると、安心して話せます。",
+  "extraExampleReading": "せんせい が そば に いる と、あんしん して はなせます。",
+  "extraExampleMeaning": "Kalau guru ada di dekat saya, saya bisa berbicara dengan tenang.",
+  "note": "安心する menjelaskan perasaan seseorang. 安心して話す berarti berbicara tanpa khawatir. Merasa tenang berbeda dari mengatakan bahwa suatu tempat aman, yaitu 安全だ."
+},
+{
+  "id": "n4-v-48",
+  "term": "安全",
+  "reading": "あんぜん",
+  "meaning": "aman dari bahaya",
+  "category": "Tempat dan situasi",
+  "example": "ここは車が通らないので、子どもが遊ぶのに安全です。",
+  "exampleReading": "ここ は くるま が とおらない ので、こども が あそぶ の に あんぜん です。",
+  "exampleMeaning": "Karena tidak ada mobil yang lewat, tempat ini aman untuk anak-anak bermain.",
+  "extraExample": "道を渡る前に、左右を見て安全を確かめます。",
+  "extraExampleReading": "みち を わたる まえ に、さゆう を みて あんぜん を たしかめます。",
+  "extraExampleMeaning": "Sebelum menyeberang, saya melihat ke kiri dan ke kanan untuk memastikan keadaan aman.",
+  "note": "Gunakan 安全な sebelum kata benda, misalnya 安全な場所. 安全を確かめる berarti memastikan tidak ada bahaya. Untuk menyatakan perasaan lega sesudah memeriksanya, gunakan 安心した."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

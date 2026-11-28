@@ -3,7 +3,7 @@
   "checked": "2026-11-28",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "45 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "48 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -973,6 +973,81 @@
           "source": "japanesetest4you",
           "level": "N4",
           "topic": "落とす",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-46",
+      "term": "案内",
+      "role": "introduced",
+      "scope": "Leading a visitor to a destination or showing them around a place.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "案内",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "案内",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-47",
+      "term": "安心",
+      "role": "introduced",
+      "scope": "Relief or peace of mind, including acting without worry.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "安心",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "安心",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-48",
+      "term": "安全",
+      "role": "introduced",
+      "scope": "Safety from danger, as a condition of a place or a situation.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "安全",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "安全",
           "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
         }
       ],
