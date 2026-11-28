@@ -429,6 +429,34 @@ const rows=[
   "extraExampleReading": "みち を わたる まえ に、さゆう を みて あんぜん を たしかめます。",
   "extraExampleMeaning": "Sebelum menyeberang, saya melihat ke kiri dan ke kanan untuk memastikan keadaan aman.",
   "note": "Gunakan 安全な sebelum kata benda, misalnya 安全な場所. 安全を確かめる berarti memastikan tidak ada bahaya. Untuk menyatakan perasaan lega sesudah memeriksanya, gunakan 安心した."
+},
+{
+  "id": "n4-v-49",
+  "term": "浅い",
+  "reading": "あさい",
+  "meaning": "dangkal",
+  "category": "Ukuran dan bentuk",
+  "example": "この皿は浅いので、スープは少ししか入りません。",
+  "exampleReading": "この さら は あさい ので、すーぷ は すこし しか はいりません。",
+  "exampleMeaning": "Karena piring ini dangkal, hanya sedikit sup yang bisa ditampung.",
+  "extraExample": "川は橋の近くだけ浅くなっています。",
+  "extraExampleReading": "かわ は はし の ちかく だけ あさく なって います。",
+  "extraExampleMeaning": "Sungai itu dangkal hanya di dekat jembatan.",
+  "note": "浅い menjelaskan jarak yang pendek dari permukaan atau tepi ke dasar. Piring yang lebar tetap bisa dangkal. Untuk lebar atau sempitnya suatu ruang, gunakan 広い atau 狭い."
+},
+{
+  "id": "n4-v-50",
+  "term": "深い",
+  "reading": "ふかい",
+  "meaning": "dalam (jarak ke dasar)",
+  "category": "Ukuran dan bentuk",
+  "example": "スープがこぼれないように、深い皿を使いましょう。",
+  "exampleReading": "すーぷ が こぼれない よう に、ふかい さら を つかいましょう。",
+  "exampleMeaning": "Supaya supnya tidak tumpah, mari gunakan piring yang dalam.",
+  "extraExample": "この箱は思ったより深くて、底にある鍵に手が届きません。",
+  "extraExampleReading": "この はこ は おもった より ふかくて、そこ に ある かぎ に て が とどきません。",
+  "extraExampleMeaning": "Kotak ini lebih dalam dari yang saya kira, sehingga tangan saya tidak bisa menjangkau kunci di dasarnya.",
+  "note": "深い menjelaskan jarak yang jauh ke dasar. 深い箱 tidak harus lebar. Gunakan 高い jika yang dibicarakan adalah tinggi benda dari luar. Sebelum kata benda, langsung tulis 深い皿 tanpa な."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

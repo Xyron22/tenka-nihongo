@@ -3,7 +3,7 @@
   "checked": "2026-11-28",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "48 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "50 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -1049,6 +1049,56 @@
           "level": "N4",
           "topic": "安全",
           "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-49",
+      "term": "浅い",
+      "role": "introduced",
+      "scope": "Shallow physical depth, distinct from width.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "浅い",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "浅い",
+          "url": "https://japanesetest4you.com/flashcard/%E6%B5%85%E3%81%84-asai/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-50",
+      "term": "深い",
+      "role": "introduced",
+      "scope": "Deep physical depth in a vessel or container; not exterior height.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "深い",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "深い",
+          "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E6%B7%B1%E3%81%84-fukai/"
         }
       ],
       "practice": [
