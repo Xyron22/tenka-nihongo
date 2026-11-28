@@ -315,3 +315,5 @@ Cards n4-v-44/45 compare the same key falling from a bag (鍵が落ちる) with 
 ## Stage 10A-30 — Guiding a visitor, reassurance and safety
 
 JLPT Sensei rows 14–16 and the corresponding consecutive JapaneseTest4You entries match three missing headwords/readings: 案内, 安心 and 安全. Cards n4-v-46 through n4-v-48 distinguish guiding someone from giving directions and feeling reassured from an objectively safe situation. Six original JP/kana/Indonesian contexts reach the existing flashcard, written and listening flows. The shared reference entry 上がる (rise) already has N5 prerequisite n5-v-22-gaps-018; no new card or progress ID was assigned for that sense. These decisions cover only the checked rows; full inventory reconciliation stays open.
+
+[Content CI 46112042789](https://github.com/Xyron22/tenka-nihongo/actions/runs/46112042789) passed on `c6ba46f`. All 48 vocabulary cards were reached across 111 written/listening sessions, including correct, wrong and timeout paths. N4/N5/Kaigo browser reports passed at 320/390/720/1280/1440 px and matched source hashes. Deployment skipped.
