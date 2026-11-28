@@ -309,3 +309,5 @@ Cards n4-v-42/43 contrast a broken object returning to service (直る) with ill
 ## Stage 10A-29 — Something falls versus someone drops it
 
 Cards n4-v-44/45 compare the same key falling from a bag (鍵が落ちる) with a person dropping the key (鍵を落とす). Further contexts show the landing place and a request not to drop a heavy box. The transitive form does not imply intent. Each card has two original Japanese/kana/Indonesian contexts. Both meanings were checked against JLPT Sensei and JapaneseTest4You; neither headword nor reading duplicated an installed N5 or N4 card. This batch covers the physical senses only. Full vocabulary reconciliation remains open.
+
+[Content CI 46086273243](https://github.com/Xyron22/tenka-nihongo/actions/runs/46086273243) passed on `e4112a0`. All 45 vocabulary cards were reached across 90 written/listening sessions, including correct, wrong and timeout paths. N4/N5/Kaigo browser reports passed at 320/390/720/1280/1440 px and matched source hashes. Deployment skipped.
