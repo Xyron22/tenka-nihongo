@@ -351,3 +351,5 @@ Cards n4-v-57/58 distinguish 厳しい rules or expectations from calling hurtfu
 ## Stage 10A-36 — Rare sights versus something amiss
 
 Cards n4-v-59/60 contrast 珍しい (April snow or an uncommon bird) with おかしい (a stopped clock or a receipt total that needs checking). Each has two original JP/kana/Indonesian contexts. JLPT Sensei and JapaneseTest4You independently list both words; the reference spelling 可笑しい maps to the single kana headword おかしい. The humorous sense is noted but not counted as another objective. No matching headword or reading was present in the installed N5/N4 vocabulary. Independent inventory reconciliation remains open.
+
+[Content CI 46993125816](https://github.com/Xyron22/tenka-nihongo/actions/runs/46993125816) passed on `0d511c7`. Syntax and regressions passed. All 60 vocabulary cards were reached in 138 written/listening sessions across correct, wrong and timeout paths; existing progress was preserved. The browser audit checked all 60 N4 vocabulary cards at each of 320/390/720/1280/1440 px. The N4, N5 and Kaigo reports had no errors and matched source hashes. Deployment skipped.
