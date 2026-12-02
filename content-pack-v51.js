@@ -485,6 +485,34 @@ const rows=[
   "extraExampleReading": "この えいが は さいご に いぬ が いなく なる ので、かなしい です。",
   "extraExampleMeaning": "Film ini menyedihkan karena anjingnya menghilang di akhir cerita.",
   "note": "悲しい bisa menjelaskan perasaanmu atau cerita yang membuatmu sedih. Untuk mengatakan “jadi sedih”, ubah い menjadi く: 悲しくなる. Kalau perasaanmu timbul karena salah tingkah di depan orang, 恥ずかしい lebih tepat."
+},
+{
+  "id": "n4-v-53",
+  "term": "硬い",
+  "reading": "かたい",
+  "meaning": "keras (tekstur)",
+  "category": "Tekstur",
+  "example": "このパンは昨日より硬いです。",
+  "exampleReading": "この ぱん は きのう より かたい です。",
+  "exampleMeaning": "Roti ini lebih keras daripada kemarin.",
+  "extraExample": "この椅子は座るところが硬いので、クッションを使っています。",
+  "extraExampleReading": "この いす は すわる ところ が かたい ので、くっしょん を つかって います。",
+  "extraExampleMeaning": "Karena dudukan kursi ini keras, saya memakai bantalan.",
+  "note": "Gunakan 硬い untuk benda yang terasa keras saat ditekan atau digigit. Kalau soal ujian terasa sulit, gunakan 難しい."
+},
+{
+  "id": "n4-v-54",
+  "term": "柔らかい",
+  "reading": "やわらかい",
+  "meaning": "lunak / empuk",
+  "category": "Tekstur",
+  "example": "このパンは中が柔らかいです。",
+  "exampleReading": "この ぱん は なか が やわらかい です。",
+  "exampleMeaning": "Bagian dalam roti ini empuk.",
+  "extraExample": "にんじんが柔らかくなるまで煮てください。",
+  "extraExampleReading": "にんじん が やわらかく なる まで にて ください。",
+  "extraExampleMeaning": "Masak wortelnya dalam air sampai empuk.",
+  "note": "柔らかいパン berarti roti yang empuk. Untuk perubahan tekstur, pakai 柔らかくなる (menjadi empuk). Jangan tertukar dengan 優しい yang berarti baik hati saat menggambarkan orang."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

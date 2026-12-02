@@ -3,7 +3,7 @@
   "checked": "2026-12-02",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "52 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "54 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -1148,6 +1148,56 @@
           "source": "japanesetest4you",
           "level": "N4",
           "topic": "悲しい",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-53",
+      "term": "硬い",
+      "role": "introduced",
+      "scope": "Physical hardness of bread and a chair seat.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "硬い",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "硬い",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-54",
+      "term": "柔らかい",
+      "role": "introduced",
+      "scope": "Physical softness of bread and vegetables after cooking.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "柔らかい",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "柔らかい",
           "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
         }
       ],
