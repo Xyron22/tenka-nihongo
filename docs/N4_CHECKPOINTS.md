@@ -321,3 +321,5 @@ JLPT Sensei rows 14–16 and the corresponding consecutive JapaneseTest4You entr
 ## Stage 10A-31 — Describing physical depth
 
 New stable cards n4-v-49/50 introduce 浅い and 深い, the first two entries in the JLPT Sensei N4 i-adjective inventory. JapaneseTest4You independently lists both. A pair of soup-dish examples contrasts usable depth, followed by a river and a box; notes distinguish depth from width and exterior height. Both cards have two JP/kana/Indonesian contexts for written/listening practice. Neither term nor reading duplicated an installed N5/N4 card. Only physical depth is mapped; figurative uses and full vocabulary reconciliation remain outside this checkpoint.
+
+[Content CI 46138310054](https://github.com/Xyron22/tenka-nihongo/actions/runs/46138310054) passed on `5eafa23`. Syntax and regressions passed. All 50 vocabulary cards were reached in 141 written/listening sessions across correct, wrong and timeout paths. The N4 browser audit checked all 50 cards at each of 320/390/720/1280/1440 px; N4/N5/Kaigo reports had no errors and their source hashes matched. Deployment skipped.
