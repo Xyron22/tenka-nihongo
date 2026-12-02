@@ -457,6 +457,34 @@ const rows=[
   "extraExampleReading": "この はこ は おもった より ふかくて、そこ に ある かぎ に て が とどきません。",
   "extraExampleMeaning": "Kotak ini lebih dalam dari yang saya kira, sehingga tangan saya tidak bisa menjangkau kunci di dasarnya.",
   "note": "深い menjelaskan jarak yang jauh ke dasar. 深い箱 tidak harus lebar. Gunakan 高い jika yang dibicarakan adalah tinggi benda dari luar. Sebelum kata benda, langsung tulis 深い皿 tanpa な."
+},
+{
+  "id": "n4-v-51",
+  "term": "恥ずかしい",
+  "reading": "はずかしい",
+  "meaning": "malu",
+  "category": "Perasaan",
+  "example": "みんなの前で名前を間違えて、恥ずかしかったです。",
+  "exampleReading": "みんな の まえ で なまえ を まちがえて、はずかしかった です。",
+  "exampleMeaning": "Saya malu karena salah menyebut nama di depan semua orang.",
+  "extraExample": "初めて書いた手紙を見せるのは、ちょっと恥ずかしいです。",
+  "extraExampleReading": "はじめて かいた てがみ を みせる の は、ちょっと はずかしい です。",
+  "extraExampleMeaning": "Saya agak malu memperlihatkan surat pertama yang saya tulis.",
+  "note": "Gunakan 恥ずかしい saat merasa malu, misalnya karena melakukan kesalahan di depan orang. Untuk mengatakan bahwa kamu sedih, gunakan 悲しい. Bentuk lampau 恥ずかしかった berarti “waktu itu saya malu”."
+},
+{
+  "id": "n4-v-52",
+  "term": "悲しい",
+  "reading": "かなしい",
+  "meaning": "sedih",
+  "category": "Perasaan",
+  "example": "友だちが遠くの町に引っ越すと聞いて、悲しくなりました。",
+  "exampleReading": "ともだち が とおく の まち に ひっこす と きいて、かなしく なりました。",
+  "exampleMeaning": "Saya jadi sedih saat mendengar teman saya akan pindah ke kota yang jauh.",
+  "extraExample": "この映画は最後に犬がいなくなるので、悲しいです。",
+  "extraExampleReading": "この えいが は さいご に いぬ が いなく なる ので、かなしい です。",
+  "extraExampleMeaning": "Film ini menyedihkan karena anjingnya menghilang di akhir cerita.",
+  "note": "悲しい bisa menjelaskan perasaanmu atau cerita yang membuatmu sedih. Untuk mengatakan “jadi sedih”, ubah い menjadi く: 悲しくなる. Kalau perasaanmu timbul karena salah tingkah di depan orang, 恥ずかしい lebih tepat."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-11-28",
+  "checked": "2026-12-02",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "50 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "52 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -1099,6 +1099,56 @@
           "level": "N4",
           "topic": "深い",
           "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E6%B7%B1%E3%81%84-fukai/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-51",
+      "term": "恥ずかしい",
+      "role": "introduced",
+      "scope": "Feeling embarrassed about a mistake or self-conscious about showing something personal.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "恥ずかしい",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "恥ずかしい",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-52",
+      "term": "悲しい",
+      "role": "introduced",
+      "scope": "Sadness at a separation or in response to a story.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "悲しい",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "悲しい",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
         }
       ],
       "practice": [
