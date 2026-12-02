@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "56 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "58 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -1248,6 +1248,56 @@
           "source": "japanesetest4you",
           "level": "N4",
           "topic": "苦い",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-57",
+      "term": "厳しい",
+      "role": "introduced",
+      "scope": "Strict expectations about punctuality or strict rules.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "厳しい",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "厳しい",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-58",
+      "term": "酷い",
+      "role": "introduced",
+      "scope": "Condemning cruel speech or treatment; not neutral strictness.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "酷い",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "酷い",
           "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
         }
       ],

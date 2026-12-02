@@ -541,6 +541,34 @@ const rows=[
   "extraExampleReading": "この ちょこれーと は あまく なくて、にがい です。",
   "extraExampleMeaning": "Cokelat ini tidak manis, rasanya pahit.",
   "note": "苦い menjelaskan rasa yang kamu kecap. Bedakan 苦いお茶 (teh pahit) dari お茶が苦手です (saya kurang suka teh): yang kedua menyatakan selera, bukan rasa tehnya."
+},
+{
+  "id": "n4-v-57",
+  "term": "厳しい",
+  "reading": "きびしい",
+  "meaning": "tegas / ketat",
+  "category": "Sikap dan aturan",
+  "example": "先生は時間に厳しいので、みんな授業の前に来ます。",
+  "exampleReading": "せんせい は じかん に きびしい ので、みんな じゅぎょう の まえ に きます。",
+  "exampleMeaning": "Guru kami tegas soal waktu, jadi semua datang sebelum pelajaran dimulai.",
+  "extraExample": "この寮は前に住んでいた寮より規則が厳しいです。",
+  "extraExampleReading": "この りょう は まえ に すんで いた りょう より きそく が きびしい です。",
+  "extraExampleMeaning": "Aturan asrama ini lebih ketat daripada aturan asrama tempat saya tinggal dulu.",
+  "note": "時間に厳しい berarti tegas soal ketepatan waktu. Orang yang tegas belum tentu memperlakukan orang lain dengan buruk. Untuk mengeluhkan perlakuan yang keterlaluan, gunakan ひどい."
+},
+{
+  "id": "n4-v-58",
+  "term": "酷い",
+  "reading": "ひどい",
+  "meaning": "keterlaluan / kejam",
+  "category": "Sikap dan aturan",
+  "example": "友だちが失敗したとき、みんなで笑うのはひどいです。",
+  "exampleReading": "ともだち が しっぱい した とき、みんな で わらう の は ひどい です。",
+  "exampleMeaning": "Menertawakan teman beramai-ramai saat dia melakukan kesalahan itu keterlaluan.",
+  "extraExample": "妹にひどいことを言ってしまったので、すぐに謝りました。",
+  "extraExampleReading": "いもうと に ひどい こと を いって しまった ので、すぐ に あやまりました。",
+  "extraExampleMeaning": "Saya terlanjur mengatakan hal yang menyakitkan kepada adik perempuan saya, jadi saya langsung meminta maaf.",
+  "note": "酷い juga ditulis ひどい. Dalam dua contoh ini, pembicara mengecam perlakuan atau ucapan yang menyakiti orang. Kalau maksudmu hanya aturan yang ketat, gunakan 厳しい."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
