@@ -569,6 +569,34 @@ const rows=[
   "extraExampleReading": "いもうと に ひどい こと を いって しまった ので、すぐ に あやまりました。",
   "extraExampleMeaning": "Saya terlanjur mengatakan hal yang menyakitkan kepada adik perempuan saya, jadi saya langsung meminta maaf.",
   "note": "酷い juga ditulis ひどい. Dalam dua contoh ini, pembicara mengecam perlakuan atau ucapan yang menyakiti orang. Kalau maksudmu hanya aturan yang ketat, gunakan 厳しい."
+},
+{
+  "id": "n4-v-59",
+  "term": "珍しい",
+  "reading": "めずらしい",
+  "meaning": "jarang dijumpai",
+  "category": "Pengamatan sehari-hari",
+  "example": "この町では、四月に雪が降るのは珍しいです。",
+  "exampleReading": "この まち では、しがつ に ゆき が ふる の は めずらしい です。",
+  "exampleMeaning": "Di kota ini, salju jarang turun pada bulan April.",
+  "extraExample": "朝の散歩で、珍しい鳥を見ました。",
+  "extraExampleReading": "あさ の さんぽ で、めずらしい とり を みました。",
+  "extraExampleMeaning": "Saat berjalan-jalan pagi, saya melihat burung yang jarang dijumpai.",
+  "note": "珍しい menunjukkan bahwa sesuatu jarang terlihat atau terjadi. 珍しい鳥 bisa menarik untuk dilihat; tidak ada kesan bahwa burung itu bermasalah."
+},
+{
+  "id": "n4-v-60",
+  "term": "おかしい",
+  "reading": "おかしい",
+  "meaning": "janggal / ada yang tidak beres",
+  "category": "Pengamatan sehari-hari",
+  "example": "時計がおかしいです。さっきからずっと三時です。",
+  "exampleReading": "とけい が おかしい です。さっき から ずっと さんじ です。",
+  "exampleMeaning": "Ada yang tidak beres dengan jamnya. Dari tadi jarumnya terus menunjukkan pukul tiga.",
+  "extraExample": "このレシートの金額はおかしいです。パンは一つしか買っていません。",
+  "extraExampleReading": "この れしーと の きんがく は おかしい です。ぱん は ひとつ しか かって いません。",
+  "extraExampleMeaning": "Jumlah di struk ini janggal. Saya hanya membeli satu roti.",
+  "note": "おかしい (juga ditulis 可笑しい) di sini menandakan ada sesuatu yang tidak sesuai dugaan dan perlu diperiksa. Jika maksudmu hanya jarang terjadi, gunakan 珍しい. Dalam konteks lain, おかしい juga bisa berarti lucu."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

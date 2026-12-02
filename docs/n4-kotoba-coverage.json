@@ -3,7 +3,7 @@
   "checked": "2026-12-03",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "58 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "60 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -1299,6 +1299,56 @@
           "level": "N4",
           "topic": "酷い",
           "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-59",
+      "term": "珍しい",
+      "role": "introduced",
+      "scope": "Rare occurrence or uncommon sight.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "珍しい",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "珍しい",
+          "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E7%8F%8D%E3%81%97%E3%81%84-mezurashii/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-60",
+      "term": "おかしい",
+      "role": "introduced",
+      "scope": "An apparent discrepancy; the humorous sense is not a separate practice target.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "可笑しい",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "可笑しい",
+          "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E5%8F%AF%E7%AC%91%E3%81%97%E3%81%84-okashii/"
         }
       ],
       "practice": [
