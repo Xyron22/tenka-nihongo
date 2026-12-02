@@ -339,3 +339,5 @@ Cards n4-v-53/54 contrast 硬い and 柔らかい using bread, a chair seat and 
 ## Stage 10A-34 — Sleepiness and bitter taste
 
 Cards n4-v-55/56 distinguish feeling sleepy from going to sleep and tasting bitterness from disliking a drink. Four authored JP/kana/Indonesian contexts enter flashcards and written/listening practice. JLPT Sensei i-adjective rows 11–12 and JapaneseTest4You independently list both senses; links are recorded per card. No existing N5/N4 vocabulary card matched either headword or reading. N4 remains OPEN.
+
+[Content CI 46873067792](https://github.com/Xyron22/tenka-nihongo/actions/runs/46873067792) passed on `bd5f956`. Syntax and regressions passed. All 56 cards were reached in 153 written/listening sessions across correct, wrong and timeout paths; saved progress remained readable. The N4 browser audit checked every vocabulary card at 320/390/720/1280/1440 px. The N4, N5 and Kaigo browser reports had no errors and matched source hashes. Deployment skipped.
