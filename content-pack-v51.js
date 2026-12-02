@@ -513,6 +513,34 @@ const rows=[
   "extraExampleReading": "にんじん が やわらかく なる まで にて ください。",
   "extraExampleMeaning": "Masak wortelnya dalam air sampai empuk.",
   "note": "柔らかいパン berarti roti yang empuk. Untuk perubahan tekstur, pakai 柔らかくなる (menjadi empuk). Jangan tertukar dengan 優しい yang berarti baik hati saat menggambarkan orang."
+},
+{
+  "id": "n4-v-55",
+  "term": "眠い",
+  "reading": "ねむい",
+  "meaning": "mengantuk",
+  "category": "Kondisi tubuh",
+  "example": "昨日はあまり寝なかったので、今朝はまだ眠いです。",
+  "exampleReading": "きのう は あまり ねなかった ので、けさ は まだ ねむい です。",
+  "exampleMeaning": "Kemarin saya kurang tidur, jadi pagi ini saya masih mengantuk.",
+  "extraExample": "本を読んでいるうちに、眠くなりました。",
+  "extraExampleReading": "ほん を よんで いる うち に、ねむく なりました。",
+  "extraExampleMeaning": "Saat sedang membaca buku, saya mulai mengantuk.",
+  "note": "眠い adalah keadaan saat kamu merasa ingin tidur. 寝る berarti pergi tidur. Orang yang mengatakan 眠いです masih bisa terjaga; もう寝ました berarti sudah tidur."
+},
+{
+  "id": "n4-v-56",
+  "term": "苦い",
+  "reading": "にがい",
+  "meaning": "pahit",
+  "category": "Rasa",
+  "example": "このお茶は少し苦いです。",
+  "exampleReading": "この おちゃ は すこし にがい です。",
+  "exampleMeaning": "Teh ini agak pahit.",
+  "extraExample": "このチョコレートは甘くなくて、苦いです。",
+  "extraExampleReading": "この ちょこれーと は あまく なくて、にがい です。",
+  "extraExampleMeaning": "Cokelat ini tidak manis, rasanya pahit.",
+  "note": "苦い menjelaskan rasa yang kamu kecap. Bedakan 苦いお茶 (teh pahit) dari お茶が苦手です (saya kurang suka teh): yang kedua menyatakan selera, bukan rasa tehnya."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

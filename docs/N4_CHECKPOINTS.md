@@ -335,3 +335,7 @@ Cards n4-v-51/52 teach 恥ずかしい after a public mistake or when showing a 
 Cards n4-v-53/54 contrast 硬い and 柔らかい using bread, a chair seat and simmered carrots. Four original contexts include authored kana and Indonesian. Two publisher lists independently include both headwords: JLPT Sensei i-adjectives (rows 6 and 21) and JapaneseTest4You N4 vocabulary; links are in the vocabulary ledger. No matching headword or reading was present among installed N5/N4 vocabulary cards. The scope is physical texture; existing progress targets are preserved and N4 remains OPEN.
 
 [Content CI 46867381715](https://github.com/Xyron22/tenka-nihongo/actions/runs/46867381715) passed on `745e672`. Syntax and regressions passed; all 54 cards were reached in 132 written/listening sessions across correct, wrong and timeout paths. Browser reports verified all 54 N4 cards at each of 320/390/720/1280/1440 px. N4/N5/Kaigo reports had no errors and matched source hashes. Deployment skipped.
+
+## Stage 10A-34 — Sleepiness and bitter taste
+
+Cards n4-v-55/56 distinguish feeling sleepy from going to sleep and tasting bitterness from disliking a drink. Four authored JP/kana/Indonesian contexts enter flashcards and written/listening practice. JLPT Sensei i-adjective rows 11–12 and JapaneseTest4You independently list both senses; links are recorded per card. No existing N5/N4 vocabulary card matched either headword or reading. N4 remains OPEN.
