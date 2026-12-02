@@ -327,3 +327,5 @@ New stable cards n4-v-49/50 introduce 浅い and 深い, the first two entries i
 ## Stage 10A-32 — Embarrassment and sadness
 
 Cards n4-v-51/52 teach 恥ずかしい after a public mistake or when showing a personal letter, and 悲しい at a separation or a sad ending. Four original JP/kana/Indonesian examples enter flashcards and written/listening practice. JLPT Sensei i-adjective rows 3 and 5 and JapaneseTest4You independently include these senses. Neither headword nor reading duplicated an installed N5/N4 card. Row 18, 嬉しい, matches N5 うれしい by reading and sense (n5-v-22-gaps-027); that progress target is retained without a duplicate. Full vocabulary reconciliation remains open.
+
+[Content CI 46817861190](https://github.com/Xyron22/tenka-nihongo/actions/runs/46817861190) passed on `baa50a1`. All 52 vocabulary cards were exercised in 159 written/listening sessions with correct, wrong and timeout paths; previously saved progress remained readable. Browser audits passed for N4, N5 and Kaigo at 320/390/720/1280/1440 px. The N4 audit checked all 52 vocabulary cards at every width. Recorded source hashes matched the tested commit; deployment was skipped.
