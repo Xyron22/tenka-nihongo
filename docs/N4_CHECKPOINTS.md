@@ -345,3 +345,5 @@ Cards n4-v-55/56 distinguish feeling sleepy from going to sleep and tasting bitt
 ## Stage 10A-35 — Strict expectations and hurtful treatment
 
 Cards n4-v-57/58 distinguish 厳しい rules or expectations from calling hurtful words or behaviour ひどい (酷い). Each has two original JP/kana/Indonesian contexts for written and listening practice. Both headwords occur in JLPT Sensei rows 7/4 and JapaneseTest4You. For 酷い the former gives a broad negative evaluation while the latter highlights cruelty; these cards teach the interpersonal use only. Neither headword nor reading duplicated an installed N5/N4 vocabulary card. N4 remains OPEN.
+
+[Content CI 46936253234](https://github.com/Xyron22/tenka-nihongo/actions/runs/46936253234) passed on `f592054`. Syntax and regressions passed. All 58 vocabulary cards were reached in 165 written/listening sessions across correct, wrong and timeout paths with existing progress preserved. Browser audits passed for N4, N5 and Kaigo at 320/390/720/1280/1440 px; every N4 vocabulary card was checked at every width. Recorded source hashes matched and deployment was skipped.
