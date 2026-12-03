@@ -359,3 +359,7 @@ Cards n4-v-59/60 contrast 珍しい (April snow or an uncommon bird) with おか
 Cards n4-v-61/62 contrast being alone on a dark road (怖い) with missing company at dinner after a move (寂しい). Additional contexts cover thunder and the moment friends leave. Four original JP/kana/Indonesian examples enter flashcards and written/listening practice. The ledger maps each headword to JLPT Sensei and JapaneseTest4You. Neither headword nor reading duplicated an installed N5/N4 vocabulary card. These cards cover feelings, not a full inventory of adjectives. N4 remains OPEN.
 
 [Content CI 47035467242](https://github.com/Xyron22/tenka-nihongo/actions/runs/47035467242) passed on `5228e4e`. Syntax and regressions passed. All 62 vocabulary cards were reached in 144 written/listening sessions across correct, wrong and timeout paths, with existing progress preserved. All 62 N4 vocabulary cards were checked at each of 320/390/720/1280/1440 px. N4/N5/Kaigo browser reports had no errors and matched source hashes. Deployment skipped.
+
+## Stage 10A-38 — Fine grains and visual beauty
+
+Cards n4-v-63/64 teach 細かい through sand grains and finely cut onion, and 美しい through a sunset and a snowy garden. Notes contrast particle size with the size of a whole object and beauty with cleanliness. Four original JP/kana/Indonesian examples enter flashcards and written/listening practice. Each entry maps to JLPT Sensei and JapaneseTest4You. Neither headword nor reading duplicated installed N5/N4 vocabulary; wider senses are outside this batch. N4 remains OPEN.

@@ -625,6 +625,34 @@ const rows=[
   "extraExampleReading": "ともだち が みんな かえった あと、きゅう に さびしく なりました。",
   "extraExampleMeaning": "Setelah semua teman pulang, saya tiba-tiba merasa kesepian.",
   "note": "一人で menjelaskan bahwa kamu sedang sendiri; 寂しい menjelaskan perasaanmu karena merindukan kehadiran seseorang. Tidak semua orang yang sedang sendiri merasa 寂しい."
+},
+{
+  "id": "n4-v-63",
+  "term": "細かい",
+  "reading": "こまかい",
+  "meaning": "halus / kecil-kecil",
+  "category": "Bentuk dan penampilan",
+  "example": "この浜の砂はとても細かいです。",
+  "exampleReading": "この はま の すな は とても こまかい です。",
+  "exampleMeaning": "Butiran pasir di pantai ini sangat halus.",
+  "extraExample": "玉ねぎを細かく切って、スープに入れました。",
+  "extraExampleReading": "たまねぎ を こまかく きって、すーぷ に いれました。",
+  "extraExampleMeaning": "Saya memotong bawang bombai kecil-kecil lalu memasukkannya ke sup.",
+  "note": "小さい玉ねぎ berarti satu bawang berukuran kecil. 玉ねぎを細かく切る menjelaskan ukuran potongannya: bawangnya bisa besar, tetapi dipotong kecil-kecil."
+},
+{
+  "id": "n4-v-64",
+  "term": "美しい",
+  "reading": "うつくしい",
+  "meaning": "indah",
+  "category": "Bentuk dan penampilan",
+  "example": "橋の上から美しい夕焼けが見えました。",
+  "exampleReading": "はし の うえ から うつくしい ゆうやけ が みえました。",
+  "exampleMeaning": "Dari atas jembatan terlihat langit senja yang indah.",
+  "extraExample": "雪が降ったあとの庭は、とても美しかったです。",
+  "extraExampleReading": "ゆき が ふった あと の にわ は、とても うつくしかった です。",
+  "extraExampleMeaning": "Taman itu sangat indah setelah salju turun.",
+  "note": "Langsung letakkan 美しい sebelum kata benda: 美しい庭. Ungkapan yang mirip adalah きれいな庭. Untuk mengatakan meja sudah bersih setelah dilap, gunakan きれいになりました."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
