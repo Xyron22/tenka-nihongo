@@ -697,6 +697,34 @@ const rows=[
   "extraExampleReading": "そぼ は しゃしん を いちまいずつ ていねいに つつみました。",
   "extraExampleMeaning": "Nenek membungkus foto-foto itu satu per satu dengan hati-hati.",
   "note": "丁寧な言葉 menjelaskan bahasa yang sopan. 丁寧に包む menjelaskan cara membungkus dengan teliti. Walau bacaannya berakhir dengan い, gunakan な sebelum kata benda dan に sebelum kata kerja."
+},
+{
+  "id": "n4-v-68",
+  "term": "不便",
+  "reading": "ふべん",
+  "meaning": "tidak praktis / menyulitkan",
+  "category": "Kemudahan dan batas kemampuan",
+  "example": "この町は夜のバスが少なくて、不便です。",
+  "exampleReading": "この まち は よる の ばす が すくなくて、ふべん です。",
+  "exampleMeaning": "Di kota ini bus malam jarang lewat, jadi bepergian tidak praktis.",
+  "extraExample": "近くに店がないので、買い物に不便な場所です。",
+  "extraExampleReading": "ちかく に みせ が ない ので、かいもの に ふべんな ばしょ です。",
+  "extraExampleMeaning": "Karena tidak ada toko di dekat sini, tempat ini kurang praktis untuk berbelanja.",
+  "note": "便利 berarti praktis. 不便 menunjukkan ada hambatan: kalau busnya jarang, kamu masih bisa pergi, tetapi harus menunggu lama."
+},
+{
+  "id": "n4-v-69",
+  "term": "無理",
+  "reading": "むり",
+  "meaning": "tidak sanggup / tidak mungkin dalam kondisi itu",
+  "category": "Kemudahan dan batas kemampuan",
+  "example": "この机を一人で運ぶのは無理です。",
+  "exampleReading": "この つくえ を ひとり で はこぶ の は むり です。",
+  "exampleMeaning": "Saya tidak sanggup mengangkat dan memindahkan meja ini sendirian.",
+  "extraExample": "駅まで歩いて二十分かかるので、五分で着くのは無理です。",
+  "extraExampleReading": "えき まで あるいて にじゅっぷん かかる ので、ごふん で つく の は むり です。",
+  "extraExampleMeaning": "Jalan kaki ke stasiun perlu dua puluh menit, jadi tidak mungkin tiba dalam lima menit.",
+  "note": "難しい berarti sulit, tetapi mungkin masih bisa dilakukan. 無理です menyatakan bahwa syarat saat ini melampaui kemampuan atau waktu yang tersedia."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

@@ -375,3 +375,9 @@ Cards n4-v-65/66 teach praise for a performance or idea (素晴らしい) and a 
 ## Stage 10A-40 — Polite words and careful handling
 
 Card n4-v-67 introduces 丁寧 (ていねい). Two original JP/kana/Indonesian contexts contrast 丁寧な言葉 at reception with 丁寧に包む when wrapping photos. Both publisher mappings are recorded in the vocabulary ledger; no installed N5/N4 headword or reading duplicated this card. The existing all-target written/listening and flashcard regressions exercise the new stable ID. N4 remains OPEN. Browser reports committed at the prior checkpoint cover 66 cards; the Actions browser audit for this content commit is the evidence for card 67.
+
+[Stage 10A-40 CI](https://github.com/Xyron22/tenka-nihongo/actions/runs/47194158525) passed on `0342980`.
+
+## Stage 10A-41 — Inconvenient or infeasible?
+
+Cards n4-v-68/69 contrast 不便 (inconvenient transport and shopping) with 無理 (beyond one person’s strength or the available time). Each adds two original JP/kana/Indonesian contexts. The first builds on N5 便利 without duplicating its progress ID. Independent publisher matches are recorded per card; neither new term nor reading duplicated an installed N4/N5 card. The existing all-target regressions exercise both IDs in writing, listening, flashcards and saved progress. The browser audit in the Actions run for this commit covers the updated deck. N4 remains OPEN.
