@@ -369,3 +369,5 @@ Cards n4-v-63/64 teach 細かい through sand grains and finely cut onion, and �
 ## Stage 10A-39 — Praise and intensity
 
 Cards n4-v-65/66 teach praise for a performance or idea (素晴らしい) and a strong impression from heavy rain or a handmade boat (すごい). Four original JP/kana/Indonesian contexts enter flashcards and written/listening practice. Both publishers in the ledger list 凄い; its kana spelling maps to one card. Neither word duplicated an installed N5/N4 headword or reading. Their positive senses overlap, so the two cards cannot compete as quiz options. Full independent lexical reconciliation remains open.
+
+[Content CI 47124768757](https://github.com/Xyron22/tenka-nihongo/actions/runs/47124768757) passed on `40d78f1`. Syntax and regression checks passed; written and listening quizzes reached all 66 cards across 267 sessions covering correct answers, wrong answers and timeouts. Saved progress survived reload. Browser checks covered all 66 N4 vocabulary cards at each of 320/390/720/1280/1440 px. N4, N5 and Kaigo reports matched tested source hashes and recorded no browser errors. Deployment skipped.
