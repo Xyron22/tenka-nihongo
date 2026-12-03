@@ -363,3 +363,5 @@ Cards n4-v-61/62 contrast being alone on a dark road (怖い) with missing compa
 ## Stage 10A-38 — Fine grains and visual beauty
 
 Cards n4-v-63/64 teach 細かい through sand grains and finely cut onion, and 美しい through a sunset and a snowy garden. Notes contrast particle size with the size of a whole object and beauty with cleanliness. Four original JP/kana/Indonesian examples enter flashcards and written/listening practice. Each entry maps to JLPT Sensei and JapaneseTest4You. Neither headword nor reading duplicated installed N5/N4 vocabulary; wider senses are outside this batch. N4 remains OPEN.
+
+[Content CI 47065736405](https://github.com/Xyron22/tenka-nihongo/actions/runs/47065736405) passed on `9f1ebb5`. Syntax and regressions passed; all 64 vocabulary cards were reached in 222 written/listening sessions across correct, wrong and timeout paths, with existing progress preserved. The browser audit checked all 64 N4 cards at each of 320/390/720/1280/1440 px. N4/N5/Kaigo reports had no errors and matched source hashes. Deployment skipped.
