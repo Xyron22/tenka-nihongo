@@ -653,6 +653,36 @@ const rows=[
   "extraExampleReading": "ゆき が ふった あと の にわ は、とても うつくしかった です。",
   "extraExampleMeaning": "Taman itu sangat indah setelah salju turun.",
   "note": "Langsung letakkan 美しい sebelum kata benda: 美しい庭. Ungkapan yang mirip adalah きれいな庭. Untuk mengatakan meja sudah bersih setelah dilap, gunakan きれいになりました."
+},
+{
+  "id": "n4-v-65",
+  "term": "素晴らしい",
+  "reading": "すばらしい",
+  "meaning": "luar biasa bagusnya",
+  "category": "Pujian dan kesan",
+  "quizGroup": "strong-impression",
+  "example": "みんなで力を合わせて、素晴らしい劇を作りました。",
+  "exampleReading": "みんな で ちから を あわせて、すばらしい げき を つくりました。",
+  "exampleMeaning": "Kami bekerja sama dan membuat pertunjukan drama yang luar biasa bagus.",
+  "extraExample": "先生は「素晴らしい考えですね」と言いました。",
+  "extraExampleReading": "せんせい は「すばらしい かんがえ です ね」と いいました。",
+  "extraExampleMeaning": "Guru berkata, “Itu ide yang bagus sekali.”",
+  "note": "素晴らしい考え adalah pujian untuk mutu sebuah ide. Untuk hujan yang luar biasa deras sampai membuatmu terkejut, すごい雨 lebih cocok: kamu tidak sedang memuji hujannya."
+},
+{
+  "id": "n4-v-66",
+  "term": "すごい",
+  "reading": "すごい",
+  "meaning": "hebat / dahsyat",
+  "category": "Pujian dan kesan",
+  "quizGroup": "strong-impression",
+  "example": "外はすごい雨で、前がよく見えません。",
+  "exampleReading": "そと は すごい あめ で、まえ が よく みえません。",
+  "exampleMeaning": "Di luar hujannya begitu deras sampai saya sulit melihat ke depan.",
+  "extraExample": "「一人でこの船を作ったんですか。すごいですね！」",
+  "extraExampleReading": "「ひとり で この ふね を つくった ん です か。すごい です ね！」",
+  "extraExampleMeaning": "“Anda membuat perahu ini sendiri? Hebat sekali!”",
+  "note": "すごい (凄い) bisa menunjukkan rasa kagum atau betapa kuatnya sesuatu. Bandingkan すごい雨 (hujan yang dahsyat) dengan すごく寒い (sangat dingin): gunakan bentuk すごく untuk menerangkan kata sifat dalam pola ini."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

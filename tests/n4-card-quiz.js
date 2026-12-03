@@ -23,6 +23,7 @@ assert.equal(new Set(coverage.entries.map(e=>e.cardId)).size,byId.size);
 for(const e of coverage.entries){assert(byId.has(e.cardId)&&e.scope&&e.practice.length);assert(e.referenceMatches.some(r=>r.level==='N4'&&/^https:\/\//.test(r.url)));if(e.role==='application-extension'){assert.equal(e.countAsNewN4Word,false);assert(D.jlpt.N5.vocab.some(c=>c.id===e.canonicalCardId&&c.term===(e.canonicalTerm||e.term)),'real prerequisite');}}
 const outward=coverage.entries.find(e=>e.cardId==='n4-v-14');assert(outward.referenceMatches.some(r=>r.source==='bunpro'&&r.level==='N2'),'retain the publisher level disagreement, not fabricated N4 lexical support');
 const byTerm=t=>D.jlpt.N4.vocab.find(c=>c.term===t);
+assert(!policy.allowed(byTerm('素晴らしい'),byTerm('すごい'))&&!policy.allowed(byTerm('すごい'),byTerm('素晴らしい')),'overlapping praise cannot compete in either quiz direction');
 const repaired=byTerm('直る'),healed=byTerm('治る');
 assert.equal(policy.primaryReading(repaired),policy.primaryReading(healed));
 assert.notEqual(policy.voice(repaired),policy.voice(healed),'spoken context distinguishes the two naoru senses');

@@ -3,7 +3,7 @@
   "checked": "2026-12-03",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "64 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "66 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -1449,6 +1449,56 @@
           "level": "N4",
           "topic": "美しい",
           "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E7%BE%8E%E3%81%97%E3%81%84-utsukushii/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-65",
+      "term": "素晴らしい",
+      "role": "introduced",
+      "scope": "Positive evaluation of the quality of a performance or idea.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "素晴らしい",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/page/5/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "素晴らしい",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-66",
+      "term": "すごい",
+      "role": "introduced",
+      "scope": "Impressive intensity of rain and spontaneous admiration for a feat.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "凄い",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/page/5/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "凄い",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
         }
       ],
       "practice": [
