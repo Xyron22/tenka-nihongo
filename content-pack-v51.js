@@ -597,6 +597,34 @@ const rows=[
   "extraExampleReading": "この れしーと の きんがく は おかしい です。ぱん は ひとつ しか かって いません。",
   "extraExampleMeaning": "Jumlah di struk ini janggal. Saya hanya membeli satu roti.",
   "note": "おかしい (juga ditulis 可笑しい) di sini menandakan ada sesuatu yang tidak sesuai dugaan dan perlu diperiksa. Jika maksudmu hanya jarang terjadi, gunakan 珍しい. Dalam konteks lain, おかしい juga bisa berarti lucu."
+},
+{
+  "id": "n4-v-61",
+  "term": "怖い",
+  "reading": "こわい",
+  "meaning": "takut / menakutkan",
+  "category": "Perasaan",
+  "example": "夜、一人でこの暗い道を歩くのは怖いです。",
+  "exampleReading": "よる、ひとり で この くらい みち を あるく の は こわい です。",
+  "exampleMeaning": "Saya takut berjalan sendirian di jalan gelap ini pada malam hari.",
+  "extraExample": "雷が怖いので、窓から離れました。",
+  "extraExampleReading": "かみなり が こわい ので、まど から はなれました。",
+  "extraExampleMeaning": "Karena takut petir, saya menjauh dari jendela.",
+  "note": "Dalam 雷が怖い, yang ditandai が adalah hal yang ditakuti. 怖い映画 berarti film yang menakutkan. Jika kamu ingin ditemani karena merasa kesepian, gunakan 寂しい."
+},
+{
+  "id": "n4-v-62",
+  "term": "寂しい",
+  "reading": "さびしい",
+  "meaning": "kesepian",
+  "category": "Perasaan",
+  "example": "引っ越したばかりで、一人で夕ご飯を食べるのは寂しいです。",
+  "exampleReading": "ひっこした ばかり で、ひとり で ゆうごはん を たべる の は さびしい です。",
+  "exampleMeaning": "Saya baru pindah dan merasa kesepian saat makan malam sendirian.",
+  "extraExample": "友だちがみんな帰ったあと、急に寂しくなりました。",
+  "extraExampleReading": "ともだち が みんな かえった あと、きゅう に さびしく なりました。",
+  "extraExampleMeaning": "Setelah semua teman pulang, saya tiba-tiba merasa kesepian.",
+  "note": "一人で menjelaskan bahwa kamu sedang sendiri; 寂しい menjelaskan perasaanmu karena merindukan kehadiran seseorang. Tidak semua orang yang sedang sendiri merasa 寂しい."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
