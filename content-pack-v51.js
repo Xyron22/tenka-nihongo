@@ -683,6 +683,20 @@ const rows=[
   "extraExampleReading": "「ひとり で この ふね を つくった ん です か。すごい です ね！」",
   "extraExampleMeaning": "“Anda membuat perahu ini sendiri? Hebat sekali!”",
   "note": "すごい (凄い) bisa menunjukkan rasa kagum atau betapa kuatnya sesuatu. Bandingkan すごい雨 (hujan yang dahsyat) dengan すごく寒い (sangat dingin): gunakan bentuk すごく untuk menerangkan kata sifat dalam pola ini."
+},
+{
+  "id": "n4-v-67",
+  "term": "丁寧",
+  "reading": "ていねい",
+  "meaning": "sopan / teliti dalam melakukan sesuatu",
+  "category": "Sikap dan cara bertindak",
+  "example": "受付では、丁寧な言葉で話しました。",
+  "exampleReading": "うけつけ では、ていねいな ことば で はなしました。",
+  "exampleMeaning": "Di meja resepsionis, saya berbicara dengan bahasa yang sopan.",
+  "extraExample": "祖母は写真を一枚ずつ丁寧に包みました。",
+  "extraExampleReading": "そぼ は しゃしん を いちまいずつ ていねいに つつみました。",
+  "extraExampleMeaning": "Nenek membungkus foto-foto itu satu per satu dengan hati-hati.",
+  "note": "丁寧な言葉 menjelaskan bahasa yang sopan. 丁寧に包む menjelaskan cara membungkus dengan teliti. Walau bacaannya berakhir dengan い, gunakan な sebelum kata benda dan に sebelum kata kerja."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
