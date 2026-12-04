@@ -381,3 +381,9 @@ Card n4-v-67 introduces 丁寧 (ていねい). Two original JP/kana/Indonesian c
 ## Stage 10A-41 — Inconvenient or infeasible?
 
 Cards n4-v-68/69 contrast 不便 (inconvenient transport and shopping) with 無理 (beyond one person’s strength or the available time). Each adds two original JP/kana/Indonesian contexts. The first builds on N5 便利 without duplicating its progress ID. Independent publisher matches are recorded per card; neither new term nor reading duplicated an installed N4/N5 card. The existing all-target regressions exercise both IDs in writing, listening, flashcards and saved progress. The browser audit in the Actions run for this commit covers the updated deck. N4 remains OPEN.
+
+[Stage 10A-41 CI](https://github.com/Xyron22/tenka-nihongo/actions/runs/47198656282) passed on `3bcac29`.
+
+## Stage 10A-42 — Describing complexity and danger
+
+Cards n4-v-70/71 teach 複雑 through a station layout and game rules, and 危険 through a crossing and a map. Four original JP/kana/Indonesian contexts enter flashcards and written/listening practice. The notes distinguish complexity from difficulty and contrast 危険な場所 with the N5 prerequisite 危ない (n5-v-19-feelings-014). Both publishers list both headwords; the vocabulary ledger records the matches. Existing progress IDs are unchanged. N4 remains OPEN; browser evidence is in the Actions job for this commit.

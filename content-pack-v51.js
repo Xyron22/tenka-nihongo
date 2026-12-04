@@ -725,6 +725,34 @@ const rows=[
   "extraExampleReading": "えき まで あるいて にじゅっぷん かかる ので、ごふん で つく の は むり です。",
   "extraExampleMeaning": "Jalan kaki ke stasiun perlu dua puluh menit, jadi tidak mungkin tiba dalam lima menit.",
   "note": "難しい berarti sulit, tetapi mungkin masih bisa dilakukan. 無理です menyatakan bahwa syarat saat ini melampaui kemampuan atau waktu yang tersedia."
+},
+{
+  "id": "n4-v-70",
+  "term": "複雑",
+  "reading": "ふくざつ",
+  "meaning": "rumit / terdiri dari banyak bagian",
+  "category": "Menilai situasi",
+  "example": "この駅の中は複雑で、出口がなかなか見つかりませんでした。",
+  "exampleReading": "この えき の なか は ふくざつ で、でぐち が なかなか みつかりません でした。",
+  "exampleMeaning": "Tata letak stasiun ini rumit, jadi saya kesulitan menemukan pintu keluar.",
+  "extraExample": "このゲームには複雑なルールがたくさんあります。",
+  "extraExampleReading": "この げーむ には ふくざつな るーる が たくさん あります。",
+  "extraExampleMeaning": "Permainan ini punya banyak aturan yang rumit.",
+  "note": "複雑なルール berarti aturan yang rumit karena banyak bagian saling berkaitan. 難しい berarti sulit dilakukan atau dipahami; aturan sederhana pun bisa sulit diikuti."
+},
+{
+  "id": "n4-v-71",
+  "term": "危険",
+  "reading": "きけん",
+  "meaning": "bahaya / berbahaya",
+  "category": "Menilai situasi",
+  "example": "この道は車が多くて、歩いて渡るのは危険です。",
+  "exampleReading": "この みち は くるま が おおくて、あるいて わたる の は きけん です。",
+  "exampleMeaning": "Jalan ini ramai kendaraan, jadi berbahaya untuk menyeberang dengan berjalan kaki.",
+  "extraExample": "地図には危険な場所が赤く書いてあります。",
+  "extraExampleReading": "ちず には きけんな ばしょ が あかく かいて あります。",
+  "extraExampleMeaning": "Di peta, tempat-tempat berbahaya ditandai dengan warna merah.",
+  "note": "危険な場所 dan 危ない場所 sama-sama berarti tempat berbahaya. Pakai な setelah 危険 sebelum kata benda. 危ない sudah berupa kata sifat berakhiran い, jadi langsung diikuti 場所."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
