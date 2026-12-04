@@ -837,6 +837,34 @@ const rows=[
   "extraExampleReading": "みんな で いっしょうけんめい さがしました が、かぎ は みつかりません でした。",
   "extraExampleMeaning": "Kami semua sudah mencari dengan sungguh-sungguh, tetapi kuncinya tidak ditemukan.",
   "note": "一生懸命 menerangkan besarnya usaha. Dalam 一生懸命探す, kata ini langsung mendahului kata kerja. Usaha keras tidak berarti hasilnya pasti berhasil."
+},
+{
+  "id": "n4-v-78",
+  "term": "十分",
+  "reading": "じゅうぶん",
+  "meaning": "cukup / memadai",
+  "category": "Jumlah dan kecukupan",
+  "example": "いすは五つあれば十分です。",
+  "exampleReading": "いす は いつつ あれば じゅうぶん です。",
+  "exampleMeaning": "Lima kursi sudah cukup.",
+  "extraExample": "まだ十分な時間があるので、ゆっくり選んでください。",
+  "extraExampleReading": "まだ じゅうぶんな じかん が ある ので、ゆっくり えらんで ください。",
+  "extraExampleMeaning": "Waktunya masih cukup, jadi silakan pilih pelan-pelan.",
+  "note": "十分な時間（じゅうぶんなじかん）berarti waktu yang cukup. Dalam 十分待つ, konteks menentukan apakah orang menunggu sepuluh menit（じゅっぷん）atau cukup lama（じゅうぶん）."
+},
+{
+  "id": "n4-v-79",
+  "term": "久しぶり",
+  "reading": "ひさしぶり",
+  "meaning": "setelah sekian lama",
+  "category": "Jeda waktu dan pertemuan",
+  "example": "久しぶりに兄と映画を見ました。",
+  "exampleReading": "ひさしぶり に あに と えいが を みました。",
+  "exampleMeaning": "Setelah sekian lama, saya akhirnya menonton film lagi bersama kakak laki-laki saya.",
+  "extraExample": "「お久しぶりです。お元気でしたか。」",
+  "extraExampleReading": "「おひさしぶり です。おげんき でした か。」",
+  "extraExampleMeaning": "“Sudah lama kita tidak bertemu. Bagaimana kabar Anda selama ini?”",
+  "note": "久しぶりに泳ぐ berarti berenang lagi setelah lama tidak berenang. Kalau maksudnya berenang untuk pertama kali, gunakan 初めて泳ぐ."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

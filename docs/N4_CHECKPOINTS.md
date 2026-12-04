@@ -405,3 +405,9 @@ Cards n4-v-74/75 teach 大事 through an important match and a cherished watch, 
 ## Stage 10A-45 — Widespread activity and individual effort
 
 Cards n4-v-76/77 teach 盛ん through local tennis and tea production, and 一生懸命 through swimming and an unsuccessful search for keys. Each includes two original JP/kana/Indonesian contexts for flashcards, written and listening practice. Notes distinguish local activity from individual proficiency and effort from a successful result. Neither headword nor reading duplicated an installed N5/N4 vocabulary card. Both publisher mappings are recorded per card in the ledger. Progress IDs are preserved. N4 remains OPEN; the Actions job for this commit records browser coverage.
+
+[Stage 10A-45 CI](https://github.com/Xyron22/tenka-nihongo/actions/runs/47333221049) passed on `3190954`.
+
+## Stage 10A-46 — Enough time and a long absence
+
+Cards n4-v-78/79 teach sufficiency through chairs and time, and 久しぶり through a shared activity and a reunion greeting. Four original JP/kana/Indonesian contexts enter flashcards and written/listening practice. The N5 counter 十分 (じゅっぷん, ten minutes) keeps its progress ID; a targeted regression guards the two readings and excludes the shared spelling from competing quiz options. Both N4 senses have independent publisher mappings. Full lexical reconciliation remains open; browser evidence is in the Actions job for this commit.

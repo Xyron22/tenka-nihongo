@@ -24,6 +24,10 @@ for(const e of coverage.entries){assert(byId.has(e.cardId)&&e.scope&&e.practice.
 const outward=coverage.entries.find(e=>e.cardId==='n4-v-14');assert(outward.referenceMatches.some(r=>r.source==='bunpro'&&r.level==='N2'),'retain the publisher level disagreement, not fabricated N4 lexical support');
 const byTerm=t=>D.jlpt.N4.vocab.find(c=>c.term===t);
 assert(!policy.allowed(byTerm('素晴らしい'),byTerm('すごい'))&&!policy.allowed(byTerm('すごい'),byTerm('素晴らしい')),'overlapping praise cannot compete in either quiz direction');
+const minutes=D.jlpt.N5.vocab.find(c=>c.id==='n5-v-20-counter-026'),enough=byTerm('十分');
+assert.equal(minutes.term,enough.term);assert.notEqual(minutes.id,enough.id);
+assert.equal(policy.primaryReading(minutes),'じゅっぷん');assert.equal(policy.primaryReading(enough),'じゅうぶん');
+assert(!policy.allowed(minutes,enough)&&!policy.allowed(enough,minutes),'the two readings of 十分 cannot compete on a written prompt');
 const repaired=byTerm('直る'),healed=byTerm('治る');
 assert.equal(policy.primaryReading(repaired),policy.primaryReading(healed));
 assert.notEqual(policy.voice(repaired),policy.voice(healed),'spoken context distinguishes the two naoru senses');
