@@ -1,0 +1,413 @@
+# N4 staged completion
+
+Status: **OPEN**. N4 is the next language-development priority before N3. N2/N1 are deferred. PR #16 remains draft; no merge, auto-merge or production deployment is authorized.
+
+## Baseline — 2026-11-04
+
+At `5f2f2c1`, N4 has one grammar sample (`n4-g-01`), two vocabulary cards and one Kanji card. It has no reconciled N4 coverage ledger. The experience pattern already has an N5 prerequisite lesson; preserve the N4 legacy ID and classify that overlap explicitly instead of counting it as a new objective.
+
+Next work: establish original rich grammar lessons and contextual practice, then vocabulary and verified Kanji/Bushu batches, followed by objective coverage and reading/listening/session audits. Counts are implementation snapshots, not official JLPT inventories.
+
+References: official ability/policy descriptions at https://www.jlpt.jp/about/levelsummary.html and https://www.jlpt.jp/e/faq/; cross-reference grammar inventories at https://bunpro.jp/grammar_points and https://jlptsensei.com/jlpt-n4-grammar-list/. Indonesian guidance, examples and questions are authored for TENKA.
+
+## Stage 10A-1 — Action, aspect and benefactive foundations
+
+- Add eight original rich lessons: てみる, ておく, てしまう (completion/regret taught together), てあげる, てくれる, てもらう, ながら and てある. Upgrade the legacy experience lesson with the missing guidance, second translated kana example and contextual question while preserving all its original fields/ID.
+- Each of the nine installed grammar lessons has meaning/pattern/explanation, function, when-to-use guidance, warning/common mistake, two Japanese/kana/Indonesian examples, contrast and one reviewed contextual question. Benefactive direction, actor roles and register cautions are explicit; simultaneous actions share an actor; prepared result states distinguish transitive てある from intransitive ている and preparatory ておく.
+- The [initial grammar ledger](n4-bunpou-coverage.json) marks the N5 experience prerequisite as review and maps the new objectives. Seven new topics are listed at N4 by both publishers. For てある, Bunpro lists N4 while JLPT Sensei labels N5; retain N4 placement following the already documented N5 deferral and record that disagreement. The full ledger remains OPEN and is not a claim of full N4 coverage.
+- The real boot manifest loads the pack without changing N5/N3/N2/N1, Kaigo, N4 vocabulary/Kanji, grading, speech, storage or navigation. Reload is idempotent. Tests check content integrity, all-target reachability, level isolation, wrong/timeout/correct answers, one feedback, finite results, save-once scoring and old progress.
+- Local syntax/full regressions and all three browser audits pass. The new N4 audit checks all nine rich grammar cards at 320/390/720/1280/1440 px and real timeout/wrong/correct result review, finite exit and N5/N4 mastery persistence. Existing N5 and Kaigo browser flows remain green against the new manifest. Exact final-head CI is recorded in draft PR #16. N4 and N3 remain OPEN; N2/N1 development stays deferred.
+
+
+Stage 10A-1 checkpoint: `cb6c5af65778d26f8ab5021aea27e00770f42853`; CI [41783265465](https://github.com/Xyron22/tenka-nihongo/actions/runs/41783265465) passed on that exact head. Production-related steps and deployment were skipped.
+
+## Stage 10A-2 — Action phases, completion and recency
+
+- Add eight original rich lessons: dictionary-form ところ (about to), ているところ (in progress), たところ (immediately after), たばかり (subjective recency), stem＋始める, 続ける, 終わる and 出す (sudden inception). All seventeen installed N4 grammar lessons have the complete guidance/example/contrast fields and an original contextual question. The N5 experience bridge remains explicitly a prerequisite review.
+- Teach subjective recency without a fixed minutes/days limit, preserve the distinction between immediate post-completion and a month-old event that still feels new, and explain that broad ている can also express habits/result states. The compound-verb lessons give stem formation, compatible meanings and common errors; 出す is not generalized to every compound containing that Kanji.
+- Extend the staged cross-reference ledger with both publisher topic mappings for the eight new objectives. Source topic counts remain non-official and full N4 reference reconciliation remains pending.
+- Strengthen the runtime regression so every installed N4 target is exercised through wrong, real controlled-clock timeout and correct answer/result/save/reload sessions. Each grammar pack is independently checked for idempotence, preserved earlier fields and no changes to other levels, Kaigo or N4 vocabulary/Kanji.
+- Syntax/full regressions and the N4/N5/Kaigo browser audits must all pass for this checkpoint. Browser QA covers all seventeen N4 cards at 320/390/720/1280/1440 px, the result/exit/progress flow, and existing N5/Kaigo behavior against the new manifest. The exact final-head CI is recorded in draft PR #16. N4/N3 remain OPEN; vocabulary, Kanji/Bushu, reading/listening and full objective audits still need their own batches.
+
+
+Stage 10A-2 checkpoint: `c6384b4c1cf18a8d194659a68426a5e681c54278`; CI [41784679214](https://github.com/Xyron22/tenka-nihongo/actions/runs/41784679214) passed on that exact head. Production-related steps and deployment were skipped.
+
+## Stage 10A-3 — Ability, volition, plans and development
+
+- Add eight original rich lessons: potential-form formation, plain volitional formation, volitional＋と思う, 予定だ, ようになる, ようにする, ていく and てくる. All twenty-five installed grammar lessons include the complete guidance, two translated kana examples, contrast and contextual question. The legacy experience bridge is preserved as prerequisite review.
+- Potential formation covers godan/ichidan/する/来る, godan verbs ending in る, standard versus conversational variants, and ability versus permission. Volitional formation distinguishes invitation/intention from ability and commands. Plans are not represented as guaranteed outcomes; third-person intentions require actual evidence.
+- Change in ability/habit is distinguished from intentional effort to maintain a habit. The directional lessons teach both physical movement relative to a reference point and development relative to an anchor time; てくる is not falsely limited to round trips.
+- Extend both publisher mappings for these N4 objectives. Full reference reconciliation remains pending; purpose ために and other unreviewed objectives are not added merely to inflate this batch.
+- Before accepting the checkpoint, run local syntax/full regressions, all-target wrong/timeout/correct grammar sessions and all three five-width browser audits. N4/N5/Kaigo reports must match the current manifest. Final-head CI is recorded in draft PR #16. N4/N3 remain OPEN; N2/N1 development stays deferred.
+
+
+Stage 10A-3 checkpoint: `c5692e75f8842d4dd83ca576037e7d2f950498f2`; CI [41785460447](https://github.com/Xyron22/tenka-nihongo/actions/runs/41785460447) passed on that exact head. Production-related steps and deployment were skipped.
+
+## Stage 10A-4 — Conditions, concessions and scenarios
+
+- Add six original rich lessons: たら, ば, なら, conditional と, ても／でも and 場合は. All thirty-one installed lessons retain the complete guidance/example/contrast fields and original contextual practice; the N5 experience bridge remains prerequisite review.
+- Explain conditional formation for verb groups, adjectives and nouns, the non-past uses of たら, automatic/habitual と, premise-based なら including advice before the premise event, and concessions rather than permission. Avoid falsely banning every volitional consequent after ば or claiming that other correctly conjugated conditionals can never overlap.
+- Question prompts specify a scenario and retain the actual conjugation boundary. Distractor explanations distinguish a wrong attachment from a differently conjugated pattern that may be valid in another context. 場合は practices everyday workplace instructions without adding medical/legal directives.
+- Both publisher inventories support these six N4 objectives. Explanations/examples are original; comparisons were additionally checked against Bunpro's own conditional topic/formation references. The full N4 ledger remains OPEN.
+- Accept only after syntax/full regressions, all-target wrong/timeout/correct sessions, five-width N4/N5/Kaigo browser audits and final-head CI pass. N5 and existing Kaigo content, old grammar fields, progress identities and core runtime remain unchanged. Draft PR #16 records the final-head CI; no merge or production deployment is authorized.
+
+
+Stage 10A-4 checkpoint: `a15fe4779e568c38389f1e4e5bb2cfc991ee5b0d`; CI [41786266864](https://github.com/Xyron22/tenka-nihongo/actions/runs/41786266864) passed on that exact head. Production-related steps and deployment were skipped.
+
+## Stage 10A-5 — Possibility, inference, appearance and characteristic likeness
+
+- Add eight original rich lessons: かもしれない, はずだ／はずがない, appearance/impending-event そう, ようだ with modifier forms, conversational みたい with modifier forms, inference/hearsay らしい, characteristic Nらしい and visual に／く見える. All thirty-nine installed lessons have the complete required fields and contextual practice; conjugated/modifier variants stay within their parent lesson rather than inflating counts.
+- Explain possibility versus evidence-based expectation versus obligation, the appearance/hearsay attachment difference in そう, proper noun/na-adjective attachment, and visibility versus visual impression. No fixed confidence percentages are asserted. Inferences and received information do not become verified facts through grammar alone.
+- The two らしい lessons teach genuinely different constructions: inferred status from information versus characteristic likeness with adjective behavior. The ledger does not falsely claim that JLPT Sensei's hearsay-only parent gloss independently verifies the characteristic sense; that N4 placement is verified directly against Bunpro's dedicated characteristic lesson.
+- Review distractors for more than one plausible answer. The characteristic-らしい question asks meaning in a stated context; it avoids a slot where both adjective and adverbial variants could form valid sentences. Hearsay そう is explained only as a contrast and is not counted as taught coverage in this appearance batch.
+- Accept only after syntax/full regressions, all-target wrong/timeout/correct runtime sessions, N4/N5/Kaigo browser audits at all five widths with current hashes, and final-head CI pass. N4/N3 remain OPEN; old identities, other levels, Kaigo and core runtime remain unchanged. Draft PR #16 records final-head CI; no merge/production deployment is authorized.
+
+
+Stage 10A-5 checkpoint: `06d1112368bcd9f7c0f6bff1c45100d4213a5af1`; CI [41787405263](https://github.com/Xyron22/tenka-nihongo/actions/runs/41787405263) passed on that exact head. Production-related steps and deployment were skipped.
+
+## Stage 10A-6 — Thoughts, information, embedded questions and requests
+
+- Add eight original rich lessons: と思う, と聞いた, かどうか, wh-question＋か, こと nominalization, proposition＋ということ, てほしい and ように言う. All forty-seven installed lessons have complete guidance, two translated kana examples, contrast and contextual practice. Earlier fields/IDs and the N5 experience prerequisite bridge stay preserved.
+- Distinguish own thoughts, received information and verified facts. Embedded questions preserve wh-information versus polar yes/no uncertainty, and distinguish 誰が～か from the N5 indefinite 誰か. Nominalization is not misrepresented as full coverage of every experience, decision or hearsay pattern containing こと.
+- Teach desired action versus a communicated request, identify who speaks and who is expected to act, and avoid treating a reported instruction as proof of consent or completed action. The reported-request question tests actor comprehension, not only suffix recognition.
+- Record direct N4 publisher support for every new objective. Dedicated wh-embedding and ように言う sources are verified at Bunpro; related JLPT Sensei parent entries are not invented as exact matches. Full N4 reference reconciliation remains pending.
+- Accept only after syntax/full regressions, all-target wrong/timeout/correct sessions, N4/N5/Kaigo browser audits at all five widths with matching current hashes and final-head CI pass. N4/N3 remain OPEN; N2/N1 stay deferred. Draft PR #16 records the exact final-head CI, with no merge or production deployment.
+
+
+Stage 10A-6 checkpoint: `407326827d9f1375e5fe2f7a304b3314db2b86dd`; CI [41788294606](https://github.com/Xyron22/tenka-nihongo/actions/runs/41788294606) passed on that exact head. Production-related steps and deployment were skipped; main remained `8139e1eb74fb3d8a51489632c5771eb9f6b06c71`.
+
+## Stage 10A-7 — Time spans, deadlines, past aspect and clause relations
+
+- Add eight original rich lessons: たあとで／Nのあとで, までに, 間／間に, ごろ／Nのころ, ごとに, past ongoing/result-state ていた, reason-listing し and concessive のに. All fifty-five installed lessons retain the complete fields and contextual practice; old identities/fields stay preserved.
+- Distinguish sequence from tense, deadline from duration, approximate time point from interval repetition, span-wide continuation from an event inside a span, and a past transition from a state already in effect. 間に is not falsely limited to exactly one event; neither identical actors nor lack of speaker control is made a universal requirement.
+- Reason-listing し is not required to occur twice. Concessive のに is separated from its purpose use, while ても is not falsely limited to hypothetical conditions. Meaning questions cover deadlines, interval events and contrary-to-expectation results, alongside attachment/application questions.
+- Record publisher scope precisely: Bunpro's N4 ている間に supports ongoing-action intervals, while its broader の間に entry is N3; the basic-duration lesson also follows JLPT Sensei's N4 間／間に grouping and does not claim full broader-entry coverage. ごとに has direct Bunpro N4 support; a related おきに entry is not invented as an exact second-publisher match.
+- Accept only after syntax/full regressions, all-target wrong/timeout/correct sessions, N4/N5/Kaigo five-width browser audits with matching current-manifest hashes and final-head CI pass. N4/N3 remain OPEN; N2/N1 remain deferred. Draft PR #16 records exact final-head CI; no merge or production deployment is authorized.
+
+
+Stage 10A-7 checkpoint: `f2364bca69aaca7205b9b9f967b0e883c65f312e`; CI [41789234955](https://github.com/Xyron22/tenka-nihongo/actions/runs/41789234955) passed on that exact head. Production-related steps and deployment were skipped.
+
+## Stage 10A-8 — Difficulty, methods, manner, change and passive roles
+
+- Add eight original rich lessons: やすい／にくい, づらい, 方（かた）, 直す, adjective adverbs く／に, deliberate state change くする／にする, 他動詞／自動詞 and passive formation/roles. All sixty-three installed lessons have full guidance, two translated kana examples, contrast and contextual questions. Opposite ease/difficulty and predictable form variants stay grouped rather than inflating counts.
+- Avoid absolute claims about subjective versus objective difficulty, intentional transitives, agentless intransitives, universal を classification, or passive always conveying distress. Teach the う→われる exception, overlapping potential/passive forms, a positive passive and a neutral publication passive. Actor comprehension is tested explicitly.
+- The method lesson fulfills an existing N5 deferral: Bunpro lists N4 while JLPT Sensei lists N5. Keep the closed N5 content unchanged. Basic 直す follows Bunpro N4 while recording JLPT Sensei N3; subsequent N3 work should treat it as a prerequisite, not duplicate new coverage. Adjective-adverb formation has explicit Bunpro N4 support; no nonexistent exact second-publisher row is claimed.
+- Separate method 方 from advice ほう, adjective manner from noun modification, and adjective state change from the preserved N5 noun-choice にする. Object/actor role questions supplement conjugation questions.
+- Accept only after syntax/full regressions, all-target wrong/timeout/correct sessions, all three browser audits at 320/390/720/1280/1440 px with matching current hashes, and final-head CI pass. N4/N3 remain OPEN; N2/N1 development stays deferred. Draft PR #16 records exact final-head CI; no merge or production deployment is authorized.
+
+
+Stage 10A-8 checkpoint: `f74e92c24da7c6618c93d923f11ee835660df1f1`; CI [41790334809](https://github.com/Xyron22/tenka-nihongo/actions/runs/41790334809) passed on that exact head. Production-related steps and deployment were skipped.
+
+## Stage 10A-9 — Causation, permission, commands, advice, regret and purpose
+
+- Add eight original rich lessons: causative, causative-passive, causative permission＋ください, imperative formation, なさい, たらどう, ばよかった and purpose ように. All seventy-one installed lessons retain full guidance, two translated kana examples, contrast and contextual practice.
+- Teach separate cause-giver/action-actor roles, the limits of に／を heuristics, full and common contracted causative-passive forms, and a permission request rather than an already granted permission. Actor-comprehension questions exercise the causative, causative-passive and permission viewpoints.
+- Original exercise instructions teach 選べ／選びなさい and one-answer scope. No actual exam/book question is copied. Register guidance explains why understanding a command does not make it a universal polite request. Regret questions distinguish wishing one had not bought from wishing one had bought.
+- Purpose ように is distinct from analogy, habit/effort, changed ability and reported instructions. Source mappings retain exact-versus-parent scope; related publisher rows are not asserted as direct verification. Causative particle choices were also checked against Wasabi's own construction lesson, which is not treated as a level inventory.
+- Accept only after syntax/full regressions, all-target wrong/timeout/correct sessions, all three five-width browser audits with current hashes and final-head CI pass. N4/N3 remain OPEN; full reference reconciliation, remaining grammar, vocabulary/Kanji and reading/listening audits are still pending. N2/N1 stay deferred; PR #16 remains draft with no merge/production deployment.
+
+
+Stage 10A-9 checkpoint: `ca03964947c802d1d47565122af2542f20135265`; CI [41791953148](https://github.com/Xyron22/tenka-nihongo/actions/runs/41791953148) passed on that exact head. Production-related steps and deployment were skipped.
+
+## Stage 10A-9.1 — Reproducible browser audits in CI
+
+- Run the existing N4/N5/Kaigo browser audits automatically before the content/runtime gates, at all five phone-to-laptop widths. Add a mobile capture of the latest N4 lesson; the existing flow/assertion coverage remains in place.
+- Use Node 24, pinned Playwright 1.64.1 and Noto Sans JP 5.3.1. Install test dependencies and write screenshots/reports in the runner temporary directory, outside the static-site checkout. No application runtime, curriculum, storage identity or production condition changes.
+- Emit complete JSON reports and the latest N4 mobile screenshot in numbered, length-checked log chunks. A reviewer can recover actual runner-produced evidence rather than copying hashes onto an older report. Later content checkpoints must retain current evidence and pass the browser gates as well as syntax/full regressions.
+- Accept only when exact-head CI including all three browser audits passes. N4/N3 remain OPEN, PR #16 stays draft and main/deployment remain approval-gated.
+
+
+Stage 10A-9.1 checkpoint: `088ae9cef1445ac0d8cc5ed21bb9154dc5f1d9dd`; CI [41794147113](https://github.com/Xyron22/tenka-nihongo/actions/runs/41794147113) passed with Node 24, the full syntax/regression suite and all three automatic browser audits. Recovered JSON evidence was identical to committed reports (51/51/64 current source hashes); the actual mobile screenshot was inspected. Production-related steps and deployment were skipped.
+
+## Stage 10A-10 — Honorific, humble and formal-request foundations
+
+- Add eight original rich lessons: お～になる, お／ご～ください, いらっしゃる, なさる, ございます／でございます, お／ご～する, いたす and ていただけませんか. All seventy-nine installed lessons have complete guidance, two Japanese/kana/Indonesian examples, contrast and contextual practice; old fields/IDs remain preserved.
+- Distinguish honoring the actor, honoring the party related to an own-side action, and speaking formally to the listener. A respected actor can be a third party; honorifics are not falsely limited to the listener. Context/inside-outside relations matter. Formal ある/copula is not a general replacement for living-person existence.
+- Explain conventional お／ご and eligible verbs rather than a universal prefix rule. Teach special polite いらっしゃいます／なさいます, correct する-noun formation, and polite receiving-side requests without treating them as proof of agreement or completion. Actor/recipient questions supplement form recognition.
+- Cross-check level placement against publisher inventories and the keigo role/prefix principles against the Agency for Cultural Affairs. The official language guidance is not treated as a JLPT inventory. Dedicated special-verb vocabulary and complete coverage reconciliation are still required before full N4 closure.
+- Validate syntax, full regressions and all-target wrong/timeout/correct flows in CI. Run all three browser audits on the actual new manifest at five widths, recover the runner-produced reports/screenshot and persist matching evidence before final acceptance. N4/N3 remain OPEN, N2/N1 stay deferred, PR #16 remains draft, and no merge/production deployment is authorized.
+
+
+Stage 10A-10 content checkpoint: `76a0fe0afbc0e84ef31d7daaa93dd7bd304216ad`; CI [41795905029](https://github.com/Xyron22/tenka-nihongo/actions/runs/41795905029) passed syntax/full regressions and all three automatic browser audits. The actual runner-produced reports verify 79 N4 cards at all five widths, with 52/52/65 current N4/N5/Kaigo source hashes and 6/7/39 passing flows. The latest mobile keigo card was visually inspected. This evidence-only follow-up persists those generated reports without changing runtime inputs; final-head CI remains required and is recorded in draft PR #16. Production-related steps and deployment were skipped.
+
+
+Stage 10A-10 final evidence checkpoint: `59386091844226bc90a291a133f98602c4a222f2`; CI [41796853160](https://github.com/Xyron22/tenka-nihongo/actions/runs/41796853160) passed all syntax, regression and browser gates. Recovered reports matched the committed evidence exactly; production steps/deployment were skipped.
+
+## Stage 10A-11 — Full publisher-reference snapshot and honest gap tracking
+
+- Capture every observed N4 row from Bunpro (185) and all four JLPT Sensei pages (132) in [the reference audit](n4-grammar-reference-audit.json). These are overlapping publisher snapshot rows, not unique objectives, required lesson counts or an official JLPT inventory.
+- Map each row to current rich N4 teaching, a verified N5 prerequisite, an explicit partial scope, or pending grammar/meaning-specific vocabulary. Keep hearsay/appearance, concession/purpose, quotation/naming and scalar/additive uses distinct. Record publisher level differences without moving harder content into closed N5.
+- Preserve every row, stable snapshot identity and actual lesson reference with integrity assertions. Pending/partial rows block any claim of full reference reconciliation. The existing 79 lessons remain intact; N4/N3 stay OPEN.
+- Export a read-only compiled curriculum snapshot from Node CI for follow-up prerequisite/lexical reconciliation. This uses the real manifest and does not modify the app, user data, progress, or deployed files.
+- Validate syntax/full regressions and all three browser audits in CI; runtime input hashes are unchanged, so compare runner-produced reports to the accepted evidence. PR #16 remains draft; no merge or production deployment.
+
+
+Stage 10A-11 checkpoint: `11019bd4e7161dbac6969cc181cbe52dcee56dc9`; CI [41801333736](https://github.com/Xyron22/tenka-nihongo/actions/runs/41801333736) passed syntax/full regressions and all three browser audits. Recovered reports exactly matched committed evidence; the real-manifest snapshot confirmed N5 97/820/105 and N4 79/2/1 (grammar/vocabulary/Kanji). Production steps/deployment were skipped.
+
+## Stage 10A-12 — Decisions, reported information and linking functions
+
+- Add eleven original rich lessons: personal decisions/standing habits, arranged decisions, hearsay そうだ, naming/content という and casual っていう, general と言われている, negative なくて connection/reason, causal て／で, means/manner て／で, parallel/contrasting て, relief てよかった／なくてよかった, and apology てすみません／なくてすみません. All 90 installed lessons retain complete guidance, two Japanese/kana/Indonesian examples, contrast and contextual practice.
+- Keep decision time separate from action time; distinguish voluntary choice, arrangement and coercion. Hearsay retains full clauses including noun/na-adjective だ; appearance uses a different attachment. Reported claims are not proof of universal agreement or truth.
+- Explain each te-form relation by context. Negative requests/without-doing are not blindly replaced with なくて; causal results differ from explicit commands; parallel clauses may have different actors. Relief over actual outcomes differs from regret in both polarities.
+- Update the full reference audit only for actual authored scope. Record Sensei N4/Bunpro N3 differences for decisions, hearsay and naming; the N5 closed curriculum remains unchanged. Fix the read-only audit export to include the existing term field for vocabulary reconciliation.
+- Require CI syntax/full regressions, all-target wrong/timeout/correct sessions and three current five-width browser audits. Recover and persist actual runner reports before final acceptance. N4/N3 remain OPEN, N2/N1 deferred; PR #16 draft, no merge/deployment.
+
+
+Stage 10A-12 validation repair: CI [41802439164](https://github.com/Xyron22/tenka-nihongo/actions/runs/41802439164) passed syntax/content checks and all three browser audits, then failed the separate fixed-60-session reachability probe (89 of 90 targets). Each full wrong/timeout/correct mode had already passed its all-target assertion. Replace fixed sample caps with a bounded curriculum-sized budget (at least 80 sessions, otherwise twice the current installed target count), stop as soon as all targets are seen, keep exact all-target assertions and print missing IDs on failure. No application/question/progress behavior changes.
+
+Persist the actual runner-produced 90-card browser reports (53/53/66 source hashes; 6/7/39 flows) and visually inspect the latest mobile apology card. This evidence does not waive the failed regression: the repair must pass the complete CI before the next content stage. Production steps/deployment remain skipped.
+
+
+Stage 10A-12 final repair/evidence checkpoint: `bf250101ea24d48c2c83b8a1fab90be27a20be52`; CI [41803364174](https://github.com/Xyron22/tenka-nihongo/actions/runs/41803364174) passed all syntax, regressions and browser audits. Recovered reports were identical to persisted 53/53/66-hash evidence; all-target quiz reachability and wrong/timeout/correct progress flows passed. Production steps/deployment skipped.
+
+## Stage 10A-13 — Requests, gratitude, questions and wishes
+
+- Add eleven original rich lessons: bare て／ないで requests, てくれてありがとう, negative-question benefactive requests, recognition of てやる, instructions-seeking たらいいですか, internal questions かな／かしら／のだろうか, familiar かい, qualified judgement と言ってもいい, explanatory consultation んだけど／んですが, wishes といい／ように祈る, and confirming/discovering じゃないか／ではないか.
+- Keep request direction, real negation, gratitude, apology and permission distinct. Explain relationship/register; てやる can demean a human recipient and is not modeled as appropriate language toward patients or seniors. Internal-question style tendencies are not grammatical gender prohibitions.
+- Treat consultation using N5 んです plus けど／が as a prerequisite application, not a newly discovered base objective. Preserve exact publisher scopes and the narrower N4 instructions question rather than claiming all N3 たらいい uses.
+- All 101 installed lessons have full guidance, two Japanese/kana/Indonesian examples, contrasts and contextual questions. Update only the source rows actually taught; all unresolved grammar/lexical/depth work remains OPEN.
+- Accept after CI syntax/full regressions, all-target wrong/timeout/correct sessions and all three browser audits at five widths, with actual generated evidence persisted. N5 CLOSED preserved, N4/N3 OPEN, N2/N1 deferred, PR #16 draft and no merge/production deploy.
+
+
+Stage 10A-13 content checkpoint: `ae14c52bae61d40453997b36cbd1ac0e50a5b7f9`; CI [41803983405](https://github.com/Xyron22/tenka-nihongo/actions/runs/41803983405) passed syntax/full regressions, all-target quiz/progress flows and all three browser audits. Actual runner reports verify 101 N4 cards at five widths, 54/54/67 current source hashes and 6/7/39 flows. The latest mobile confirmation card was visually inspected. This follow-up persists those generated reports without changing runtime inputs; final-head CI is still required. Production steps/deployment were skipped.
+
+
+Stage 10A-13 final evidence checkpoint: `6b5b28633c09ef04030017184bb79e9f629b7a1b`; CI [41804467876](https://github.com/Xyron22/tenka-nihongo/actions/runs/41804467876) passed syntax/full regressions, all-target quiz/progress and all three browser audits. Recovered reports exactly matched persisted evidence; production steps/deployment skipped.
+
+## Stage 10A-14 — Restriction, quantity and comparison
+
+- Add thirteen original rich lessons: しか～ない, noun-based ばかり, sufficient-condition だけで, additive だけでなく, open examples など／とか, scalar quantity も, lower-bound amount は, numeric 以上／以下／より, 以外, indefinite 何＋counter＋か, membership の一つ, explicit two-way comparison questions, and unexpected additive まで.
+- Distinguish one yen only from not even one yen; minimum estimates from maximum limits; inclusive boundary numbers from exclusive comparisons; actual group membership from uniqueness or superlatives. Every lesson has full guidance, two Japanese/kana/Indonesian examples and contextual practice.
+- Mark だけで and comparison questions as applications of existing prerequisites rather than inflating base-objective counts. Restrictive ばかり follows the directly verified narrow Sensei N4 noun scope and records Bunpro N3 placement; wider てばかりいる and advanced variants remain separate.
+- Resolve only actual source scopes, retaining N5 comparison evidence on the broader Sensei より row. Add the previously missed Sensei かい row to its existing authored lesson. Expand read-only CI export to include full N4 guidance for the remaining depth review; no app or user-storage changes.
+- All 114 installed N4 lessons remain part of an OPEN curriculum. Accept after CI syntax/full regressions, all-target wrong/timeout/correct sessions and all three browser audits at five widths, then persist actual current evidence. N5 CLOSED retained; N2/N1 deferred, PR #16 draft and no merge/deployment.
+
+
+Stage 10A-14 content checkpoint: `ed831e83425136d8cfed6adc054288d14bb4fb90`; CI [41805178901](https://github.com/Xyron22/tenka-nihongo/actions/runs/41805178901) passed all syntax/regressions, all-target quiz/progress and three browser audits. Actual reports verify 114 N4 cards at all five widths, 55/55/68 current source hashes and 6/7/39 flows. The latest mobile scalar まで card was visually inspected. Persist these runner-produced reports without changing runtime inputs; final evidence-head CI remains required. Production steps/deployment were skipped.
+
+
+Stage 10A-14 final evidence checkpoint: `ac9cec809b0e90c792b589c77e17fa19994b5275`; CI [41805906572](https://github.com/Xyron22/tenka-nihongo/actions/runs/41805906572) passed syntax/full regressions, all-target quiz/progress and all three browser audits. Actual reports exactly matched persisted evidence; production steps/deployment skipped.
+
+## Stage 10A-15 — Observable feelings, descriptions, word formation and unchanged states
+
+- Add eleven original rich lessons: がる／がっている, たがる, tendency nouns がり, sensory がする, feature/accessory をしている, adjective nominalization さ, group suffix ら for personal/demonstrative pronouns, frequent 毎～のように, adjective contrast くは, materials でできている／から作る, and unchanged-state まま.
+- Separate observed behavior from a direct quotation and from certainty about another person's private feelings. Desire to act is distinct from the speaker wanting another person to act. Tendency descriptions are not diagnoses; conventional derivatives and clothing verbs are not universal formulas.
+- Teach both polarities of くは, inclusive groups without invented exact membership counts, high frequency without invented day counts, and materials without an absolute visibility test. Maintain state and mere action sequence stay distinct.
+- Record Sensei N4/Bunpro N3 placement for basic まま. Every one of the 125 installed lessons has complete guidance, two Japanese/kana/Indonesian examples, contrast and contextual practice. Only directly taught source rows are resolved; vocabulary and remaining depth/grammar remain OPEN.
+- Accept after CI syntax/full regressions, all-target wrong/timeout/correct sessions and all three phone-to-laptop browser audits, then persist actual runner evidence. N5 CLOSED preserved, N4/N3 OPEN, N2/N1 deferred; draft PR #16, no merge/deployment.
+
+Stage 10A-15 content checkpoint: `c7fad383f88ca629e2d66d97178e6ef265d57aed`; CI [41806635524](https://github.com/Xyron22/tenka-nihongo/actions/runs/41806635524) passed syntax/full regressions, all-target quiz/progress and all three browser audits. Actual runner reports verify 125 cards at five widths, 56/56/69 source hashes and 6/7/39 passing flows. The latest mobile unchanged-state card was visually inspected. Persist these generated reports without changing runtime inputs; final evidence-head CI remains required. Production steps/deployment were skipped.
+
+
+Stage 10A-15 final evidence checkpoint: `7fc90dbb12713dbd4e175b5b2628a78a147cd383`; CI [41807561821](https://github.com/Xyron22/tenka-nihongo/actions/runs/41807561821) passed syntax/full regressions, all-target quiz/progress and all three browser audits. Recovered reports exactly matched persisted evidence; production steps/deployment skipped.
+
+## Stage 10A-16 — Occurrence, function, intervals, selection and prerequisite depth
+
+- Add thirteen original rich lessons: occasional ことがある, function/resources-time のに, intervals おきに, awareness に気がつく, per-period frequency に, ranking の次に, proposal でも, universal/either selection でも, type modifiers こういう／そういう, focus/reason のは～だ, obligation variants, affected-party passive application, and relative-time とき application.
+- Distinguish occurrence from N5 experience, function from concession, per-period counts from exact intervals, proposals from universal selection and negative predicates, and awareness from successful correction. A minute interval is not mechanically converted by the day-gap rule; 一日おき is illustrated with actual weekday sequence.
+- Resolve remaining passive/とき/obligation depth rows only after new contextual teaching/practice. Keep canonical prerequisite IDs and mark applications/extensions to avoid duplicate base-objective counts. Retain publisher N4/N3 differences for occasional ことがある, purpose のに and intervals おきに.
+- Fix one existing N5 vocabulary display defect found during prerequisite review: the compound-する noun-note generator also ran on standalone する, yielding empty full-width parentheses. Exclude standalone する from that generator, retain the compound notes, and add an output-level empty-note regression guard. Curriculum entries/IDs and user progress identities are preserved.
+- All 138 installed N4 lessons have complete guidance, two Japanese/kana/Indonesian examples and contextual questions. Remaining grammar/lexical work stays OPEN. Accept after full CI and all-target wrong/timeout/correct flows, three five-width browser audits and persisted current runner evidence. N5 CLOSED preserved; N2/N1 deferred, PR #16 draft, no merge/deployment.
+
+Stage 10A-16 content checkpoint: `afa5b810123fe5ce7b6e12e3ddd8d84f306ff93b`; CI [41808837359](https://github.com/Xyron22/tenka-nihongo/actions/runs/41808837359) passed syntax/full regressions, all-target quiz/progress and all three browser audits. Actual reports verify 138 cards, five widths, 57/57/70 current source hashes and 6/7/39 flows; latest mobile relative-time card visually inspected. Compare the exported N5 runtime before/after: only the erroneous empty noun note on n5-v-22-gaps-024 (standalone する) was removed; all other exported N5 grammar/vocabulary/Kanji fields and 97/820/105 counts were identical. Persist actual reports here; final evidence-head CI remains required. Production steps/deployment skipped.
+
+
+Stage 10A-16 final evidence checkpoint: `2407cbb452fd6e91180ef01342544ec67cc3e530`; CI [41809214798](https://github.com/Xyron22/tenka-nihongo/actions/runs/41809214798) passed syntax/full regressions, all-target quiz/progress and all three browser audits. Reports exactly matched persisted evidence. The isolated N5 standalone-する note fix passed its new output regression; production steps/deployment skipped.
+
+## Stage 10A-17 — Remaining construction mappings and connected-text reading
+
+- Add nine original rich lessons: excluding every negative counterexample, combined ように～てほしい, hypothesis もし, casual って感じ, inferential とみえる, observable/opportunity が見られる, reported evaluation と考えられている／とされている, connected-text それに／それで／それでも／だが, and negative なかなか～ない.
+- Keep observations, inferences, impressions and reported views distinct. Formal recognition examples do not claim certainty or universal agreement. Match exact reported-view forms rather than importing all advanced と考えられる uses. Explicitly record Bunpro N4/Sensei N3 とみえる and Sensei N4/Bunpro N3 negative なかなか differences.
+- Mark combined/application/extension objectives and retain canonical prerequisites rather than inflating base counts. Actual connected-text examples cover addition, result, concession and written sentence-initial だが; ですが keeps its N5 prerequisite evidence.
+- Every pending construction row in the captured inventories is now mapped to authored teaching, except lexical coordination または, which is honestly reclassified for the vocabulary phase. This does NOT close N4 or full reference reconciliation: 40 overlapping lexical rows and the outward-compound sense of 出す still need meaning-specific content/practice and prerequisite reconciliation.
+- All 147 installed lessons retain full guidance, two Japanese/kana/Indonesian examples and contextual questions. Continue lexical reconciliation and mature practice audits before closure. Require full CI plus all-target wrong/timeout/correct flows, three five-width browser audits and persisted actual evidence. N5 CLOSED retained; N4/N3 OPEN, N2/N1 deferred, PR #16 draft, no merge/deployment.
+
+Stage 10A-17 content checkpoint: `5e1de1f18e6ada48097b76e63b35678c4f688ed1`; CI [41810012059](https://github.com/Xyron22/tenka-nihongo/actions/runs/41810012059) passed syntax/full regressions, every installed target's wrong/timeout/correct progress flows and all three browser audits. Actual reports verify 147 N4 cards, all five widths, 58/58/71 current source hashes and 6/7/39 passing flows. Latest mobile negative なかなか card visually inspected. Persist these runner-produced reports without changing runtime inputs; final-head CI remains required. Full publisher reconciliation stays OPEN for 40 lexical rows and the outward-compound sense of 出す. Production steps/deployment skipped.
+
+
+Stage 10A-17 final evidence checkpoint: `de0ffd925cb541781f72ebf4f7c71e9696f6966d`; CI [41810902959](https://github.com/Xyron22/tenka-nihongo/actions/runs/41810902959) passed syntax/full regressions, all-target grammar quiz/progress and all three browser audits. Actual reports exactly matched persisted evidence; production steps/deployment skipped.
+
+## Stage 10A-18 — Necessity/cost structure, verified lexical prerequisites and quiz wording
+
+- Lexical review identified two frame families that benefit from full Bunpou treatment: Nが必要 versus Vる必要がある, and activity-cost かかる versus item-price する. Add two original rich lessons, each with full guidance, two Japanese/kana/Indonesian examples, contrast and contextual questions. Keep the existing N5 time-use かかる as its explicit prerequisite.
+- Reconcile actual closed-N5 lexical prerequisites for gradual だんだん, negative 全然 and negative あまり using compiled meanings and kana examples. Do not duplicate them as new N4 objectives. Keep numeric approximate だいたい as an explicit partial application gap rather than inventing coverage from a mostly example.
+- Allow reference evidence to point to real grammar OR vocabulary IDs, still with level-specific identity checks, full snapshot retention and OPEN guards. This reflects the lexical content of the publisher grammar libraries without asserting word-string matches alone prove coverage.
+- Clarify the written quiz kicker: authored cloze prompts retain the existing fill-in instruction, while comprehension questions say answer according to context. Preserve the N5 cloze behavior; exercise the new N4 comprehension wording through the real answer/result/progress test.
+- All 149 installed N4 lessons have complete guidance and contextual practice. Thirty overlapping lexical/partial publisher rows remain unresolved; full N4 vocabulary/Kanji and mature practice audits are still required. Accept after syntax/full CI, all-target wrong/timeout/correct sessions, all three five-width browser audits and persisted actual evidence. N5 CLOSED retained, N4/N3 OPEN, N2/N1 deferred, PR #16 draft, no merge/deployment.
+
+Stage 10A-18 content checkpoint: `485002e86aedb4884c55b0c08365d40869fcaf87`; CI [41811801503](https://github.com/Xyron22/tenka-nihongo/actions/runs/41811801503) passed on that exact head. This is the verified starting head for Stage 10A-19; production-related steps and deployment were skipped.
+
+## Stage 10A-19 — First lexical batch and contextual card/listening practice
+
+- Add twelve original sense/application cards: どんどん, まず, とうとう, なるべく, やっと, きっと, 急に, さっき, ぜひ, numeric だいたい, additive また and outward 取り出す. Enrich the two legacy cards with missing kana examples and usage notes while preserving all existing fields/IDs. N4 now has 149 grammar lessons, 14 vocabulary cards and the original single Kanji sample; the level remains OPEN.
+- Treat numeric だいたい and additive また as extensions of actual closed-N5 prerequisites, not new headwords. Teach both positive/negative eventual outcomes, the barely-able use of やっと, recent past without a fixed minute threshold, and strong expectations versus strong wishes. Exclude overlapping とうとう/やっと answers rather than asserting only one can be correct in every sentence.
+- Use 取り出す only as a representative application of the already pending N4 outward 出す construction. Record Bunpro's N2 standalone lexical placement separately from Sensei's N4 parent-construction scope. No N2 curriculum expansion or invented Bunpro N4 headword claim follows from this choice.
+- The [first vocabulary ledger](n4-kotoba-coverage.json) retains publisher scopes, explicit applications and prerequisite IDs. Resolve twelve previously pending/partial rows in the captured grammar-library inventories; eighteen remain. This does not reconcile the full N4 vocabulary inventory or close grammar/practice depth by card count.
+- N4 flashcards use authored kana speech and actually display second examples. Their height adapts to the content on phone/laptop screens. Written/listening questions use contextual examples, conservative competing-answer exclusions and translated result review. Keep level/progress identities and the N5/Kaigo policies intact.
+- Require the full syntax/content/runtime suite, all-target wrong/timeout/correct N4 grammar and card/listening flows, and actual N4/N5/Kaigo browser audits at 320/390/720/1280/1440 px. The N4 browser audit additionally checks every vocabulary card, second-example visibility, actual speech/replay, hidden listening targets, SRS, result review, finite exit and progress after reload. Persist generated current reports and record final-head CI in draft PR #16 before accepting this checkpoint. N4/N3 OPEN, N2/N1 deferred; no merge/production deployment.
+
+Stage 10A-19 local acceptance: 97 syntax checks, all 29 content/runtime regression gates, 149-target grammar wrong/timeout/correct flows and 14-card written/listening practice passed. Actual browser reports verify 149 grammar and 14 vocabulary cards at five widths, 60/60/73 current source hashes and 13/7/39 passing flows. Every persisted source hash matches the tested checkout. The latest mobile vocabulary card and retained necessity/cost grammar card were visually inspected. Reports are generated evidence; final-head GitHub Actions validation is recorded in draft PR #16. No production deployment is authorized.
+
+## Stage 10A-20 — Perception, alternatives, examples and degree
+
+Five original cards (n4-v-15 through n4-v-19) distinguish natural perception, written alternatives, exemplification and degree. Each supplies two Japanese/kana/Indonesian contexts and a usage contrast. Six previously pending source rows now have playable evidence; twelve remain. The local regression script now includes the same lexical quiz gate as CI. N5 CLOSED; N4 and N3 OPEN.
+
+## Stage 10A-21 — Age ranges, quantity and continuous time
+
+- Add six original cards: ～代, ほとんど, 各, continuous-time ずっと, 少しも～ない and 少なくない. Each has two Japanese/kana/Indonesian contexts and explicit contrast. Preserve chronological-decade versus age-decade scope, positive versus negative ほとんど, per-member 各, and the boundary between continuous-time and comparison ずっと.
+- Mark 少しも～ない and 少なくない as opposite quantity expressions so they never compete as interchangeable quiz answers. Keep their distinct negative morphology and meaning visible in both examples and notes.
+- Resolve six captured publisher rows with actual card/practice evidence; six remain. This closes neither full N4 vocabulary reconciliation nor N4. Require local syntax/full regressions, every-card wrong/timeout/correct flows, five-width N4/N5/Kaigo browser audits, persisted current reports and final-head CI. N5 CLOSED; N4/N3 OPEN; PR #16 draft; no production deployment.
+
+Stage 10A-21 content checkpoint: `7499bdb0132249d40d0a217805902796111167ef`; CI [45925505232](https://github.com/Xyron22/tenka-nihongo/actions/runs/45925505232) passed syntax/full regressions, every installed N4 grammar and vocabulary target's wrong/timeout/correct flows, and N4/N5/Kaigo browser audits at 320/390/720/1280/1440 px. Runner reports verify 149 N4 grammar lessons and 25 vocabulary cards with 60/60/73 current source hashes. Production configuration, upload and deployment were skipped. Persist runner-produced reports in a final evidence checkpoint without changing runtime inputs; require final-head CI before accepting Stage 10A-21.
+
+
+## Stage 10A-22 — Demonstrative kinds, fixed prefixes, alternatives, transformation, style and expectation
+
+- Add six original cards: こんな・そんな・あんな・どんな, fixed 真（ま・まっ・まん）～ compounds, ほかに（も）・ほかには, ～化する, ～風 and さすが. Each card has two Japanese/kana/Indonesian contexts, usage boundaries and contrast. Preserve the N5 ほか prerequisite without recounting its headword.
+- Retain publisher disagreement for さすが: JLPT Sensei places it at N4 while Bunpro places its dedicated item at N2. TENKA teaches only the introductory expectation/reputation and さすがのNも scope; this does not expand the N2 curriculum.
+- Every one of the 317 rows in the captured Bunpro/JLPT Sensei grammar inventories now has a reviewed disposition backed by actual teaching or prerequisite evidence. Call this reconciled only within the captured scope. It is not an official JLPT inventory, full vocabulary coverage or N4 closure. Independent vocabulary/Kanji inventory capture, reading/listening and mature exam audits remain OPEN.
+- Require syntax/full regressions, all-target wrong/timeout/correct lexical flows, five-width N4/N5/Kaigo browser audits, current persisted reports and final-head CI. N5 CLOSED; N4/N3 OPEN; PR #16 draft; no merge or production deployment.
+
+Stage 10A-22 acceptance: [CI 45927499914](https://github.com/Xyron22/tenka-nihongo/actions/runs/45927499914) passed on content commit `8f87f8f8394e151188b82d0769c8cc664644ad51`. All 31 vocabulary cards were reached across 60 written/listening sessions. Browser reports for N4, N5 and Kaigo passed at five widths (320–1440 px); all 73 distinct source hashes matched this commit. Deployment was skipped. Next: independent N4 vocabulary inventories and sense-by-sense comparison with existing lessons.
+
+## Stage 10A-23 — Preparing a lesson versus reviewing it
+
+Two independent vocabulary references (JLPT Sensei and JapaneseTest4You, linked per sense in the Kotoba ledger) list 予習 and 復習 at N4. Neither was an installed N5 or N4 headword. New IDs n4-v-32/33 teach the distinction with two original contexts each: studying before class can still be 復習 when the material was already taught. Both enter flashcards and written/listening practice. No progress IDs were reassigned. This is a two-sense comparison; full inventory reconciliation remains open.
+
+Validation: [content CI 45966253469](https://github.com/Xyron22/tenka-nihongo/actions/runs/45966253469) passed at `bb729e0`. Local syntax and full regressions passed; all 33 vocabulary cards were exercised in 87 written/listening sessions. N4/N5/Kaigo browser reports at 320/390/720/1280/1440 px matched the checked-out sources. Deployment skipped.
+
+## Stage 10A-24 — Starting school and graduating
+
+New cards n4-v-34/35 contrast 学校に入学する (enrollment, not entering a building) with 学校を卒業する (graduating, not passing an individual exam). Two original Japanese/kana/Indonesian examples per card feed the existing flashcard and contextual practice flows. Both headwords were absent from installed N5/N4 vocabulary before this batch. The ledger links both publisher mappings for each sense. These scoped comparisons do not close the independent inventory review or N4.
+
+[Content CI 45977014338](https://github.com/Xyron22/tenka-nihongo/actions/runs/45977014338) passed at `1bdcde4`. Local syntax and regressions passed; all 35 vocabulary cards were reached in 81 written/listening sessions across correct, wrong and timeout paths. Runner browser reports verified N4/N5/Kaigo at 320/390/720/1280/1440 px with zero errors; source hashes matched. Deployment skipped.
+
+## Stage 10A-25 — Changing transport and naming vehicles
+
+New cards n4-v-36/37 teach transferring from A to B versus simply boarding, and a vehicle versus its boarding point. Two original contexts each enter the existing written/listening practice and flashcards. JapaneseTest4You lists the headwords consecutively; Japanese Compass independently lists both in its N4 travel section. The vocabulary ledger records both references per sense. Neither headword nor reading duplicated an installed N5/N4 card. N5 remains CLOSED; independent N4 vocabulary reconciliation remains OPEN.
+
+[Content CI 46006172869](https://github.com/Xyron22/tenka-nihongo/actions/runs/46006172869) passed on `5ee4385`. Syntax and full regressions passed; 108 written/listening sessions reached all 37 vocabulary cards across correct, wrong and timeout paths. N4/N5/Kaigo reports at 320/390/720/1280/1440 px had no errors and matched source hashes. Deployment skipped.
+
+## Stage 10A-26 — Announcing a decision versus making one
+
+Cards n4-v-38/39 contrast 日が決まる and 日を決める using the same trip date from two perspectives. The second contexts cover an unresolved meeting place and a group choosing a room. Each example has authored kana and Indonesian meaning. JLPT Sensei rows 216–217 and the E-Japanese N4 vocabulary reference independently list both verbs; links are recorded per sense. Neither headword/reading duplicated an installed N5 or N4 vocabulary card. Full inventory reconciliation remains open; progress IDs retained.
+
+[Content CI 46008063686](https://github.com/Xyron22/tenka-nihongo/actions/runs/46008063686) passed on `3fc6cba`. Local syntax and full regressions passed. All 39 vocabulary cards were exercised in 102 written/listening sessions across correct, wrong and timeout paths. The N4/N5/Kaigo browser reports passed at 320/390/720/1280/1440 px and matched the tested sources. Deployment skipped.
+
+## Stage 10A-27 — Gathering versus gathering others
+
+Cards n4-v-40/41 teach the same station scene from two perspectives: 学生が集まる versus 先生が学生を集める. A second context contrasts photos accumulating with collecting photos for a class newspaper. Each example has kana and an Indonesian translation. JLPT Sensei lists the pair in rows 21–22; JapaneseTest4You spells the first entry 集る and explicitly reads it atsumaru. We reconciled that spelling by reading and sense rather than adding another card. Neither reading duplicated installed N5/N4 vocabulary. Independent inventory reconciliation remains open.
+
+[Content CI 46023601147](https://github.com/Xyron22/tenka-nihongo/actions/runs/46023601147) passed on `9889183`. All 41 vocabulary cards were reached across 78 written/listening sessions covering correct, wrong and timeout paths. The N4/N5/Kaigo browser audits passed at 320/390/720/1280/1440 px, and their recorded source hashes matched this commit. Deployment skipped.
+
+## Stage 10A-28 — Hearing なおる in context
+
+Cards n4-v-42/43 contrast a broken object returning to service (直る) with illness or injury healing (治る). Four original contexts include authored kana and Indonesian. Both publishers list the two senses separately; neither headword or reading was present in the installed N5/N4 vocabulary. The two cards share a distractor exclusion group so an isolated homophone is never the competing answer, while the listening prompts retain the distinguishing sentence. Both remain individual progress targets. Full independent inventory reconciliation remains open.
+
+[Content CI 46050018721](https://github.com/Xyron22/tenka-nihongo/actions/runs/46050018721) passed on `6093c42`. All 43 vocabulary cards were reached across 105 written/listening sessions, including correct, wrong and timeout paths. N4/N5/Kaigo browser reports passed at 320/390/720/1280/1440 px and matched source hashes. Deployment skipped.
+
+## Stage 10A-29 — Something falls versus someone drops it
+
+Cards n4-v-44/45 compare the same key falling from a bag (鍵が落ちる) with a person dropping the key (鍵を落とす). Further contexts show the landing place and a request not to drop a heavy box. The transitive form does not imply intent. Each card has two original Japanese/kana/Indonesian contexts. Both meanings were checked against JLPT Sensei and JapaneseTest4You; neither headword nor reading duplicated an installed N5 or N4 card. This batch covers the physical senses only. Full vocabulary reconciliation remains open.
+
+[Content CI 46086273243](https://github.com/Xyron22/tenka-nihongo/actions/runs/46086273243) passed on `e4112a0`. All 45 vocabulary cards were reached across 90 written/listening sessions, including correct, wrong and timeout paths. N4/N5/Kaigo browser reports passed at 320/390/720/1280/1440 px and matched source hashes. Deployment skipped.
+
+## Stage 10A-30 — Guiding a visitor, reassurance and safety
+
+JLPT Sensei rows 14–16 and the corresponding consecutive JapaneseTest4You entries match three missing headwords/readings: 案内, 安心 and 安全. Cards n4-v-46 through n4-v-48 distinguish guiding someone from giving directions and feeling reassured from an objectively safe situation. Six original JP/kana/Indonesian contexts reach the existing flashcard, written and listening flows. The shared reference entry 上がる (rise) already has N5 prerequisite n5-v-22-gaps-018; no new card or progress ID was assigned for that sense. These decisions cover only the checked rows; full inventory reconciliation stays open.
+
+[Content CI 46112042789](https://github.com/Xyron22/tenka-nihongo/actions/runs/46112042789) passed on `c6ba46f`. All 48 vocabulary cards were reached across 111 written/listening sessions, including correct, wrong and timeout paths. N4/N5/Kaigo browser reports passed at 320/390/720/1280/1440 px and matched source hashes. Deployment skipped.
+
+## Stage 10A-31 — Describing physical depth
+
+New stable cards n4-v-49/50 introduce 浅い and 深い, the first two entries in the JLPT Sensei N4 i-adjective inventory. JapaneseTest4You independently lists both. A pair of soup-dish examples contrasts usable depth, followed by a river and a box; notes distinguish depth from width and exterior height. Both cards have two JP/kana/Indonesian contexts for written/listening practice. Neither term nor reading duplicated an installed N5/N4 card. Only physical depth is mapped; figurative uses and full vocabulary reconciliation remain outside this checkpoint.
+
+[Content CI 46138310054](https://github.com/Xyron22/tenka-nihongo/actions/runs/46138310054) passed on `5eafa23`. Syntax and regressions passed. All 50 vocabulary cards were reached in 141 written/listening sessions across correct, wrong and timeout paths. The N4 browser audit checked all 50 cards at each of 320/390/720/1280/1440 px; N4/N5/Kaigo reports had no errors and their source hashes matched. Deployment skipped.
+
+## Stage 10A-32 — Embarrassment and sadness
+
+Cards n4-v-51/52 teach 恥ずかしい after a public mistake or when showing a personal letter, and 悲しい at a separation or a sad ending. Four original JP/kana/Indonesian examples enter flashcards and written/listening practice. JLPT Sensei i-adjective rows 3 and 5 and JapaneseTest4You independently include these senses. Neither headword nor reading duplicated an installed N5/N4 card. Row 18, 嬉しい, matches N5 うれしい by reading and sense (n5-v-22-gaps-027); that progress target is retained without a duplicate. Full vocabulary reconciliation remains open.
+
+[Content CI 46817861190](https://github.com/Xyron22/tenka-nihongo/actions/runs/46817861190) passed on `baa50a1`. All 52 vocabulary cards were exercised in 159 written/listening sessions with correct, wrong and timeout paths; previously saved progress remained readable. Browser audits passed for N4, N5 and Kaigo at 320/390/720/1280/1440 px. The N4 audit checked all 52 vocabulary cards at every width. Recorded source hashes matched the tested commit; deployment was skipped.
+
+## Stage 10A-33 — Describing texture
+
+Cards n4-v-53/54 contrast 硬い and 柔らかい using bread, a chair seat and simmered carrots. Four original contexts include authored kana and Indonesian. Two publisher lists independently include both headwords: JLPT Sensei i-adjectives (rows 6 and 21) and JapaneseTest4You N4 vocabulary; links are in the vocabulary ledger. No matching headword or reading was present among installed N5/N4 vocabulary cards. The scope is physical texture; existing progress targets are preserved and N4 remains OPEN.
+
+[Content CI 46867381715](https://github.com/Xyron22/tenka-nihongo/actions/runs/46867381715) passed on `745e672`. Syntax and regressions passed; all 54 cards were reached in 132 written/listening sessions across correct, wrong and timeout paths. Browser reports verified all 54 N4 cards at each of 320/390/720/1280/1440 px. N4/N5/Kaigo reports had no errors and matched source hashes. Deployment skipped.
+
+## Stage 10A-34 — Sleepiness and bitter taste
+
+Cards n4-v-55/56 distinguish feeling sleepy from going to sleep and tasting bitterness from disliking a drink. Four authored JP/kana/Indonesian contexts enter flashcards and written/listening practice. JLPT Sensei i-adjective rows 11–12 and JapaneseTest4You independently list both senses; links are recorded per card. No existing N5/N4 vocabulary card matched either headword or reading. N4 remains OPEN.
+
+[Content CI 46873067792](https://github.com/Xyron22/tenka-nihongo/actions/runs/46873067792) passed on `bd5f956`. Syntax and regressions passed. All 56 cards were reached in 153 written/listening sessions across correct, wrong and timeout paths; saved progress remained readable. The N4 browser audit checked every vocabulary card at 320/390/720/1280/1440 px. The N4, N5 and Kaigo browser reports had no errors and matched source hashes. Deployment skipped.
+
+## Stage 10A-35 — Strict expectations and hurtful treatment
+
+Cards n4-v-57/58 distinguish 厳しい rules or expectations from calling hurtful words or behaviour ひどい (酷い). Each has two original JP/kana/Indonesian contexts for written and listening practice. Both headwords occur in JLPT Sensei rows 7/4 and JapaneseTest4You. For 酷い the former gives a broad negative evaluation while the latter highlights cruelty; these cards teach the interpersonal use only. Neither headword nor reading duplicated an installed N5/N4 vocabulary card. N4 remains OPEN.
+
+[Content CI 46936253234](https://github.com/Xyron22/tenka-nihongo/actions/runs/46936253234) passed on `f592054`. Syntax and regressions passed. All 58 vocabulary cards were reached in 165 written/listening sessions across correct, wrong and timeout paths with existing progress preserved. Browser audits passed for N4, N5 and Kaigo at 320/390/720/1280/1440 px; every N4 vocabulary card was checked at every width. Recorded source hashes matched and deployment was skipped.
+
+## Stage 10A-36 — Rare sights versus something amiss
+
+Cards n4-v-59/60 contrast 珍しい (April snow or an uncommon bird) with おかしい (a stopped clock or a receipt total that needs checking). Each has two original JP/kana/Indonesian contexts. JLPT Sensei and JapaneseTest4You independently list both words; the reference spelling 可笑しい maps to the single kana headword おかしい. The humorous sense is noted but not counted as another objective. No matching headword or reading was present in the installed N5/N4 vocabulary. Independent inventory reconciliation remains open.
+
+[Content CI 46993125816](https://github.com/Xyron22/tenka-nihongo/actions/runs/46993125816) passed on `0d511c7`. Syntax and regressions passed. All 60 vocabulary cards were reached in 138 written/listening sessions across correct, wrong and timeout paths; existing progress was preserved. The browser audit checked all 60 N4 vocabulary cards at each of 320/390/720/1280/1440 px. The N4, N5 and Kaigo reports had no errors and matched source hashes. Deployment skipped.
+
+## Stage 10A-37 — Fear and loneliness
+
+Cards n4-v-61/62 contrast being alone on a dark road (怖い) with missing company at dinner after a move (寂しい). Additional contexts cover thunder and the moment friends leave. Four original JP/kana/Indonesian examples enter flashcards and written/listening practice. The ledger maps each headword to JLPT Sensei and JapaneseTest4You. Neither headword nor reading duplicated an installed N5/N4 vocabulary card. These cards cover feelings, not a full inventory of adjectives. N4 remains OPEN.
+
+[Content CI 47035467242](https://github.com/Xyron22/tenka-nihongo/actions/runs/47035467242) passed on `5228e4e`. Syntax and regressions passed. All 62 vocabulary cards were reached in 144 written/listening sessions across correct, wrong and timeout paths, with existing progress preserved. All 62 N4 vocabulary cards were checked at each of 320/390/720/1280/1440 px. N4/N5/Kaigo browser reports had no errors and matched source hashes. Deployment skipped.
+
+## Stage 10A-38 — Fine grains and visual beauty
+
+Cards n4-v-63/64 teach 細かい through sand grains and finely cut onion, and 美しい through a sunset and a snowy garden. Notes contrast particle size with the size of a whole object and beauty with cleanliness. Four original JP/kana/Indonesian examples enter flashcards and written/listening practice. Each entry maps to JLPT Sensei and JapaneseTest4You. Neither headword nor reading duplicated installed N5/N4 vocabulary; wider senses are outside this batch. N4 remains OPEN.
+
+[Content CI 47065736405](https://github.com/Xyron22/tenka-nihongo/actions/runs/47065736405) passed on `9f1ebb5`. Syntax and regressions passed; all 64 vocabulary cards were reached in 222 written/listening sessions across correct, wrong and timeout paths, with existing progress preserved. The browser audit checked all 64 N4 cards at each of 320/390/720/1280/1440 px. N4/N5/Kaigo reports had no errors and matched source hashes. Deployment skipped.
+
+## Stage 10A-39 — Praise and intensity
+
+Cards n4-v-65/66 teach praise for a performance or idea (素晴らしい) and a strong impression from heavy rain or a handmade boat (すごい). Four original JP/kana/Indonesian contexts enter flashcards and written/listening practice. Both publishers in the ledger list 凄い; its kana spelling maps to one card. Neither word duplicated an installed N5/N4 headword or reading. Their positive senses overlap, so the two cards cannot compete as quiz options. Full independent lexical reconciliation remains open.
+
+[Content CI 47124768757](https://github.com/Xyron22/tenka-nihongo/actions/runs/47124768757) passed on `40d78f1`. Syntax and regression checks passed; written and listening quizzes reached all 66 cards across 267 sessions covering correct answers, wrong answers and timeouts. Saved progress survived reload. Browser checks covered all 66 N4 vocabulary cards at each of 320/390/720/1280/1440 px. N4, N5 and Kaigo reports matched tested source hashes and recorded no browser errors. Deployment skipped.
+
+## Stage 10A-40 — Polite words and careful handling
+
+Card n4-v-67 introduces 丁寧 (ていねい). Two original JP/kana/Indonesian contexts contrast 丁寧な言葉 at reception with 丁寧に包む when wrapping photos. Both publisher mappings are recorded in the vocabulary ledger; no installed N5/N4 headword or reading duplicated this card. The existing all-target written/listening and flashcard regressions exercise the new stable ID. N4 remains OPEN. Browser reports committed at the prior checkpoint cover 66 cards; the Actions browser audit for this content commit is the evidence for card 67.
+
+[Stage 10A-40 CI](https://github.com/Xyron22/tenka-nihongo/actions/runs/47194158525) passed on `0342980`.
+
+## Stage 10A-41 — Inconvenient or infeasible?
+
+Cards n4-v-68/69 contrast 不便 (inconvenient transport and shopping) with 無理 (beyond one person’s strength or the available time). Each adds two original JP/kana/Indonesian contexts. The first builds on N5 便利 without duplicating its progress ID. Independent publisher matches are recorded per card; neither new term nor reading duplicated an installed N4/N5 card. The existing all-target regressions exercise both IDs in writing, listening, flashcards and saved progress. The browser audit in the Actions run for this commit covers the updated deck. N4 remains OPEN.
+
+[Stage 10A-41 CI](https://github.com/Xyron22/tenka-nihongo/actions/runs/47198656282) passed on `3bcac29`.
+
+## Stage 10A-42 — Describing complexity and danger
+
+Cards n4-v-70/71 teach 複雑 through a station layout and game rules, and 危険 through a crossing and a map. Four original JP/kana/Indonesian contexts enter flashcards and written/listening practice. The notes distinguish complexity from difficulty and contrast 危険な場所 with the N5 prerequisite 危ない (n5-v-19-feelings-014). Both publishers list both headwords; the vocabulary ledger records the matches. Existing progress IDs are unchanged. N4 remains OPEN; browser evidence is in the Actions job for this commit.
+
+[Stage 10A-42 CI](https://github.com/Xyron22/tenka-nihongo/actions/runs/47247622065) passed on `7b6f97e`.
+
+## Stage 10A-43 — Choosing freely and opposing a proposal
+
+Cards n4-v-72/73 teach 自由 when choosing a presentation topic or a color, and 反対 when objecting to a date change or a plan. Four original JP/kana/Indonesian contexts enter written and listening practice. The notes distinguish free choice from free of charge and opposition to a proposal from an opposite direction. Neither term nor reading was already installed in the N5/N4 vocabulary deck. Both publishers are mapped per headword in the ledger. Progress IDs are preserved. N4 remains OPEN; the Actions job for this commit records the browser audit.
+
+[Stage 10A-43 CI](https://github.com/Xyron22/tenka-nihongo/actions/runs/47287168537) passed on `37cc664`.
+
+## Stage 10A-44 — Importance and sudden changes
+
+Cards n4-v-74/75 teach 大事 through an important match and a cherished watch, and 急 through a schedule change and sudden rain. Four original JP/kana/Indonesian contexts feed written and listening practice. The 大事 card explicitly acknowledges the overlap with N5 大切 (n5-v-19-feelings-030); that existing progress target stays intact. Both new headwords and readings were absent from installed N4/N5 vocabulary and have independent publisher mappings in the ledger. The Actions browser audit for this content commit checks the expanded deck. N4 remains OPEN.
+
+[Stage 10A-44 CI](https://github.com/Xyron22/tenka-nihongo/actions/runs/47292262639) passed on `8303b88`.
+
+## Stage 10A-45 — Widespread activity and individual effort
+
+Cards n4-v-76/77 teach 盛ん through local tennis and tea production, and 一生懸命 through swimming and an unsuccessful search for keys. Each includes two original JP/kana/Indonesian contexts for flashcards, written and listening practice. Notes distinguish local activity from individual proficiency and effort from a successful result. Neither headword nor reading duplicated an installed N5/N4 vocabulary card. Both publisher mappings are recorded per card in the ledger. Progress IDs are preserved. N4 remains OPEN; the Actions job for this commit records browser coverage.
+
+[Stage 10A-45 CI](https://github.com/Xyron22/tenka-nihongo/actions/runs/47333221049) passed on `3190954`.
+
+## Stage 10A-46 — Enough time and a long absence
+
+Cards n4-v-78/79 teach sufficiency through chairs and time, and 久しぶり through a shared activity and a reunion greeting. Four original JP/kana/Indonesian contexts enter flashcards and written/listening practice. The N5 counter 十分 (じゅっぷん, ten minutes) keeps its progress ID; a targeted regression guards the two readings and excludes the shared spelling from competing quiz options. Both N4 senses have independent publisher mappings. Full lexical reconciliation remains open; browser evidence is in the Actions job for this commit.
