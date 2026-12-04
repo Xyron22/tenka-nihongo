@@ -3,7 +3,7 @@
   "checked": "2026-12-04",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "75 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "77 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -1723,6 +1723,56 @@
           "source": "japanesetest4you",
           "level": "N4",
           "topic": "急",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-76",
+      "term": "盛ん",
+      "role": "introduced",
+      "scope": "A sport widely practiced locally and flourishing tea production; not personal proficiency.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "盛ん",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "盛ん",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-77",
+      "term": "一生懸命",
+      "role": "introduced",
+      "scope": "Degree of effort in swimming or searching without implying success.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "一生懸命",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "一生懸命",
           "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
         }
       ],

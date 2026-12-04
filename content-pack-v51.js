@@ -809,6 +809,34 @@ const rows=[
   "extraExampleReading": "いえ を でたら、きゅう に あめ が ふりはじめました。",
   "extraExampleMeaning": "Begitu saya keluar rumah, hujan tiba-tiba mulai turun.",
   "note": "急な変更 menerangkan perubahan; 急に降る menerangkan bagaimana hujan mulai turun. Untuk menyuruh orang bergegas, gunakan 急いで（いそいで）."
+},
+{
+  "id": "n4-v-76",
+  "term": "盛ん",
+  "reading": "さかん",
+  "meaning": "marak / banyak dilakukan",
+  "category": "Kegiatan dan usaha",
+  "example": "この町では冬でもテニスが盛んです。",
+  "exampleReading": "この まち では ふゆ でも てにす が さかん です。",
+  "exampleMeaning": "Di kota ini, tenis banyak dimainkan bahkan pada musim dingin.",
+  "extraExample": "ここはお茶の生産が盛んな村です。",
+  "extraExampleReading": "ここ は おちゃ の せいさん が さかんな むら です。",
+  "extraExampleMeaning": "Ini desa yang banyak memproduksi teh.",
+  "note": "活動が盛んです menggambarkan kegiatan yang banyak dilakukan di suatu tempat. Untuk menyatakan bahwa satu orang mahir bermain tenis, gunakan テニスが上手です."
+},
+{
+  "id": "n4-v-77",
+  "term": "一生懸命",
+  "reading": "いっしょうけんめい",
+  "meaning": "dengan sekuat tenaga / sungguh-sungguh",
+  "category": "Kegiatan dan usaha",
+  "example": "妹は大会のために一生懸命泳ぎました。",
+  "exampleReading": "いもうと は たいかい の ため に いっしょうけんめい およぎました。",
+  "exampleMeaning": "Adik perempuan saya berenang dengan sekuat tenaga untuk menghadapi perlombaan.",
+  "extraExample": "みんなで一生懸命探しましたが、鍵は見つかりませんでした。",
+  "extraExampleReading": "みんな で いっしょうけんめい さがしました が、かぎ は みつかりません でした。",
+  "extraExampleMeaning": "Kami semua sudah mencari dengan sungguh-sungguh, tetapi kuncinya tidak ditemukan.",
+  "note": "一生懸命 menerangkan besarnya usaha. Dalam 一生懸命探す, kata ini langsung mendahului kata kerja. Usaha keras tidak berarti hasilnya pasti berhasil."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

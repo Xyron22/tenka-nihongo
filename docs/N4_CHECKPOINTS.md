@@ -399,3 +399,9 @@ Cards n4-v-72/73 teach 自由 when choosing a presentation topic or a color, and
 ## Stage 10A-44 — Importance and sudden changes
 
 Cards n4-v-74/75 teach 大事 through an important match and a cherished watch, and 急 through a schedule change and sudden rain. Four original JP/kana/Indonesian contexts feed written and listening practice. The 大事 card explicitly acknowledges the overlap with N5 大切 (n5-v-19-feelings-030); that existing progress target stays intact. Both new headwords and readings were absent from installed N4/N5 vocabulary and have independent publisher mappings in the ledger. The Actions browser audit for this content commit checks the expanded deck. N4 remains OPEN.
+
+[Stage 10A-44 CI](https://github.com/Xyron22/tenka-nihongo/actions/runs/47292262639) passed on `8303b88`.
+
+## Stage 10A-45 — Widespread activity and individual effort
+
+Cards n4-v-76/77 teach 盛ん through local tennis and tea production, and 一生懸命 through swimming and an unsuccessful search for keys. Each includes two original JP/kana/Indonesian contexts for flashcards, written and listening practice. Notes distinguish local activity from individual proficiency and effort from a successful result. Neither headword nor reading duplicated an installed N5/N4 vocabulary card. Both publisher mappings are recorded per card in the ledger. Progress IDs are preserved. N4 remains OPEN; the Actions job for this commit records browser coverage.
