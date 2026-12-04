@@ -393,3 +393,9 @@ Cards n4-v-70/71 teach 複雑 through a station layout and game rules, and 危�
 ## Stage 10A-43 — Choosing freely and opposing a proposal
 
 Cards n4-v-72/73 teach 自由 when choosing a presentation topic or a color, and 反対 when objecting to a date change or a plan. Four original JP/kana/Indonesian contexts enter written and listening practice. The notes distinguish free choice from free of charge and opposition to a proposal from an opposite direction. Neither term nor reading was already installed in the N5/N4 vocabulary deck. Both publishers are mapped per headword in the ledger. Progress IDs are preserved. N4 remains OPEN; the Actions job for this commit records the browser audit.
+
+[Stage 10A-43 CI](https://github.com/Xyron22/tenka-nihongo/actions/runs/47287168537) passed on `37cc664`.
+
+## Stage 10A-44 — Importance and sudden changes
+
+Cards n4-v-74/75 teach 大事 through an important match and a cherished watch, and 急 through a schedule change and sudden rain. Four original JP/kana/Indonesian contexts feed written and listening practice. The 大事 card explicitly acknowledges the overlap with N5 大切 (n5-v-19-feelings-030); that existing progress target stays intact. Both new headwords and readings were absent from installed N4/N5 vocabulary and have independent publisher mappings in the ledger. The Actions browser audit for this content commit checks the expanded deck. N4 remains OPEN.

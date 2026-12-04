@@ -3,7 +3,7 @@
   "checked": "2026-12-04",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "73 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "75 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -1673,6 +1673,56 @@
           "source": "japanesetest4you",
           "level": "N4",
           "topic": "反対",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-74",
+      "term": "大事",
+      "role": "introduced",
+      "scope": "Importance of an event and cherishing a belonging; overlap with N5 大切 is explicit.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "大事",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "大事",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-75",
+      "term": "急",
+      "role": "introduced",
+      "scope": "Unexpected change: 急な before a noun and 急に before an event, distinguished from hurrying.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "急",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "急",
           "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
         }
       ],

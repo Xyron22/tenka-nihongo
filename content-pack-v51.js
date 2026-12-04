@@ -781,6 +781,34 @@ const rows=[
   "extraExampleReading": "かいぎ で ふたり が その けいかく に はんたい しました。",
   "extraExampleMeaning": "Dalam rapat, dua orang menentang rencana itu.",
   "note": "Tandai usulan yang ditentang dengan に: 計画に反対する. Dalam 反対の方向, artinya berbeda: arah yang berlawanan. Tidak ada usulan yang sedang ditolak."
+},
+{
+  "id": "n4-v-74",
+  "term": "大事",
+  "reading": "だいじ",
+  "meaning": "penting / berharga",
+  "category": "Kepentingan dan perubahan",
+  "example": "明日は大事な試合があります。",
+  "exampleReading": "あした は だいじな しあい が あります。",
+  "exampleMeaning": "Besok ada pertandingan penting.",
+  "extraExample": "祖父からもらった時計を大事にしています。",
+  "extraExampleReading": "そふ から もらった とけい を だいじ に して います。",
+  "extraExampleMeaning": "Saya merawat baik-baik jam yang saya terima dari kakek.",
+  "note": "大事な試合 menyatakan bahwa pertandingannya penting. Dalam 時計を大事にする, yang ditekankan adalah cara memperlakukan barang yang berharga. 大切 juga bisa dipakai dalam kedua konteks ini."
+},
+{
+  "id": "n4-v-75",
+  "term": "急",
+  "reading": "きゅう",
+  "meaning": "mendadak / tiba-tiba",
+  "category": "Kepentingan dan perubahan",
+  "example": "急な予定の変更で、集合時間が変わりました。",
+  "exampleReading": "きゅうな よてい の へんこう で、しゅうごう じかん が かわりました。",
+  "exampleMeaning": "Karena ada perubahan rencana mendadak, waktu berkumpul pun berubah.",
+  "extraExample": "家を出たら、急に雨が降り始めました。",
+  "extraExampleReading": "いえ を でたら、きゅう に あめ が ふりはじめました。",
+  "extraExampleMeaning": "Begitu saya keluar rumah, hujan tiba-tiba mulai turun.",
+  "note": "急な変更 menerangkan perubahan; 急に降る menerangkan bagaimana hujan mulai turun. Untuk menyuruh orang bergegas, gunakan 急いで（いそいで）."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
