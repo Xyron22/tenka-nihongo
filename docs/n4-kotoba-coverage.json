@@ -3,7 +3,7 @@
   "checked": "2026-12-04",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "71 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "73 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -1623,6 +1623,56 @@
           "source": "japanesetest4you",
           "level": "N4",
           "topic": "危険",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-72",
+      "term": "自由",
+      "role": "introduced",
+      "scope": "Freedom of choice, rather than absence of a charge.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "自由",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "自由",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-73",
+      "term": "反対",
+      "role": "introduced",
+      "scope": "Opposition to a proposal; spatial opposition is a contrast, not a second counted objective.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "反対",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "反対",
           "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
         }
       ],

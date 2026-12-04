@@ -753,6 +753,34 @@ const rows=[
   "extraExampleReading": "ちず には きけんな ばしょ が あかく かいて あります。",
   "extraExampleMeaning": "Di peta, tempat-tempat berbahaya ditandai dengan warna merah.",
   "note": "危険な場所 dan 危ない場所 sama-sama berarti tempat berbahaya. Pakai な setelah 危険 sebelum kata benda. 危ない sudah berupa kata sifat berakhiran い, jadi langsung diikuti 場所."
+},
+{
+  "id": "n4-v-72",
+  "term": "自由",
+  "reading": "じゆう",
+  "meaning": "bebas menentukan pilihan",
+  "category": "Pilihan dan pendapat",
+  "example": "発表のテーマは自由です。",
+  "exampleReading": "はっぴょう の てーま は じゆう です。",
+  "exampleMeaning": "Kalian bebas memilih topik presentasi.",
+  "extraExample": "この箱から好きな色を自由に選んでください。",
+  "extraExampleReading": "この はこ から すきな いろ を じゆう に えらんで ください。",
+  "extraExampleMeaning": "Silakan pilih warna apa pun yang kalian suka dari kotak ini.",
+  "note": "自由に選ぶ berarti bebas memilih. 自由 tidak menyatakan harga: kalau yang dimaksud gratis, gunakan 無料（むりょう）."
+},
+{
+  "id": "n4-v-73",
+  "term": "反対",
+  "reading": "はんたい",
+  "meaning": "tidak setuju / menentang usulan",
+  "category": "Pilihan dan pendapat",
+  "example": "私は旅行の日を変えることに反対です。",
+  "exampleReading": "わたし は りょこう の ひ を かえる こと に はんたい です。",
+  "exampleMeaning": "Saya tidak setuju tanggal perjalanan diubah.",
+  "extraExample": "会議で二人がその計画に反対しました。",
+  "extraExampleReading": "かいぎ で ふたり が その けいかく に はんたい しました。",
+  "extraExampleMeaning": "Dalam rapat, dua orang menentang rencana itu.",
+  "note": "Tandai usulan yang ditentang dengan に: 計画に反対する. Dalam 反対の方向, artinya berbeda: arah yang berlawanan. Tidak ada usulan yang sedang ditolak."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

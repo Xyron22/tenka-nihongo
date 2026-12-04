@@ -387,3 +387,9 @@ Cards n4-v-68/69 contrast 不便 (inconvenient transport and shopping) with 無�
 ## Stage 10A-42 — Describing complexity and danger
 
 Cards n4-v-70/71 teach 複雑 through a station layout and game rules, and 危険 through a crossing and a map. Four original JP/kana/Indonesian contexts enter flashcards and written/listening practice. The notes distinguish complexity from difficulty and contrast 危険な場所 with the N5 prerequisite 危ない (n5-v-19-feelings-014). Both publishers list both headwords; the vocabulary ledger records the matches. Existing progress IDs are unchanged. N4 remains OPEN; browser evidence is in the Actions job for this commit.
+
+[Stage 10A-42 CI](https://github.com/Xyron22/tenka-nihongo/actions/runs/47247622065) passed on `7b6f97e`.
+
+## Stage 10A-43 — Choosing freely and opposing a proposal
+
+Cards n4-v-72/73 teach 自由 when choosing a presentation topic or a color, and 反対 when objecting to a date change or a plan. Four original JP/kana/Indonesian contexts enter written and listening practice. The notes distinguish free choice from free of charge and opposition to a proposal from an opposite direction. Neither term nor reading was already installed in the N5/N4 vocabulary deck. Both publishers are mapped per headword in the ledger. Progress IDs are preserved. N4 remains OPEN; the Actions job for this commit records the browser audit.
