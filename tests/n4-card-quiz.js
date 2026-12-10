@@ -38,6 +38,19 @@ for(const c of [kind,anticipation]){
 }
 assert.equal(D.jlpt.N5.vocab.find(c=>c.id==='n5-v-19-feelings-008').term,'優しい');
 assert.equal(D.jlpt.N5.vocab.find(c=>c.id==='n5-v-19-feelings-003').term,'楽しい');
+// A returning learner studying the contrasting verb must keep the original card's review.
+{
+ const previous=boot(); previous.context.openFlash('N4','vocab');
+ const original=previous.state.cards.findIndex(c=>c.id==='n4-v-01'&&c.term==='間に合う');
+ assert(original>=0);previous.state.cardIndex=original;previous.context.rateCard('good');
+ const saved=JSON.parse(previous.storage['tenka-progress']);
+ const current=boot({storedProgress:saved});current.context.openFlash('N4','vocab');
+ const late=current.state.cards.findIndex(c=>c.term==='遅れる');
+ assert(late>=0);current.state.cardIndex=late;current.context.rateCard('again');
+ const next=boot({storedProgress:JSON.parse(current.storage['tenka-progress'])});
+ assert.deepEqual(JSON.parse(JSON.stringify(next.state.progress.reviews['n4-v-01'])),saved.reviews['n4-v-01']);
+ assert(next.state.progress.reviews['n4-v-82'],'the new verb has a separate review history');
+}
 const repaired=byTerm('直る'),healed=byTerm('治る');
 assert.equal(policy.primaryReading(repaired),policy.primaryReading(healed));
 assert.notEqual(policy.voice(repaired),policy.voice(healed),'spoken context distinguishes the two naoru senses');

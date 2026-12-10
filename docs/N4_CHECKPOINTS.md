@@ -417,3 +417,9 @@ Cards n4-v-78/79 teach sufficiency through chairs and time, and 久しぶり thr
 Cards n4-v-80/81 teach 親切 through helpful treatment by a shop employee and directions from a local person, and 楽しみ through an upcoming trip and looking forward to meeting again. Four original Japanese/kana/Indonesian examples enter flashcards and written/listening practice. JLPT Sensei rows 18 and 20 and JapaneseTest4You independently map both headwords; the latter lists the wider enjoyment sense for 楽しみ, while TENKA teaches anticipation here. Neither headword nor reading duplicated an installed N5/N4 card. N5 優しい and 楽しい remain distinct prerequisites with unchanged IDs. N4 remains OPEN. Full lexical reconciliation is still pending.
 
 Local syntax and workflow regression commands passed, including all 81 N4 vocabulary cards in 189 written/listening sessions and the existing N5 and Kaigo closure gates. Local Chromium executable was absent and browser installation was blocked; the existing PR Actions workflow must supply the N4/N5/Kaigo viewport audit and full CI confirmation on this exact content HEAD before the next checkpoint.
+
+[Stage 10A-47 CI and viewport audits](https://github.com/Xyron22/tenka-nihongo/actions/runs/48524414183) passed on `4e004ee`.
+
+## Stage 10A-48 — Catching the bus or arriving late
+
+One new card, n4-v-82 遅れる, distinguishes arriving five minutes late for class (授業に) from a train delayed by snow (雪で). The original n4-v-01 間に合う gains a second example about missing the nine o’clock bus; its original fields and review identity are preserved. All three new contexts have authored kana and Indonesian translations. JLPT Sensei and JapaneseTest4You map both verbs to N4; links for each verb are in the vocabulary ledger. The regression checks that rating 遅れる preserves the existing review for 間に合う across reload. N4 remains OPEN; the Actions run for this commit records the browser audits.

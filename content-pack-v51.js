@@ -4,7 +4,8 @@
 const D=window.TENKA_DATA;if(!D?.jlpt?.N4)return;
 // Enrich the two legacy cards without changing their IDs or existing fields.
 const legacy={
-  'n4-v-01':{category:'Tindakan dan kelanjutan',exampleReading:'しごと に まにあいました。',note:'間に合う berarti sempat atau tiba sebelum batas waktu. Gunakan 仕事に間に合う. Bedakan 間に合わない (tidak sempat) dari ゆっくり (perlahan); bukan semua tindakan lambat pasti terlambat.'},
+  'n4-v-01':{category:'Tindakan dan kelanjutan',exampleReading:'しごと に まにあいました。',note:'間に合う berarti sempat atau tiba sebelum batas waktu. Gunakan 仕事に間に合う. Bedakan 間に合わない (tidak sempat) dari ゆっくり (perlahan); bukan semua tindakan lambat pasti terlambat.',
+    extraExample:'走りましたが、九時のバスには間に合いませんでした。',extraExampleReading:'はしりました が、くじ の ばす に は まにあいません でした。',extraExampleMeaning:'Saya sudah berlari, tetapi tetap tidak sempat naik bus pukul sembilan.'},
   'n4-v-02':{category:'Tindakan dan kelanjutan',exampleReading:'べんきょう を つづけます。',note:'続ける ialah verba transitif: 勉強を続ける berarti melanjutkan belajar. 続く menyebut sesuatu berlanjut. どんどん menerangkan laju atau perkembangan, sedangkan 続ける menyebut tindakan melanjutkan.'}
 };
 for(const [id,fields] of Object.entries(legacy)){const c=D.jlpt.N4.vocab.find(v=>v.id===id);if(c)for(const [key,value] of Object.entries(fields))if(c[key]===undefined)c[key]=value;}
@@ -893,6 +894,20 @@ const rows=[
   "extraExampleReading": "また あえる のを たのしみに しています。",
   "extraExampleMeaning": "Saya menantikan kesempatan bertemu lagi.",
   "note": "楽しみだ dan 楽しみにしている menunjukkan antisipasi dengan perasaan senang. 楽しい (N5) menerangkan sesuatu yang menyenangkan, sedangkan 楽しみ juga bisa berarti kesenangan sebagai nomina. Di sini fokusnya menantikan sesuatu."
+},
+{
+  "id": "n4-v-82",
+  "term": "遅れる",
+  "reading": "おくれる",
+  "meaning": "terlambat / mengalami keterlambatan",
+  "category": "Jadwal dan perjalanan",
+  "example": "道を間違えて、授業に五分遅れました。",
+  "exampleReading": "みち を まちがえて、じゅぎょう に ごふん おくれました。",
+  "exampleMeaning": "Saya salah jalan sehingga terlambat lima menit masuk kelas.",
+  "extraExample": "雪で電車が遅れています。",
+  "extraExampleReading": "ゆき で でんしゃ が おくれて います。",
+  "extraExampleMeaning": "Kereta terlambat karena salju.",
+  "note": "授業に遅れる berarti datang setelah kelas dimulai. に menandai kegiatan yang terlambat diikuti. Dalam 雪で電車が遅れる, で menunjukkan penyebab kereta terlambat. Bandingkan 授業に間に合う: sampai sebelum terlambat. 遅い juga bisa berarti lambat, meski jadwalnya tetap terpenuhi."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
