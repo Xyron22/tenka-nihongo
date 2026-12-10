@@ -865,6 +865,34 @@ const rows=[
   "extraExampleReading": "「おひさしぶり です。おげんき でした か。」",
   "extraExampleMeaning": "“Sudah lama kita tidak bertemu. Bagaimana kabar Anda selama ini?”",
   "note": "久しぶりに泳ぐ berarti berenang lagi setelah lama tidak berenang. Kalau maksudnya berenang untuk pertama kali, gunakan 初めて泳ぐ."
+},
+{
+  "id": "n4-v-80",
+  "term": "親切",
+  "reading": "しんせつ",
+  "meaning": "baik hati / suka membantu",
+  "category": "Sikap terhadap orang lain",
+  "example": "親切な店員が荷物を運んでくれました。",
+  "exampleReading": "しんせつな てんいん が にもつ を はこんで くれました。",
+  "exampleMeaning": "Pegawai toko yang baik hati membantu membawakan barang saya.",
+  "extraExample": "道に迷った時、近所の人が親切に教えてくれました。",
+  "extraExampleReading": "みち に まよった とき、きんじょ の ひと が しんせつに おしえて くれました。",
+  "extraExampleMeaning": "Saat tersesat, orang di sekitar dengan baik hati memberi saya petunjuk.",
+  "note": "親切な人 adalah orang yang bersikap baik dan membantu. 親切に教える menunjukkan cara memperlakukan orang lain. 優しい (N5) juga dapat berarti lembut; 丁寧 menekankan kesopanan atau ketelitian, bukan selalu bantuan."
+},
+{
+  "id": "n4-v-81",
+  "term": "楽しみ",
+  "reading": "たのしみ",
+  "meaning": "hal yang dinanti dengan senang hati",
+  "category": "Harapan dan kesenangan",
+  "example": "来週、友達と旅行するのが楽しみです。",
+  "exampleReading": "らいしゅう、ともだち と りょこう する のが たのしみ です。",
+  "exampleMeaning": "Saya menantikan perjalanan bersama teman minggu depan.",
+  "extraExample": "また会えるのを楽しみにしています。",
+  "extraExampleReading": "また あえる のを たのしみに しています。",
+  "extraExampleMeaning": "Saya menantikan kesempatan bertemu lagi.",
+  "note": "楽しみだ dan 楽しみにしている menunjukkan antisipasi dengan perasaan senang. 楽しい (N5) menerangkan sesuatu yang menyenangkan, sedangkan 楽しみ juga bisa berarti kesenangan sebagai nomina. Di sini fokusnya menantikan sesuatu."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

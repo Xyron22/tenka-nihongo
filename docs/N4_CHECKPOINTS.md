@@ -411,3 +411,9 @@ Cards n4-v-76/77 teach 盛ん through local tennis and tea production, and 一�
 ## Stage 10A-46 — Enough time and a long absence
 
 Cards n4-v-78/79 teach sufficiency through chairs and time, and 久しぶり through a shared activity and a reunion greeting. Four original JP/kana/Indonesian contexts enter flashcards and written/listening practice. The N5 counter 十分 (じゅっぷん, ten minutes) keeps its progress ID; a targeted regression guards the two readings and excludes the shared spelling from competing quiz options. Both N4 senses have independent publisher mappings. Full lexical reconciliation remains open; browser evidence is in the Actions job for this commit.
+
+## Stage 10A-47 — Helpful treatment and looking forward to a meeting
+
+Cards n4-v-80/81 teach 親切 through helpful treatment by a shop employee and directions from a local person, and 楽しみ through an upcoming trip and looking forward to meeting again. Four original Japanese/kana/Indonesian examples enter flashcards and written/listening practice. JLPT Sensei rows 18 and 20 and JapaneseTest4You independently map both headwords; the latter lists the wider enjoyment sense for 楽しみ, while TENKA teaches anticipation here. Neither headword nor reading duplicated an installed N5/N4 card. N5 優しい and 楽しい remain distinct prerequisites with unchanged IDs. N4 remains OPEN. Full lexical reconciliation is still pending.
+
+Local syntax and workflow regression commands passed, including all 81 N4 vocabulary cards in 189 written/listening sessions and the existing N5 and Kaigo closure gates. Local Chromium executable was absent and browser installation was blocked; the existing PR Actions workflow must supply the N4/N5/Kaigo viewport audit and full CI confirmation on this exact content HEAD before the next checkpoint.

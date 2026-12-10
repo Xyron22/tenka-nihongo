@@ -28,6 +28,16 @@ const minutes=D.jlpt.N5.vocab.find(c=>c.id==='n5-v-20-counter-026'),enough=byTer
 assert.equal(minutes.term,enough.term);assert.notEqual(minutes.id,enough.id);
 assert.equal(policy.primaryReading(minutes),'じゅっぷん');assert.equal(policy.primaryReading(enough),'じゅうぶん');
 assert(!policy.allowed(minutes,enough)&&!policy.allowed(enough,minutes),'the two readings of 十分 cannot compete on a written prompt');
+const kind=byTerm('親切'),anticipation=byTerm('楽しみ');
+assert.equal(kind.id,'n4-v-80');assert.equal(anticipation.id,'n4-v-81');
+assert(kind.example.includes('親切な')&&kind.extraExample.includes('親切に'),'helpful noun modification and manner');
+assert(anticipation.example.includes('楽しみです')&&anticipation.extraExample.includes('楽しみにしています'),'two anticipation constructions');
+for(const c of [kind,anticipation]){
+ assert(!D.jlpt.N5.vocab.some(v=>v.term===c.term||v.reading===c.reading),'new N4 term and reading are distinct from N5');
+ assert.equal(coverage.entries.find(e=>e.cardId===c.id).referenceMatches.length,2,'independent lexical mappings');
+}
+assert.equal(D.jlpt.N5.vocab.find(c=>c.id==='n5-v-19-feelings-008').term,'優しい');
+assert.equal(D.jlpt.N5.vocab.find(c=>c.id==='n5-v-19-feelings-003').term,'楽しい');
 const repaired=byTerm('直る'),healed=byTerm('治る');
 assert.equal(policy.primaryReading(repaired),policy.primaryReading(healed));
 assert.notEqual(policy.voice(repaired),policy.voice(healed),'spoken context distinguishes the two naoru senses');

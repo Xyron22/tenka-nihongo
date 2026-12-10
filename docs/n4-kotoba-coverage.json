@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-12-04",
+  "checked": "2026-12-10",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "79 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "81 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -1823,6 +1823,56 @@
           "source": "japanesetest4you",
           "level": "N4",
           "topic": "久しぶり",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-80",
+      "term": "親切",
+      "role": "introduced",
+      "scope": "Helpful treatment of another person (親切な and 親切に); N5 優しい is a related prerequisite, not the same ID.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "親切",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "親切",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-81",
+      "term": "楽しみ",
+      "role": "introduced",
+      "scope": "Positive anticipation (楽しみです and 楽しみにしています); N5 楽しい remains a distinct prerequisite. JapaneseTest4You maps the wider enjoyment sense; this card teaches anticipation.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "楽しみ",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "楽しみ",
           "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
         }
       ],
