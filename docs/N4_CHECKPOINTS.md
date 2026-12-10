@@ -423,3 +423,9 @@ Local syntax and workflow regression commands passed, including all 81 N4 vocabu
 ## Stage 10A-48 — Catching the bus or arriving late
 
 One new card, n4-v-82 遅れる, distinguishes arriving five minutes late for class (授業に) from a train delayed by snow (雪で). The original n4-v-01 間に合う gains a second example about missing the nine o’clock bus; its original fields and review identity are preserved. All three new contexts have authored kana and Indonesian translations. JLPT Sensei and JapaneseTest4You map both verbs to N4; links for each verb are in the vocabulary ledger. The regression checks that rating 遅れる preserves the existing review for 間に合う across reload. N4 remains OPEN; the Actions run for this commit records the browser audits.
+
+[Stage 10A-48 CI and viewport audits](https://github.com/Xyron22/tenka-nihongo/actions/runs/48578763485) passed on `75c5a3b`. The runner checked all 82 vocabulary cards at five widths and the three browser reports matched the tested source files.
+
+## Stage 10A-49 — Put it away or throw it away?
+
+Cards n4-v-83/84 distinguish tidying a desk or putting a book away (片付ける) from discarding a torn envelope or asking someone to keep a note (捨てる in the negative). Four original contexts have authored kana and Indonesian translations. JLPT Sensei verb rows 57/163 and individual JapaneseTest4You entries independently map the two verbs; the ledger limits coverage to physical items. Neither headword nor reading duplicated an installed N4/N5 target. The flashcard regression now checks that the second Japanese example itself is rendered alongside its reading and translation. All-target written/listening tests and the Actions browser audit cover the expanded deck. N4 remains OPEN.

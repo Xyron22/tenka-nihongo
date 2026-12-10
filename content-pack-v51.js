@@ -908,6 +908,34 @@ const rows=[
   "extraExampleReading": "ゆき で でんしゃ が おくれて います。",
   "extraExampleMeaning": "Kereta terlambat karena salju.",
   "note": "授業に遅れる berarti datang setelah kelas dimulai. に menandai kegiatan yang terlambat diikuti. Dalam 雪で電車が遅れる, で menunjukkan penyebab kereta terlambat. Bandingkan 授業に間に合う: sampai sebelum terlambat. 遅い juga bisa berarti lambat, meski jadwalnya tetap terpenuhi."
+},
+{
+  "id": "n4-v-83",
+  "term": "片付ける",
+  "reading": "かたづける",
+  "meaning": "merapikan / menyimpan kembali ke tempatnya",
+  "category": "Mengurus barang",
+  "example": "帰る前に、机の上を片付けましょう。",
+  "exampleReading": "かえる まえ に、つくえ の うえ を かたづけましょう。",
+  "exampleMeaning": "Sebelum pulang, ayo kita rapikan meja.",
+  "extraExample": "読んだ本は棚に片付けてください。",
+  "extraExampleReading": "よんだ ほん は たな に かたづけて ください。",
+  "extraExampleMeaning": "Tolong simpan kembali buku yang sudah dibaca ke rak.",
+  "note": "机の上を片付ける berfokus pada tempat yang dirapikan. 本を棚に片付ける menyebut barang (本を) dan tempat menyimpannya (棚に). Barang yang dirapikan belum tentu dibuang."
+},
+{
+  "id": "n4-v-84",
+  "term": "捨てる",
+  "reading": "すてる",
+  "meaning": "membuang barang yang tidak akan disimpan",
+  "category": "Mengurus barang",
+  "example": "破れた封筒を捨てました。",
+  "exampleReading": "やぶれた ふうとう を すてました。",
+  "exampleMeaning": "Saya membuang amplop yang sobek.",
+  "extraExample": "そのメモはまだ使うので、捨てないでください。",
+  "extraExampleReading": "その めも は まだ つかう ので、すてないで ください。",
+  "extraExampleMeaning": "Catatan itu masih akan saya pakai, jadi tolong jangan dibuang.",
+  "note": "メモを捨てる berarti membuang catatan. Kalau catatannya masih diperlukan dan hanya perlu disimpan, gunakan 片付ける. Dalam 捨てないでください, pembicara meminta agar barangnya tetap disimpan."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

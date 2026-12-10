@@ -3,7 +3,7 @@
   "checked": "2026-12-11",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "82 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "84 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -1911,6 +1911,56 @@
           "level": "N4",
           "topic": "遅れる",
           "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E9%81%85%E3%82%8C%E3%82%8B-okureru/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-83",
+      "term": "片付ける",
+      "role": "introduced",
+      "scope": "Tidying a surface or returning a book to its shelf; task completion and other figurative senses are outside this card.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "片付ける",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "片付ける",
+          "url": "https://japanesetest4you.com/flashcard/%E7%89%87%E4%BB%98%E3%81%91%E3%82%8B-katazukeru/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-84",
+      "term": "捨てる",
+      "role": "introduced",
+      "scope": "Discarding a physical item, contrasted with putting it away for later use.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "捨てる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "捨てる",
+          "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E6%8D%A8%E3%81%A6%E3%82%8B-suteru/"
         }
       ],
       "practice": [
