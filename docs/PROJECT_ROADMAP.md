@@ -16,11 +16,11 @@ At `5f2f2c1`, N4 contains one grammar sample, two vocabulary cards and one Kanji
 
 The initial N4 experience lesson overlaps an audited N5 prerequisite. Retain its legacy ID and explicitly classify the bridge/review role in the N4 coverage ledger; it must not inflate the number of distinct covered objectives.
 
-## Current implementation checkpoint — 2026-12-11
+## Current implementation checkpoint — 2026-12-12
 
-Stage 10A-51: 149 grammar lessons, 89 vocabulary cards (latest: 回る, 召し上がる and 戻る) and one legacy Kanji sample. All 317 rows in the two captured publisher grammar inventories now have scoped dispositions and actual teaching/prerequisite evidence. This only reconciles those snapshots; full independent vocabulary and Kanji inventories still need capture and reconciliation.
+Stage 10A-52: 149 grammar lessons, 93 vocabulary cards (latest: 申し上げる, 申す, 迎える and 向かう) and one legacy Kanji sample. All 317 rows in the two captured publisher grammar inventories now have scoped dispositions and actual teaching/prerequisite evidence. This only reconciles those snapshots; full independent vocabulary and Kanji inventories still need capture and reconciliation.
 
-The first contiguous N4 verb comparison (JLPT Sensei rows 86–92, checked against JapaneseTest4You) now maps all seven headwords to standalone cards. The rest of the vocabulary inventories still need reconciliation.
+The first contiguous N4 verb comparison (JLPT Sensei rows 86–92, checked against JapaneseTest4You) now maps all seven headwords to standalone cards. Rows 93–100 add five N4 mappings and one existing N5 prerequisite (泣く); 投げる and 無くなる still lack standalone cards in these decks. Wider reconciliation remains open.
 
 Next: continue lexical reconciliation and capture full independent vocabulary inventories, then build reviewed vocabulary/Kanji/Bushu batches and mature reading/listening/contextual practice. N4 and N3 stay OPEN; N5 and the bounded Kaigo basic unit remain CLOSED. The dedicated certification track remains planned separately.
 

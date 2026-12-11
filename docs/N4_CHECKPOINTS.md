@@ -445,3 +445,11 @@ The vocabulary ledger now reconciles JLPT Sensei verb rows 86–92 against Japan
 Cards n4-v-87 through n4-v-89 add six original Japanese/kana/Indonesian examples. 回る contrasts a fan blade spinning with a tour of three temples. 召し上がる uses a teacher’s breakfast and a guest’s tea to show whose action receives respect. 戻る covers returning to a station and a river returning to its earlier level; its note distinguishes 戻す. The cards enter the existing flashcard, written and kana listening practice without changing previous review IDs.
 
 All seven headwords in JLPT Sensei verb rows 86–92 now map to installed cards and appear independently in JapaneseTest4You. The per-card ledger and the reference-window regression share those stable IDs. This closes just that comparison window; the wider vocabulary, Kanji/Bushu and comprehension audits remain open. The Actions run for this commit records the phone and laptop viewport checks.
+
+[Stage 10A-51 CI and viewport audits](https://github.com/Xyron22/tenka-nihongo/actions/runs/48753082806) passed on `f2864a0`.
+
+## Stage 10A-52 — A formal introduction, a welcome and a destination
+
+Four new cards (n4-v-90 through n4-v-93) enter flashcards, written practice and kana listening with eight original Japanese/kana/Indonesian examples. 申し上げる directs thanks or an opinion to a respected recipient; 申す introduces the speaker or refers to what they said earlier. The distinction follows the [Agency for Cultural Affairs guidance on humble speech](https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter6/detail.html); this is usage evidence, not a level assignment. The quiz excludes these overlapping answers in both directions. 迎える contrasts picking someone up with welcoming someone, while 向かう marks a destination without implying arrival.
+
+The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 93–100 against JapaneseTest4You and the installed N4/N5 decks. 無理 retains its existing N4 card and 泣く retains its N5 review identity. 投げる and 無くなる remain gaps in this window. The rest of the vocabulary inventory and the wider N4 curriculum remain OPEN. The Actions run for this commit records the browser audits.

@@ -1006,6 +1006,64 @@ const rows=[
   "extraExampleReading": "あめ が やんで、かわ の みず は もと の たかさ に もどりました。",
   "extraExampleMeaning": "Setelah hujan reda, permukaan air sungai kembali ke ketinggian semula.",
   "note": "に menunjukkan tempat atau keadaan yang dicapai kembali: 駅に戻る, 元に戻る. Saat seseorang mengembalikan benda ke tempatnya, gunakan 戻す, misalnya 本を棚に戻す (mengembalikan buku ke rak)."
+},
+{
+  "id": "n4-v-90",
+  "term": "申し上げる",
+  "reading": "もうしあげる",
+  "meaning": "menyampaikan sesuatu kepada orang yang dihormati",
+  "category": "Bahasa dalam pertemuan resmi",
+  "quizGroup": "humble-say",
+  "example": "まず、皆様にお礼を申し上げます。",
+  "exampleReading": "まず、みなさま に おれい を もうしあげます。",
+  "exampleMeaning": "Pertama-tama, saya mengucapkan terima kasih kepada Bapak dan Ibu sekalian.",
+  "extraExample": "会議の後で、社長に自分の考えを申し上げました。",
+  "extraExampleReading": "かいぎ の あと で、しゃちょう に じぶん の かんがえ を もうしあげました。",
+  "extraExampleMeaning": "Setelah rapat, saya menyampaikan pendapat saya kepada direktur.",
+  "note": "Perhatikan kepada siapa ucapan itu ditujukan: dalam 社長に申し上げる, pembicara menghormati direktur sebagai penerima ucapan. Untuk memperkenalkan nama sendiri, pakai pola ～と申します."
+},
+{
+  "id": "n4-v-91",
+  "term": "申す",
+  "reading": "もうす",
+  "meaning": "bernama / berkata (tentang diri sendiri secara formal)",
+  "category": "Bahasa dalam pertemuan resmi",
+  "quizGroup": "humble-say",
+  "example": "初めまして。受付の森と申します。",
+  "exampleReading": "はじめまして。うけつけ の もり と もうします。",
+  "exampleMeaning": "Salam kenal. Saya Mori, petugas resepsionis.",
+  "extraExample": "先ほども申しましたが、受付は二階です。",
+  "extraExampleReading": "さきほど も もうしました が、うけつけ は にかい です。",
+  "extraExampleMeaning": "Seperti yang saya katakan tadi, meja resepsionis ada di lantai dua.",
+  "note": "Nama diikuti と申します saat memperkenalkan diri. Dalam 先ほども申しました, artinya “saya katakan tadi”, bukan “saya bernama”. Kedua contoh memakai bahasa formal kepada lawan bicara. Untuk menghormati guru yang berbicara, gunakan おっしゃる."
+},
+{
+  "id": "n4-v-92",
+  "term": "迎える",
+  "reading": "むかえる",
+  "meaning": "menjemput / menyambut seseorang",
+  "category": "Kedatangan dan arah perjalanan",
+  "example": "土曜日に駅で祖母を迎えました。",
+  "exampleReading": "どようび に えき で そぼ を むかえました。",
+  "exampleMeaning": "Pada hari Sabtu saya menjemput nenek di stasiun.",
+  "extraExample": "教室で新しい先生を拍手で迎えました。",
+  "extraExampleReading": "きょうしつ で あたらしい せんせい を はくしゅ で むかえました。",
+  "extraExampleMeaning": "Di kelas, kami menyambut guru baru dengan tepuk tangan.",
+  "note": "Pada 駅で祖母を迎える, 祖母を menunjukkan siapa yang dijemput dan 駅で menunjukkan tempatnya. Kalau baru sedang menuju stasiun, gunakan 駅に向かっています."
+},
+{
+  "id": "n4-v-93",
+  "term": "向かう",
+  "reading": "むかう",
+  "meaning": "menuju suatu tempat",
+  "category": "Kedatangan dan arah perjalanan",
+  "example": "昼ご飯の後、歩いて図書館に向かいました。",
+  "exampleReading": "ひるごはん の あと、あるいて としょかん に むかいました。",
+  "exampleMeaning": "Setelah makan siang, saya berjalan menuju perpustakaan.",
+  "extraExample": "このバスは今、空港へ向かっています。",
+  "extraExampleReading": "この バス は いま、くうこう へ むかって います。",
+  "extraExampleMeaning": "Bus ini sedang menuju bandara.",
+  "note": "に atau へ menandai tujuan perjalanan. 空港へ向かっています berarti bus sedang menuju bandara; untuk mengatakan bus sudah tiba, pakai 空港に着きました."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

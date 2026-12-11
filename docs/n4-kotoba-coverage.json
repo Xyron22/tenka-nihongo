@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "89 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "93 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -2093,6 +2093,106 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-90",
+      "term": "申し上げる",
+      "role": "introduced",
+      "scope": "Humble speech directed to an honored recipient: thanking people and expressing an opinion to the company president.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "申し上げる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "申し上げる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-91",
+      "term": "申す",
+      "role": "introduced",
+      "scope": "Formal self-introduction and reporting one’s own earlier words; distinct from honoring the person one is quoting.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "申す",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "申す",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-92",
+      "term": "迎える",
+      "role": "introduced",
+      "scope": "Collecting an arriving person or welcoming a newcomer; contrasts with merely heading to a place.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "迎える",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "迎える",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-93",
+      "term": "向かう",
+      "role": "introduced",
+      "scope": "Moving towards a destination, without asserting arrival.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "向かう",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "向かう",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -2135,6 +2235,48 @@
         {
           "term": "戻る",
           "cardId": "n4-v-89"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-12",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 93,
+      "lastRow": 100,
+      "scope": "Consecutive rows from the ordered source, all independently located in the comparison source. IDs map standalone TENKA vocabulary cards only; null means no such card yet, not absence from every example or grammar lesson.",
+      "rows": [
+        {
+          "term": "申し上げる",
+          "cardId": "n4-v-90"
+        },
+        {
+          "term": "申す",
+          "cardId": "n4-v-91"
+        },
+        {
+          "term": "迎える",
+          "cardId": "n4-v-92"
+        },
+        {
+          "term": "向かう",
+          "cardId": "n4-v-93"
+        },
+        {
+          "term": "無理",
+          "cardId": "n4-v-69"
+        },
+        {
+          "term": "投げる",
+          "cardId": null
+        },
+        {
+          "term": "泣く",
+          "cardId": "n5-v-19-verbs-a-013"
+        },
+        {
+          "term": "無くなる",
+          "cardId": null
         }
       ]
     }
