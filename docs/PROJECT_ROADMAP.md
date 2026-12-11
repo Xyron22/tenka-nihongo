@@ -18,9 +18,9 @@ The initial N4 experience lesson overlaps an audited N5 prerequisite. Retain its
 
 ## Current implementation checkpoint — 2026-12-11
 
-Stage 10A-50: 149 grammar lessons, 86 vocabulary cards (latest: 見つかる and 見つける) and one legacy Kanji sample. All 317 rows in the two captured publisher grammar inventories now have scoped dispositions and actual teaching/prerequisite evidence. This only reconciles those snapshots; full independent vocabulary and Kanji inventories still need capture and reconciliation.
+Stage 10A-51: 149 grammar lessons, 89 vocabulary cards (latest: 回る, 召し上がる and 戻る) and one legacy Kanji sample. All 317 rows in the two captured publisher grammar inventories now have scoped dispositions and actual teaching/prerequisite evidence. This only reconciles those snapshots; full independent vocabulary and Kanji inventories still need capture and reconciliation.
 
-The first contiguous N4 verb comparison (JLPT Sensei rows 86–92, checked against JapaneseTest4You) maps four standalone cards. 回る, 召し上がる and 戻る still lack standalone cards in that window.
+The first contiguous N4 verb comparison (JLPT Sensei rows 86–92, checked against JapaneseTest4You) now maps all seven headwords to standalone cards. The rest of the vocabulary inventories still need reconciliation.
 
 Next: continue lexical reconciliation and capture full independent vocabulary inventories, then build reviewed vocabulary/Kanji/Bushu batches and mature reading/listening/contextual practice. N4 and N3 stay OPEN; N5 and the bounded Kaigo basic unit remain CLOSED. The dedicated certification track remains planned separately.
 

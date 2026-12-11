@@ -964,6 +964,48 @@ const rows=[
   "extraExampleReading": "かえりみち で、ちいさな ほんや を みつけました。",
   "extraExampleMeaning": "Dalam perjalanan pulang, saya menemukan toko buku kecil.",
   "note": "鍵を見つけた berarti seseorang menemukan kuncinya; を menandai benda yang ditemukan. 探す berarti mencari dan belum tentu berhasil. 見つける juga bisa dipakai untuk penemuan yang tidak direncanakan, seperti toko buku di jalan pulang."
+},
+{
+  "id": "n4-v-87",
+  "term": "回る",
+  "reading": "まわる",
+  "meaning": "berputar / berkeliling ke beberapa tempat",
+  "category": "Gerak dan arah",
+  "example": "扇風機の羽がゆっくり回っています。",
+  "exampleReading": "せんぷうき の はね が ゆっくり まわって います。",
+  "exampleMeaning": "Baling-baling kipas angin berputar pelan.",
+  "extraExample": "午後は友達と町のお寺を三つ回りました。",
+  "extraExampleReading": "ごご は ともだち と まち の おてら を みっつ まわりました。",
+  "extraExampleMeaning": "Sore itu saya berkeliling bersama teman dan mengunjungi tiga kuil Buddha di kota.",
+  "note": "羽が回る berarti baling-balingnya berputar. Pada お寺を回る, orangnya berkeliling dan を menandai tempat yang dikunjungi. Kalau seseorang memutar sesuatu, gunakan 回す, misalnya ハンドルを回す (memutar setir)."
+},
+{
+  "id": "n4-v-88",
+  "term": "召し上がる",
+  "reading": "めしあがる",
+  "meaning": "makan atau minum (bentuk hormat)",
+  "category": "Bahasa hormat saat makan",
+  "example": "先生は朝ご飯に何を召し上がりますか。",
+  "exampleReading": "せんせい は あさごはん に なに を めしあがります か。",
+  "exampleMeaning": "Bapak/Ibu Guru sarapan apa?",
+  "extraExample": "お客様は食事の後で温かいお茶を召し上がりました。",
+  "extraExampleReading": "おきゃくさま は しょくじ の あと で あたたかい おちゃ を めしあがりました。",
+  "extraExampleMeaning": "Tamu itu minum teh hangat setelah makan.",
+  "note": "Gunakan 召し上がる untuk menghormati orang yang makan atau minum, misalnya guru atau tamu. Meski sedang berbicara dengan guru, untuk sarapan sendiri cukup katakan パンを食べました."
+},
+{
+  "id": "n4-v-89",
+  "term": "戻る",
+  "reading": "もどる",
+  "meaning": "kembali ke tempat atau keadaan semula",
+  "category": "Gerak dan perubahan keadaan",
+  "example": "かばんを電車に忘れたので、駅に戻りました。",
+  "exampleReading": "かばん を でんしゃ に わすれた ので、えき に もどりました。",
+  "exampleMeaning": "Karena tas saya tertinggal di kereta, saya kembali ke stasiun.",
+  "extraExample": "雨がやんで、川の水は元の高さに戻りました。",
+  "extraExampleReading": "あめ が やんで、かわ の みず は もと の たかさ に もどりました。",
+  "extraExampleMeaning": "Setelah hujan reda, permukaan air sungai kembali ke ketinggian semula.",
+  "note": "に menunjukkan tempat atau keadaan yang dicapai kembali: 駅に戻る, 元に戻る. Saat seseorang mengembalikan benda ke tempatnya, gunakan 戻す, misalnya 本を棚に戻す (mengembalikan buku ke rak)."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

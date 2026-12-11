@@ -3,7 +3,7 @@
   "checked": "2026-12-11",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "86 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "89 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -2018,6 +2018,81 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-87",
+      "term": "回る",
+      "role": "introduced",
+      "scope": "Rotation of an object and a person visiting several places in succession; contrasts with turning an object (回す).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "回る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "回る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-88",
+      "term": "召し上がる",
+      "role": "introduced",
+      "scope": "Honorific eating and drinking with the respected person as subject; contrasts with reporting one’s own meal.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "召し上がる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "召し上がる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-89",
+      "term": "戻る",
+      "role": "introduced",
+      "scope": "Returning to a previous place or condition; contrasts with putting an object back (戻す).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "戻る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "戻る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -2039,11 +2114,11 @@
         },
         {
           "term": "回る",
-          "cardId": null
+          "cardId": "n4-v-87"
         },
         {
           "term": "召し上がる",
-          "cardId": null
+          "cardId": "n4-v-88"
         },
         {
           "term": "見える",
@@ -2059,7 +2134,7 @@
         },
         {
           "term": "戻る",
-          "cardId": null
+          "cardId": "n4-v-89"
         }
       ]
     }

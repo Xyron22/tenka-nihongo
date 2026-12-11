@@ -437,3 +437,11 @@ Cards n4-v-83/84 distinguish tidying a desk or putting a book away (片付ける
 New cards n4-v-85/86 teach 見つかる and 見つける through four original JP/kana/Indonesian contexts: a returned key, a still-missing ticket, a station employee finding a key and a bookshop discovered on the way home. The notes distinguish the object of searching from a successful discovery and show how the same key takes が or を depending on the verb. Existing progress IDs are untouched.
 
 The vocabulary ledger now reconciles JLPT Sensei verb rows 86–92 against JapaneseTest4You and the installed N4/N5 decks. Four headwords map to teaching cards and three remain open for review. The regression checks each mapping and flags a stale gap when a corresponding headword is added. This is a bounded comparison, not a full or official inventory. N4 remains OPEN.
+
+[Stage 10A-50 CI and viewport audits](https://github.com/Xyron22/tenka-nihongo/actions/runs/48704801598) passed on `e1e3f19`.
+
+## Stage 10A-51 — Going around, eating respectfully and returning
+
+Cards n4-v-87 through n4-v-89 add six original Japanese/kana/Indonesian examples. 回る contrasts a fan blade spinning with a tour of three temples. 召し上がる uses a teacher’s breakfast and a guest’s tea to show whose action receives respect. 戻る covers returning to a station and a river returning to its earlier level; its note distinguishes 戻す. The cards enter the existing flashcard, written and kana listening practice without changing previous review IDs.
+
+All seven headwords in JLPT Sensei verb rows 86–92 now map to installed cards and appear independently in JapaneseTest4You. The per-card ledger and the reference-window regression share those stable IDs. This closes just that comparison window; the wider vocabulary, Kanji/Bushu and comprehension audits remain open. The Actions run for this commit records the phone and laptop viewport checks.
