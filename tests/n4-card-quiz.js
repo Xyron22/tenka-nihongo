@@ -21,6 +21,16 @@ for(const c of byId.values()){
 assert.equal(coverage.status,'OPEN');assert.equal(coverage.officialJlptInventory,false);assert.equal(coverage.fullReferenceReconciliation,false);
 assert.equal(new Set(coverage.entries.map(e=>e.cardId)).size,byId.size);
 for(const e of coverage.entries){assert(byId.has(e.cardId)&&e.scope&&e.practice.length);assert(e.referenceMatches.some(r=>r.level==='N4'&&/^https:\/\//.test(r.url)));if(e.role==='application-extension'){assert.equal(e.countAsNewN4Word,false);assert(D.jlpt.N5.vocab.some(c=>c.id===e.canonicalCardId&&c.term===(e.canonicalTerm||e.term)),'real prerequisite');}}
+// Reconcile the independent source window against the actual loaded N5/N4 decks.
+for(const w of coverage.referenceWindows){
+ assert.equal(w.rows.length,w.lastRow-w.firstRow+1);
+ assert.equal(new Set(w.rows.map(row=>row.term)).size,w.rows.length);
+ for(const {term,cardId} of w.rows){
+  const matches=[...D.jlpt.N5.vocab,...byId.values()].filter(c=>c.term===term);
+  if(cardId===null)assert.equal(matches.length,0,'reconcile this newly installed headword: '+term);
+  else assert(matches.some(c=>c.id===cardId),'mapped vocabulary identity for '+term);
+ }
+}
 const outward=coverage.entries.find(e=>e.cardId==='n4-v-14');assert(outward.referenceMatches.some(r=>r.source==='bunpro'&&r.level==='N2'),'retain the publisher level disagreement, not fabricated N4 lexical support');
 const byTerm=t=>D.jlpt.N4.vocab.find(c=>c.term===t);
 assert(!policy.allowed(byTerm('素晴らしい'),byTerm('すごい'))&&!policy.allowed(byTerm('すごい'),byTerm('素晴らしい')),'overlapping praise cannot compete in either quiz direction');

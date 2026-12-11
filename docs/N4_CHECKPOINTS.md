@@ -429,3 +429,11 @@ One new card, n4-v-82 遅れる, distinguishes arriving five minutes late for cl
 ## Stage 10A-49 — Put it away or throw it away?
 
 Cards n4-v-83/84 distinguish tidying a desk or putting a book away (片付ける) from discarding a torn envelope or asking someone to keep a note (捨てる in the negative). Four original contexts have authored kana and Indonesian translations. JLPT Sensei verb rows 57/163 and individual JapaneseTest4You entries independently map the two verbs; the ledger limits coverage to physical items. Neither headword nor reading duplicated an installed N4/N5 target. The flashcard regression now checks that the second Japanese example itself is rendered alongside its reading and translation. All-target written/listening tests and the Actions browser audit cover the expanded deck. N4 remains OPEN.
+
+[Stage 10A-49 CI and browser audits](https://github.com/Xyron22/tenka-nihongo/actions/runs/48649865035) passed on `e7ad32c`.
+
+## Stage 10A-50 — A key was found, or someone found it
+
+New cards n4-v-85/86 teach 見つかる and 見つける through four original JP/kana/Indonesian contexts: a returned key, a still-missing ticket, a station employee finding a key and a bookshop discovered on the way home. The notes distinguish the object of searching from a successful discovery and show how the same key takes が or を depending on the verb. Existing progress IDs are untouched.
+
+The vocabulary ledger now reconciles JLPT Sensei verb rows 86–92 against JapaneseTest4You and the installed N4/N5 decks. Four headwords map to teaching cards and three remain open for review. The regression checks each mapping and flags a stale gap when a corresponding headword is added. This is a bounded comparison, not a full or official inventory. N4 remains OPEN.

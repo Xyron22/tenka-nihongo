@@ -3,7 +3,7 @@
   "checked": "2026-12-11",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "84 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "86 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -1968,10 +1968,100 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-85",
+      "term": "見つかる",
+      "role": "introduced",
+      "scope": "Result of a search with the found item as subject (が); includes an unsuccessful search.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "見つかる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "見つかる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-86",
+      "term": "見つける",
+      "role": "introduced",
+      "scope": "An agent finds an object (を); includes an unplanned discovery.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "見つける",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "見つける",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
     "Capture and reconcile full independent N4 vocabulary inventories and actual N5 overlaps.",
     "Expand contextual comprehension, Kanji/Bushu and reading/listening objectives before N4 closure."
+  ],
+  "referenceWindows": [
+    {
+      "checked": "2026-12-11",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 86,
+      "lastRow": 92,
+      "scope": "Consecutive rows from the ordered source, all independently located in the comparison source. IDs map standalone TENKA vocabulary cards only; null means no such card yet, not absence from every example or grammar lesson.",
+      "rows": [
+        {
+          "term": "間に合う",
+          "cardId": "n4-v-01"
+        },
+        {
+          "term": "回る",
+          "cardId": null
+        },
+        {
+          "term": "召し上がる",
+          "cardId": null
+        },
+        {
+          "term": "見える",
+          "cardId": "n4-v-16"
+        },
+        {
+          "term": "見つかる",
+          "cardId": "n4-v-85"
+        },
+        {
+          "term": "見つける",
+          "cardId": "n4-v-86"
+        },
+        {
+          "term": "戻る",
+          "cardId": null
+        }
+      ]
+    }
   ]
 }

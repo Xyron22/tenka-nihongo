@@ -936,6 +936,34 @@ const rows=[
   "extraExampleReading": "その めも は まだ つかう ので、すてないで ください。",
   "extraExampleMeaning": "Catatan itu masih akan saya pakai, jadi tolong jangan dibuang.",
   "note": "メモを捨てる berarti membuang catatan. Kalau catatannya masih diperlukan dan hanya perlu disimpan, gunakan 片付ける. Dalam 捨てないでください, pembicara meminta agar barangnya tetap disimpan."
+},
+{
+  "id": "n4-v-85",
+  "term": "見つかる",
+  "reading": "みつかる",
+  "meaning": "ditemukan (fokus pada yang ditemukan)",
+  "category": "Mencari dan menemukan",
+  "example": "なくした鍵が駅の事務室で見つかりました。",
+  "exampleReading": "なくした かぎ が えき の じむしつ で みつかりました。",
+  "exampleMeaning": "Kunci yang saya hilangkan ditemukan di kantor stasiun.",
+  "extraExample": "何度探しても、もう一枚の切符が見つかりません。",
+  "extraExampleReading": "なんど さがして も、もう いちまい の きっぷ が みつかりません。",
+  "extraExampleMeaning": "Sudah berkali-kali saya cari, tetapi tiket yang satu lagi belum juga ketemu.",
+  "note": "鍵が見つかった mengabarkan bahwa kuncinya sudah ketemu. が menandai benda yang ditemukan. Kalau ingin menyebut siapa yang menemukannya, gunakan 駅員さんが鍵を見つけた."
+},
+{
+  "id": "n4-v-86",
+  "term": "見つける",
+  "reading": "みつける",
+  "meaning": "menemukan sesuatu",
+  "category": "Mencari dan menemukan",
+  "example": "駅員さんがいすの下で私の鍵を見つけてくれました。",
+  "exampleReading": "えきいんさん が いす の した で わたし の かぎ を みつけて くれました。",
+  "exampleMeaning": "Petugas stasiun menemukan kunci saya di bawah kursi.",
+  "extraExample": "帰り道で、小さな本屋を見つけました。",
+  "extraExampleReading": "かえりみち で、ちいさな ほんや を みつけました。",
+  "extraExampleMeaning": "Dalam perjalanan pulang, saya menemukan toko buku kecil.",
+  "note": "鍵を見つけた berarti seseorang menemukan kuncinya; を menandai benda yang ditemukan. 探す berarti mencari dan belum tentu berhasil. 見つける juga bisa dipakai untuk penemuan yang tidak direncanakan, seperti toko buku di jalan pulang."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
