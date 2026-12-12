@@ -1064,6 +1064,34 @@ const rows=[
   "extraExampleReading": "この バス は いま、くうこう へ むかって います。",
   "extraExampleMeaning": "Bus ini sedang menuju bandara.",
   "note": "に atau へ menandai tujuan perjalanan. 空港へ向かっています berarti bus sedang menuju bandara; untuk mengatakan bus sudah tiba, pakai 空港に着きました."
+},
+{
+  "id": "n4-v-94",
+  "term": "投げる",
+  "reading": "なげる",
+  "meaning": "melempar sesuatu",
+  "category": "Gerakan dalam permainan",
+  "example": "公園で弟にボールを投げました。",
+  "exampleReading": "こうえん で おとうと に ボール を なげました。",
+  "exampleMeaning": "Di taman, saya melempar bola kepada adik laki-laki saya.",
+  "extraExample": "夏祭りで、棒に向かって輪を投げました。",
+  "extraExampleReading": "なつまつり で、ぼう に むかって わ を なげました。",
+  "extraExampleMeaning": "Di festival musim panas, saya melempar gelang permainan ke arah pasak.",
+  "note": "を menandai benda yang dilempar (ボールを), sedangkan に bisa menandai penerimanya (弟に). 投げる menjelaskan gerakan melempar. Jika maksudnya membuang barang yang tidak diperlukan, gunakan 捨てる meskipun barangnya tidak dilempar."
+},
+{
+  "id": "n4-v-95",
+  "term": "無くなる",
+  "reading": "なくなる",
+  "meaning": "hilang / habis",
+  "category": "Barang dan persediaan",
+  "example": "机の上に置いた青いペンが無くなりました。",
+  "exampleReading": "つくえ の うえ に おいた あおい ペン が なくなりました。",
+  "exampleMeaning": "Pulpen biru yang saya taruh di atas meja hilang.",
+  "extraExample": "お米が無くなったので、帰りに一袋買いました。",
+  "extraExampleReading": "おこめ が なくなった ので、かえり に ひとふくろ かいました。",
+  "extraExampleMeaning": "Karena berasnya habis, saya membeli satu kantong dalam perjalanan pulang.",
+  "note": "ペンが無くなった berarti pulpennya hilang. ペンを無くした berarti seseorang kehilangan pulpen itu. Untuk persediaan seperti beras, 無くなる berarti habis. 亡くなる dibaca sama, tetapi artinya meninggal dunia."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

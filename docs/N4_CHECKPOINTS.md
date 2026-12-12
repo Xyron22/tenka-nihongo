@@ -453,3 +453,11 @@ All seven headwords in JLPT Sensei verb rows 86–92 now map to installed cards 
 Four new cards (n4-v-90 through n4-v-93) enter flashcards, written practice and kana listening with eight original Japanese/kana/Indonesian examples. 申し上げる directs thanks or an opinion to a respected recipient; 申す introduces the speaker or refers to what they said earlier. The distinction follows the [Agency for Cultural Affairs guidance on humble speech](https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter6/detail.html); this is usage evidence, not a level assignment. The quiz excludes these overlapping answers in both directions. 迎える contrasts picking someone up with welcoming someone, while 向かう marks a destination without implying arrival.
 
 The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 93–100 against JapaneseTest4You and the installed N4/N5 decks. 無理 retains its existing N4 card and 泣く retains its N5 review identity. 投げる and 無くなる remain gaps in this window. The rest of the vocabulary inventory and the wider N4 curriculum remain OPEN. The Actions run for this commit records the browser audits.
+
+[Stage 10A-52 CI and viewport audits](https://github.com/Xyron22/tenka-nihongo/actions/runs/48812120754) passed on `7588208`.
+
+## Stage 10A-53 — Throwing an object, losing an item and running out
+
+Cards n4-v-94/95 add four original Japanese/kana/Indonesian examples. 投げる covers throwing a ball to a younger brother and a ring towards a peg; the note contrasts throwing with discarding (捨てる). 無くなる covers a missing pen and a depleted supply of rice. Its note contrasts ペンが無くなった with ペンを無くした and distinguishes the homophone 亡くなる. The N5 無くす card keeps its original ID and review history. [Nihongo de Care-navi](https://eng.nihongodecarenavi.jp/sp/jpn/entry_5583.html) supports the two senses of 無くなる; the level mappings come separately from the two publishers in the [ledger](n4-kotoba-coverage.json).
+
+All eight headwords in JLPT Sensei rows 93–100 now map to installed vocabulary: seven N4 cards and the existing N5 card for 泣く. This completes that comparison window only. Both additions enter flashcards and all-target written/listening tests; the Actions run for this commit records the phone and laptop viewport audits. N4 remains OPEN.

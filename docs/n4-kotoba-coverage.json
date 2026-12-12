@@ -3,7 +3,7 @@
   "checked": "2026-12-12",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "93 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "95 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -2193,6 +2193,56 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-94",
+      "term": "投げる",
+      "role": "introduced",
+      "scope": "Physical throwing to a recipient or towards a target; discarding an unwanted item is a different intent.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "投げる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "投げる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-95",
+      "term": "無くなる",
+      "role": "introduced",
+      "scope": "A possession goes missing or a supply runs out (が); contrasts with the existing N5 transitive 無くす (を) and the homophone 亡くなる.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "無くなる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "無くなる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -2268,7 +2318,7 @@
         },
         {
           "term": "投げる",
-          "cardId": null
+          "cardId": "n4-v-94"
         },
         {
           "term": "泣く",
@@ -2276,7 +2326,7 @@
         },
         {
           "term": "無くなる",
-          "cardId": null
+          "cardId": "n4-v-95"
         }
       ]
     }
