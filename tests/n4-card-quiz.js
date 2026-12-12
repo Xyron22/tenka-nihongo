@@ -64,6 +64,10 @@ assert.equal(D.jlpt.N5.vocab.find(c=>c.id==='n5-v-19-feelings-003').term,'楽し
  assert.deepEqual(JSON.parse(JSON.stringify(next.state.progress.reviews['n4-v-01'])),saved.reviews['n4-v-01']);
  assert(next.state.progress.reviews['n4-v-82'],'the new verb has a separate review history');
 }
+const missing=byTerm('無くなる'),passedAway=byTerm('亡くなる');
+assert.equal(policy.primaryReading(missing),policy.primaryReading(passedAway));
+assert.notEqual(policy.voice(missing),policy.voice(passedAway),'the full listening prompts distinguish an item from a person');
+assert(!policy.allowed(missing,passedAway)&&!policy.allowed(passedAway,missing),'homophones cannot compete even when their glosses differ');
 const repaired=byTerm('直る'),healed=byTerm('治る');
 assert.equal(policy.primaryReading(repaired),policy.primaryReading(healed));
 assert.notEqual(policy.voice(repaired),policy.voice(healed),'spoken context distinguishes the two naoru senses');

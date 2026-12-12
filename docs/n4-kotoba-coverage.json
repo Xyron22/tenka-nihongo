@@ -3,7 +3,7 @@
   "checked": "2026-12-12",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "95 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "98 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -2243,6 +2243,81 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-96",
+      "term": "亡くなる",
+      "role": "introduced",
+      "scope": "Gently reporting a person’s death; distinguished from the identically pronounced disappearance of an item.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "亡くなる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "亡くなる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-97",
+      "term": "慣れる",
+      "role": "introduced",
+      "scope": "Becoming accustomed to a situation or activity, with に marking what one adjusts to.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "慣れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "慣れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-98",
+      "term": "鳴る",
+      "role": "introduced",
+      "scope": "A telephone or bell sounds; contrasts with deliberately ringing it (鳴らす) and becoming something (なる).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "鳴る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "鳴る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -2327,6 +2402,36 @@
         {
           "term": "無くなる",
           "cardId": "n4-v-95"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-12",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 101,
+      "lastRow": 105,
+      "scope": "Consecutive rows from the ordered source, all independently located in the comparison source. IDs map standalone TENKA vocabulary cards only; null means no such card yet, not absence from every example or grammar lesson.",
+      "rows": [
+        {
+          "term": "亡くなる",
+          "cardId": "n4-v-96"
+        },
+        {
+          "term": "直る",
+          "cardId": "n4-v-42"
+        },
+        {
+          "term": "治る",
+          "cardId": "n4-v-43"
+        },
+        {
+          "term": "慣れる",
+          "cardId": "n4-v-97"
+        },
+        {
+          "term": "鳴る",
+          "cardId": "n4-v-98"
         }
       ]
     }

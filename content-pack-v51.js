@@ -1092,6 +1092,48 @@ const rows=[
   "extraExampleReading": "おこめ が なくなった ので、かえり に ひとふくろ かいました。",
   "extraExampleMeaning": "Karena berasnya habis, saya membeli satu kantong dalam perjalanan pulang.",
   "note": "ペンが無くなった berarti pulpennya hilang. ペンを無くした berarti seseorang kehilangan pulpen itu. Untuk persediaan seperti beras, 無くなる berarti habis. 亡くなる dibaca sama, tetapi artinya meninggal dunia."
+},
+{
+  "id": "n4-v-96",
+  "term": "亡くなる",
+  "reading": "なくなる",
+  "meaning": "meninggal dunia",
+  "category": "Keluarga dan kabar duka",
+  "example": "祖父は私が小学生の時に亡くなりました。",
+  "exampleReading": "そふ は わたし が しょうがくせい の とき に なくなりました。",
+  "exampleMeaning": "Kakek saya meninggal ketika saya masih SD.",
+  "extraExample": "昨日、昔の先生が亡くなったと聞きました。",
+  "extraExampleReading": "きのう、むかし の せんせい が なくなった と ききました。",
+  "extraExampleMeaning": "Kemarin saya mendengar kabar bahwa mantan guru saya meninggal dunia.",
+  "note": "亡くなる adalah cara halus untuk mengatakan bahwa seseorang meninggal. Bunyinya sama dengan 無くなる: 祖父が亡くなった berarti kakek meninggal, sedangkan 鍵が無くなった berarti kunci hilang. Saat menyimak, perhatikan siapa atau apa yang dibicarakan."
+},
+{
+  "id": "n4-v-97",
+  "term": "慣れる",
+  "reading": "なれる",
+  "meaning": "menjadi terbiasa dengan sesuatu",
+  "category": "Penyesuaian dalam kehidupan sehari-hari",
+  "example": "一か月で新しい仕事に慣れました。",
+  "exampleReading": "いっかげつ で あたらしい しごと に なれました。",
+  "exampleMeaning": "Dalam sebulan saya sudah terbiasa dengan pekerjaan baru.",
+  "extraExample": "朝早く起きることには、まだ慣れていません。",
+  "extraExampleReading": "あさ はやく おきる こと に は、まだ なれて いません。",
+  "extraExampleMeaning": "Saya masih belum terbiasa bangun pagi-pagi.",
+  "note": "に menandai hal yang menjadi kebiasaan: 仕事に慣れる. Untuk kegiatan, gunakan verba + ことに慣れる. 慣れる berarti menjadi terbiasa lewat pengalaman; 習う berarti belajar dari seseorang."
+},
+{
+  "id": "n4-v-98",
+  "term": "鳴る",
+  "reading": "なる",
+  "meaning": "berbunyi / berdering",
+  "category": "Bunyi sehari-hari",
+  "example": "授業の途中で、かばんの中の電話が鳴りました。",
+  "exampleReading": "じゅぎょう の とちゅう で、かばん の なか の でんわ が なりました。",
+  "exampleMeaning": "Saat pelajaran berlangsung, telepon di dalam tas saya berdering.",
+  "extraExample": "ベルが二回鳴ったら、ドアを開けてください。",
+  "extraExampleReading": "ベル が にかい なったら、ドア を あけて ください。",
+  "extraExampleMeaning": "Kalau bel berbunyi dua kali, tolong buka pintunya.",
+  "note": "ベルが鳴る menjelaskan bahwa bel berbunyi. Kalau seseorang sengaja membunyikannya, gunakan ベルを鳴らす. Bandingkan dengan 先生になる (menjadi guru): bunyi なる sama, tetapi maknanya berbeda."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
@@ -1099,6 +1141,7 @@ for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)O
 const stop=new Set(['yang','atau','dari','untuk','dengan','secara','dalam','menurut','pembicara']);
 function allowed(a,b){
   if(a.id===b.id||(a.term||a.kanji)===(b.term||b.kanji)||a.quizGroup&&a.quizGroup===b.quizGroup)return false;
+  if(a.reading&&b.reading&&primaryReading(a)===primaryReading(b))return false;
   const words=c=>{
     const gloss=String(c.meaning||'').toLowerCase().replace(/\([^)]*\)/g,' ').trim();
     const tokens=gloss.split(/[^a-z]+/).filter(w=>w.length>=4&&!stop.has(w));

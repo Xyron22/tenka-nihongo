@@ -461,3 +461,11 @@ The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 93�
 Cards n4-v-94/95 add four original Japanese/kana/Indonesian examples. 投げる covers throwing a ball to a younger brother and a ring towards a peg; the note contrasts throwing with discarding (捨てる). 無くなる covers a missing pen and a depleted supply of rice. Its note contrasts ペンが無くなった with ペンを無くした and distinguishes the homophone 亡くなる. The N5 無くす card keeps its original ID and review history. [Nihongo de Care-navi](https://eng.nihongodecarenavi.jp/sp/jpn/entry_5583.html) supports the two senses of 無くなる; the level mappings come separately from the two publishers in the [ledger](n4-kotoba-coverage.json).
 
 All eight headwords in JLPT Sensei rows 93–100 now map to installed vocabulary: seven N4 cards and the existing N5 card for 泣く. This completes that comparison window only. Both additions enter flashcards and all-target written/listening tests; the Actions run for this commit records the phone and laptop viewport audits. N4 remains OPEN.
+
+[Stage 10A-53 CI and viewport audits](https://github.com/Xyron22/tenka-nihongo/actions/runs/48929818805) passed on `d282c7a`.
+
+## Stage 10A-54 — Hearing a loss, adjusting to change and a ringing bell
+
+Cards n4-v-96 through n4-v-98 teach 亡くなる, 慣れる and 鳴る with six original examples, kana readings and Indonesian translations. Two family/school contexts show how 亡くなる refers to a person; a new job and an early start show what takes に with 慣れる; a phone and a bell illustrate the sound source marked by が. The N4 quiz excludes competing answers with identical primary readings. A regression checks that 無くなる and 亡くなる keep distinct spoken examples and cannot compete in either direction.
+
+The [ledger](n4-kotoba-coverage.json) maps JLPT Sensei rows 101–105 against JapaneseTest4You. 直る and 治る retain their existing cards and review IDs; N5 なる (to become) is distinct from 鳴る (to ring). This completes these five rows only. N4 remains OPEN. The Actions run for this commit records the phone and laptop audits.
