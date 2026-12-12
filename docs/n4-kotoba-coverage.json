@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-12-12",
+  "checked": "2026-12-13",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "102 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "105 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -2418,6 +2418,81 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-103",
+      "term": "残る",
+      "role": "introduced",
+      "scope": "Food is left over or people stay behind; contrasts an observed remainder with deliberately leaving something (残す).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "残る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "残る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-104",
+      "term": "濡れる",
+      "role": "introduced",
+      "scope": "Getting wet versus the resulting wet state; distinguishes 濡れる from wetting an object (濡らす).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "濡れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "濡れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-105",
+      "term": "盗む",
+      "role": "introduced",
+      "scope": "Taking another person’s property; distinguishes theft from a misplaced item.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "盗む",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "盗む",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -2558,6 +2633,36 @@
         {
           "term": "似る",
           "cardId": "n4-v-102"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-13",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 110,
+      "lastRow": 114,
+      "scope": "Consecutive rows from the ordered source, all independently located in the comparison source. IDs map standalone TENKA vocabulary cards only; null means no such card yet, not absence from every example or grammar lesson.",
+      "rows": [
+        {
+          "term": "残る",
+          "cardId": "n4-v-103"
+        },
+        {
+          "term": "乗り換える",
+          "cardId": "n4-v-36"
+        },
+        {
+          "term": "濡れる",
+          "cardId": "n4-v-104"
+        },
+        {
+          "term": "塗る",
+          "cardId": "n5-v-22-gaps-023"
+        },
+        {
+          "term": "盗む",
+          "cardId": "n4-v-105"
         }
       ]
     }

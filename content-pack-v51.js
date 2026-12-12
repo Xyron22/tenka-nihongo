@@ -1190,6 +1190,48 @@ const rows=[
   "extraExampleReading": "この ふたつ の かばん は いろ が にて います が、おおきさ が ちがいます。",
   "extraExampleMeaning": "Kedua tas ini warnanya mirip, tetapi ukurannya berbeda.",
   "note": "Untuk kemiripan yang sudah ada, gunakan 似ている. Dalam 父に似ている, に menandai orang yang dijadikan pembanding. 似ている berarti mirip; 同じ berarti sama."
+},
+{
+  "id": "n4-v-103",
+  "term": "残る",
+  "reading": "のこる",
+  "meaning": "tersisa / tetap tinggal",
+  "category": "Sisa dan keberadaan",
+  "example": "おにぎりが二つ残ったので、冷蔵庫に入れました。",
+  "exampleReading": "おにぎり が ふたつ のこった ので、れいぞうこ に いれました。",
+  "exampleMeaning": "Karena masih tersisa dua onigiri, saya memasukkannya ke kulkas.",
+  "extraExample": "授業の後も、三人の学生が教室に残っていました。",
+  "extraExampleReading": "じゅぎょう の あと も、さんにん の がくせい が きょうしつ に のこって いました。",
+  "extraExampleMeaning": "Sesudah pelajaran, tiga siswa masih berada di kelas.",
+  "note": "が menandai apa atau siapa yang tersisa. おにぎりが残った berarti ada onigiri yang tersisa; おにぎりを残した berarti seseorang menyisakan onigiri."
+},
+{
+  "id": "n4-v-104",
+  "term": "濡れる",
+  "reading": "ぬれる",
+  "meaning": "menjadi basah",
+  "category": "Cuaca dan keadaan benda",
+  "example": "急に雨が降って、靴が濡れました。",
+  "exampleReading": "きゅう に あめ が ふって、くつ が ぬれました。",
+  "exampleMeaning": "Hujan tiba-tiba turun dan sepatu saya jadi basah.",
+  "extraExample": "このいすはまだ濡れているので、隣のいすに座りましょう。",
+  "extraExampleReading": "この いす は まだ ぬれて いる ので、となり の いす に すわりましょう。",
+  "extraExampleMeaning": "Kursi ini masih basah, jadi mari duduk di kursi sebelah.",
+  "note": "濡れた menunjukkan perubahan menjadi basah. 濡れている menggambarkan keadaan sesudahnya. Untuk tindakan membasahi sesuatu, gunakan 濡らす, misalnya タオルを濡らす (membasahi handuk)."
+},
+{
+  "id": "n4-v-105",
+  "term": "盗む",
+  "reading": "ぬすむ",
+  "meaning": "mencuri",
+  "category": "Kehilangan dan kepemilikan",
+  "example": "誰かが店の前に置いてあった自転車を盗みました。",
+  "exampleReading": "だれか が みせ の まえ に おいて あった じてんしゃ を ぬすみました。",
+  "exampleMeaning": "Seseorang mencuri sepeda yang diparkir di depan toko.",
+  "extraExample": "財布は机の下にありました。誰も盗んでいません。",
+  "extraExampleReading": "さいふ は つくえ の した に ありました。だれ も ぬすんで いません。",
+  "extraExampleMeaning": "Dompetnya ada di bawah meja. Tidak ada yang mencurinya.",
+  "note": "人が自転車を盗む menyebut pelaku dengan が dan barang yang dicuri dengan を. Jika hanya tahu barangnya hilang, gunakan 無くなる; barang yang tidak ditemukan belum tentu dicuri."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

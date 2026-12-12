@@ -477,3 +477,11 @@ The [ledger](n4-kotoba-coverage.json) maps JLPT Sensei rows 101–105 against Ja
 Cards n4-v-99 through n4-v-102 add eight original Japanese/kana/Indonesian examples. A missed bus and two alarms distinguish oversleeping (寝坊する) from arriving late. A sleeping baby and a noisy night illustrate 眠る, alongside the existing N4 adjective 眠い and N5 verb 寝る. 逃げる marks what an animal escapes from with から and its direction with へ. 似ている describes a family resemblance or the similar colours of two differently sized bags.
 
 All four headwords in JLPT Sensei rows 106–109 also appear in JapaneseTest4You and now map to distinct N4 review IDs in the [ledger](n4-kotoba-coverage.json). The existing cards and their progress IDs are unchanged. The all-target written/listening regressions and Actions viewport audits cover the expanded deck. Wider N4 reconciliation remains OPEN.
+
+[Stage 10A-55 CI and viewport audits](https://github.com/Xyron22/tenka-nihongo/actions/runs/48967845535) passed on `325cbae`: 102 cards at five widths, with 327 written/listening regression sessions.
+
+## Stage 10A-56 — What remains, what gets wet and what is stolen
+
+Cards n4-v-103 through n4-v-105 teach 残る, 濡れる and 盗む through six original Japanese/kana/Indonesian examples. Leftover food and students staying behind illustrate 残る. Rain-soaked shoes and a still-wet chair distinguish a change from its resulting state. A stolen bicycle and a wallet found under a desk distinguish theft from an item simply going missing.
+
+In the [vocabulary ledger](n4-kotoba-coverage.json), JLPT Sensei rows 110–114 were checked against JapaneseTest4You. 乗り換える already has an N4 card, and 塗る retains its N5 card; neither was duplicated. All five rows now have a mapping. Wider vocabulary reconciliation and the N4 curriculum remain OPEN. The Actions run for this commit records the phone and laptop viewport audits.

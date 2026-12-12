@@ -16,11 +16,11 @@ At `5f2f2c1`, N4 contains one grammar sample, two vocabulary cards and one Kanji
 
 The initial N4 experience lesson overlaps an audited N5 prerequisite. Retain its legacy ID and explicitly classify the bridge/review role in the N4 coverage ledger; it must not inflate the number of distinct covered objectives.
 
-## Current implementation checkpoint — 2026-12-12
+## Current implementation checkpoint — 2026-12-13
 
-Stage 10A-55: 149 grammar lessons, 102 vocabulary cards (latest: 寝坊, 眠る, 逃げる and 似る) and one legacy Kanji sample. All 317 rows in the two captured publisher grammar inventories now have scoped dispositions and actual teaching/prerequisite evidence. This only reconciles those snapshots; full independent vocabulary and Kanji inventories still need capture and reconciliation.
+Stage 10A-56: 149 grammar lessons, 105 vocabulary cards (latest: 残る, 濡れる and 盗む) and one legacy Kanji sample. All 317 rows in the two captured publisher grammar inventories now have scoped dispositions and actual teaching/prerequisite evidence. This only reconciles those snapshots; full independent vocabulary and Kanji inventories still need capture and reconciliation.
 
-The first contiguous N4 verb comparison (JLPT Sensei rows 86–92, checked against JapaneseTest4You) now maps all seven headwords to standalone cards. Rows 93–100 now map to seven N4 cards and one existing N5 prerequisite (泣く). Rows 101–105 map to five N4 cards, reusing the existing 直る and 治る cards. Rows 106–109 map to four new cards. Continue from row 110, checking alternate spellings and existing N5 cards before adding targets. Wider reconciliation remains open.
+The first contiguous N4 verb comparison (JLPT Sensei rows 86–92, checked against JapaneseTest4You) now maps all seven headwords to standalone cards. Rows 93–100 now map to seven N4 cards and one existing N5 prerequisite (泣く). Rows 101–105 map to five N4 cards, reusing the existing 直る and 治る cards. Rows 106–109 map to four new cards. Rows 110–114 map to four N4 cards and the existing N5 card for 塗る. Continue from row 115, checking alternate spellings and existing N5 cards before adding targets. Wider reconciliation remains open.
 
 Next: continue lexical reconciliation and capture full independent vocabulary inventories, then build reviewed vocabulary/Kanji/Bushu batches and mature reading/listening/contextual practice. N4 and N3 stay OPEN; N5 and the bounded Kaigo basic unit remain CLOSED. The dedicated certification track remains planned separately.
 
