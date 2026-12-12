@@ -469,3 +469,11 @@ All eight headwords in JLPT Sensei rows 93–100 now map to installed vocabulary
 Cards n4-v-96 through n4-v-98 teach 亡くなる, 慣れる and 鳴る with six original examples, kana readings and Indonesian translations. Two family/school contexts show how 亡くなる refers to a person; a new job and an early start show what takes に with 慣れる; a phone and a bell illustrate the sound source marked by が. The N4 quiz excludes competing answers with identical primary readings. A regression checks that 無くなる and 亡くなる keep distinct spoken examples and cannot compete in either direction.
 
 The [ledger](n4-kotoba-coverage.json) maps JLPT Sensei rows 101–105 against JapaneseTest4You. 直る and 治る retain their existing cards and review IDs; N5 なる (to become) is distinct from 鳴る (to ring). This completes these five rows only. N4 remains OPEN. The Actions run for this commit records the phone and laptop audits.
+
+[Stage 10A-54 CI and viewport audits](https://github.com/Xyron22/tenka-nihongo/actions/runs/48962190254) passed on `6470894`.
+
+## Stage 10A-55 — Oversleeping, sleeping, escaping and resembling
+
+Cards n4-v-99 through n4-v-102 add eight original Japanese/kana/Indonesian examples. A missed bus and two alarms distinguish oversleeping (寝坊する) from arriving late. A sleeping baby and a noisy night illustrate 眠る, alongside the existing N4 adjective 眠い and N5 verb 寝る. 逃げる marks what an animal escapes from with から and its direction with へ. 似ている describes a family resemblance or the similar colours of two differently sized bags.
+
+All four headwords in JLPT Sensei rows 106–109 also appear in JapaneseTest4You and now map to distinct N4 review IDs in the [ledger](n4-kotoba-coverage.json). The existing cards and their progress IDs are unchanged. The all-target written/listening regressions and Actions viewport audits cover the expanded deck. Wider N4 reconciliation remains OPEN.

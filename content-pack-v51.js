@@ -1134,6 +1134,62 @@ const rows=[
   "extraExampleReading": "ベル が にかい なったら、ドア を あけて ください。",
   "extraExampleMeaning": "Kalau bel berbunyi dua kali, tolong buka pintunya.",
   "note": "ベルが鳴る menjelaskan bahwa bel berbunyi. Kalau seseorang sengaja membunyikannya, gunakan ベルを鳴らす. Bandingkan dengan 先生になる (menjadi guru): bunyi なる sama, tetapi maknanya berbeda."
+},
+{
+  "id": "n4-v-99",
+  "term": "寝坊",
+  "reading": "ねぼう",
+  "meaning": "kesiangan / bangun terlambat",
+  "category": "Tidur dan bangun",
+  "example": "今朝は寝坊して、いつものバスに乗れませんでした。",
+  "exampleReading": "けさ は ねぼう して、いつも の バス に のれませんでした。",
+  "exampleMeaning": "Pagi ini saya kesiangan sehingga tidak sempat naik bus yang biasa saya naiki.",
+  "extraExample": "明日は寝坊しないように、目覚ましを二つセットしました。",
+  "extraExampleReading": "あした は ねぼう しない よう に、めざまし を ふたつ セット しました。",
+  "extraExampleMeaning": "Saya memasang dua alarm supaya besok tidak kesiangan.",
+  "note": "寝坊する berarti bangun lebih lambat dari yang direncanakan. Kalau sudah bangun tepat waktu tetapi terlambat tiba di sekolah, gunakan 学校に遅れる."
+},
+{
+  "id": "n4-v-100",
+  "term": "眠る",
+  "reading": "ねむる",
+  "meaning": "tidur / terlelap",
+  "category": "Tidur dan bangun",
+  "example": "赤ちゃんは母の腕の中で眠っています。",
+  "exampleReading": "あかちゃん は はは の うで の なか で ねむって います。",
+  "exampleMeaning": "Bayi itu sedang terlelap dalam pelukan ibu saya.",
+  "extraExample": "昨夜は外がうるさくて、よく眠れませんでした。",
+  "extraExampleReading": "さくや は そと が うるさくて、よく ねむれませんでした。",
+  "extraExampleMeaning": "Tadi malam suasana di luar berisik sehingga saya tidak bisa tidur nyenyak.",
+  "note": "眠い berarti mengantuk; orangnya bisa saja masih terjaga. 眠っている berarti sudah tertidur. 寝る juga bisa berarti tidur, tetapi bisa pula berarti berbaring atau pergi tidur."
+},
+{
+  "id": "n4-v-101",
+  "term": "逃げる",
+  "reading": "にげる",
+  "meaning": "melarikan diri / kabur",
+  "category": "Gerakan dan arah",
+  "example": "窓を開けたら、小鳥が外へ逃げました。",
+  "exampleReading": "まど を あけたら、ことり が そと へ にげました。",
+  "exampleMeaning": "Ketika saya membuka jendela, burung kecil itu kabur ke luar.",
+  "extraExample": "猫は犬から逃げて、木の上に登りました。",
+  "extraExampleReading": "ねこ は いぬ から にげて、き の うえ に のぼりました。",
+  "extraExampleMeaning": "Kucing itu lari menghindari anjing lalu memanjat pohon.",
+  "note": "から menandai apa yang dihindari (犬から), sedangkan へ menunjukkan arah pelarian (外へ). 走る hanya berarti berlari; seekor burung juga bisa 逃げる dengan terbang."
+},
+{
+  "id": "n4-v-102",
+  "term": "似る",
+  "reading": "にる",
+  "meaning": "mirip / menyerupai",
+  "category": "Membandingkan orang dan benda",
+  "example": "妹は笑った時の顔が父に似ています。",
+  "exampleReading": "いもうと は わらった とき の かお が ちち に にて います。",
+  "exampleMeaning": "Saat tersenyum, wajah adik perempuan saya mirip wajah ayah.",
+  "extraExample": "この二つのかばんは色が似ていますが、大きさが違います。",
+  "extraExampleReading": "この ふたつ の かばん は いろ が にて います が、おおきさ が ちがいます。",
+  "extraExampleMeaning": "Kedua tas ini warnanya mirip, tetapi ukurannya berbeda.",
+  "note": "Untuk kemiripan yang sudah ada, gunakan 似ている. Dalam 父に似ている, に menandai orang yang dijadikan pembanding. 似ている berarti mirip; 同じ berarti sama."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
