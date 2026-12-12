@@ -1232,6 +1232,48 @@ const rows=[
   "extraExampleReading": "さいふ は つくえ の した に ありました。だれ も ぬすんで いません。",
   "extraExampleMeaning": "Dompetnya ada di bawah meja. Tidak ada yang mencurinya.",
   "note": "人が自転車を盗む menyebut pelaku dengan が dan barang yang dicuri dengan を. Jika hanya tahu barangnya hilang, gunakan 無くなる; barang yang tidak ditemukan belum tentu dicuri."
+},
+{
+  "id": "n4-v-106",
+  "term": "入院",
+  "reading": "にゅういん",
+  "meaning": "rawat inap",
+  "category": "Kunjungan ke rumah sakit",
+  "example": "明日から一週間入院するので、今夜、着替えを用意します。",
+  "exampleReading": "あした から いっしゅうかん にゅういん する ので、こんや、きがえ を ようい します。",
+  "exampleMeaning": "Besok saya mulai menjalani rawat inap selama seminggu, jadi malam ini saya menyiapkan pakaian ganti.",
+  "extraExample": "入院はしません。週に一度、病院に通います。",
+  "extraExampleReading": "にゅういん は しません。しゅう に いちど、びょういん に かよいます。",
+  "extraExampleMeaning": "Saya tidak dirawat inap. Saya datang ke rumah sakit untuk berobat seminggu sekali.",
+  "note": "入院する berarti tinggal di rumah sakit untuk dirawat. Kalau datang berobat secara berkala lalu pulang, gunakan 通院する（つういんする）. Selesai menjalani rawat inap disebut 退院する（たいいんする）."
+},
+{
+  "id": "n4-v-107",
+  "term": "驚く",
+  "reading": "おどろく",
+  "meaning": "terkejut / kaget",
+  "category": "Perasaan dan reaksi",
+  "example": "玄関で急に犬がほえて、驚きました。",
+  "exampleReading": "げんかん で きゅう に いぬ が ほえて、おどろきました。",
+  "exampleMeaning": "Saya kaget ketika anjing tiba-tiba menggonggong di pintu masuk.",
+  "extraExample": "いちごの値段に驚きました。一箱で二千円もしました。",
+  "extraExampleReading": "いちご の ねだん に おどろきました。ひとはこ で にせんえん も しました。",
+  "extraExampleMeaning": "Saya kaget melihat harga stroberi. Satu kotak saja harganya sampai dua ribu yen.",
+  "note": "Dalam 値段に驚く, に menandai penyebab rasa kaget. 友達が驚いた berarti teman terkejut; 友達を驚かせた berarti membuat teman terkejut."
+},
+{
+  "id": "n4-v-108",
+  "term": "踊る",
+  "reading": "おどる",
+  "meaning": "menari",
+  "category": "Musik dan festival",
+  "example": "夏祭りで、近所の人たちと輪になって踊りました。",
+  "exampleReading": "なつまつり で、きんじょ の ひとたち と わ に なって おどりました。",
+  "exampleMeaning": "Di festival musim panas, saya menari membentuk lingkaran bersama para tetangga.",
+  "extraExample": "姉が歌って、私はその歌に合わせて踊りました。",
+  "extraExampleReading": "あね が うたって、わたし は その うた に あわせて おどりました。",
+  "extraExampleMeaning": "Kakak perempuan saya menyanyi, dan saya menari mengikuti irama lagunya.",
+  "note": "踊る（おどる） berarti menari, sedangkan 踊り（おどり） adalah tariannya. Dengarkan bagian akhir: おどる berarti menari; おどろく berarti terkejut."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

@@ -485,3 +485,11 @@ All four headwords in JLPT Sensei rows 106–109 also appear in JapaneseTest4You
 Cards n4-v-103 through n4-v-105 teach 残る, 濡れる and 盗む through six original Japanese/kana/Indonesian examples. Leftover food and students staying behind illustrate 残る. Rain-soaked shoes and a still-wet chair distinguish a change from its resulting state. A stolen bicycle and a wallet found under a desk distinguish theft from an item simply going missing.
 
 In the [vocabulary ledger](n4-kotoba-coverage.json), JLPT Sensei rows 110–114 were checked against JapaneseTest4You. 乗り換える already has an N4 card, and 塗る retains its N5 card; neither was duplicated. All five rows now have a mapping. Wider vocabulary reconciliation and the N4 curriculum remain OPEN. The Actions run for this commit records the phone and laptop viewport audits.
+
+[Stage 10A-56 CI and viewport audits](https://github.com/Xyron22/tenka-nihongo/actions/runs/48996760763) passed on `82e01ec`: all 105 cards fit at five widths, and written/listening regressions covered all targets in 234 sessions.
+
+## Stage 10A-57 — Hospital stays, surprise and dancing
+
+Cards `n4-v-106` through `n4-v-108` add six original Japanese examples with kana and Indonesian translations. 入院 contrasts packing for a hospital stay with going home after outpatient visits. 驚く shows a reaction to a sudden bark and to the price of strawberries. 踊る describes dancing in a circle and keeping time with a song; the note distinguishes おどる from おどろく.
+
+All five headwords in JLPT Sensei rows 115–119 were also found in JapaneseTest4You. The [ledger](n4-kotoba-coverage.json) reuses the existing N4 cards for 入学 (`n4-v-34`) and 落ちる (`n4-v-44`) without changing their review IDs. Continue at row 120. N4 remains OPEN; the full-deck quiz regressions and browser audits run against the updated cards.
