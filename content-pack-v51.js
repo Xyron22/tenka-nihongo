@@ -1316,6 +1316,48 @@ const rows=[
   "extraExampleReading": "きのう、えきまえ で おこなった あんけーと に、ごじゅうにん が こたえて くれました。",
   "extraExampleMeaning": "Lima puluh orang menjawab survei yang kami lakukan kemarin di depan stasiun.",
   "note": "Gunakan 行う untuk kegiatan terencana seperti upacara atau survei. Tulisan 行った punya dua bacaan: 調査を行った（おこなった） berarti melakukan survei; 駅に行った（いった） berarti pergi ke stasiun."
+},
+{
+  "id": "n4-v-112",
+  "term": "怒る",
+  "reading": "おこる",
+  "meaning": "marah",
+  "category": "Perasaan dan reaksi",
+  "example": "兄の日記を勝手に読んだら、兄が怒りました。",
+  "exampleReading": "あに の にっき を かって に よんだら、あに が おこりました。",
+  "exampleMeaning": "Kakak laki-laki saya marah karena saya membaca buku hariannya tanpa izin.",
+  "extraExample": "「まだ怒っているの？」「もう怒っていないよ。」",
+  "extraExampleReading": "「まだ おこって いる の？」「もう おこって いない よ。」",
+  "extraExampleMeaning": "“Kamu masih marah?” “Sudah tidak, kok.”",
+  "note": "怒った menunjukkan seseorang menjadi marah; 怒っている menggambarkan perasaannya saat itu. Jangan tertukar dengan 起こる（おこる）, yang berarti suatu peristiwa terjadi."
+},
+{
+  "id": "n4-v-113",
+  "term": "起こす",
+  "reading": "おこす",
+  "meaning": "membangunkan seseorang",
+  "category": "Tidur dan rutinitas",
+  "example": "明日は早い電車に乗るから、六時に私を起こしてね。",
+  "exampleReading": "あした は はやい でんしゃ に のる から、ろくじ に わたし を おこして ね。",
+  "exampleMeaning": "Besok aku harus naik kereta pagi, jadi bangunkan aku pukul enam, ya.",
+  "extraExample": "赤ちゃんを起こさないように、そっとドアを閉めました。",
+  "extraExampleReading": "あかちゃん を おこさない よう に、そっと どあ を しめました。",
+  "extraExampleMeaning": "Saya menutup pintu pelan-pelan supaya tidak membangunkan bayi.",
+  "note": "赤ちゃんが起きた berarti bayinya bangun; 赤ちゃんを起こした berarti seseorang membangunkannya. Dengan 起こす, orang yang dibangunkan ditandai を."
+},
+{
+  "id": "n4-v-114",
+  "term": "思い出す",
+  "reading": "おもいだす",
+  "meaning": "teringat kembali / mengingat kembali",
+  "category": "Ingatan dan pengalaman",
+  "example": "この歌を聞くと、小学校の教室を思い出します。",
+  "exampleReading": "この うた を きく と、しょうがっこう の きょうしつ を おもいだします。",
+  "exampleMeaning": "Setiap mendengar lagu ini, saya teringat ruang kelas saya waktu SD.",
+  "extraExample": "顔は覚えていますが、名前がどうしても思い出せません。",
+  "extraExampleReading": "かお は おぼえて います が、なまえ が どうしても おもいだせません。",
+  "extraExampleMeaning": "Saya masih ingat wajahnya, tetapi meski sudah mencoba, saya tidak bisa mengingat kembali namanya.",
+  "note": "覚えている berarti sesuatu masih tersimpan dalam ingatan. 思い出す dipakai ketika hal itu muncul lagi di benak, baik karena suatu pemicu maupun karena kita mencoba mengingatnya."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

@@ -501,3 +501,11 @@ All five headwords in JLPT Sensei rows 115–119 were also found in JapaneseTest
 Cards `n4-v-109` through `n4-v-111` teach お出でになる, お祝い and 行う with two original Japanese/kana/Indonesian examples each. A teacher’s time in the library contrasts with a guest coming from Kyoto. A family celebration contrasts with a pen given to mark the start of school. A ceremony and a survey show 行う in context, including how to read 行った as おこなった rather than いった.
 
 The [ledger](n4-kotoba-coverage.json) records separate comparisons: JLPT Sensei row 120 uses [Bunpro’s N4 entry](https://bunpro.jp/ja/vocabs/%E3%81%8A%E5%87%BA%E3%81%A7%E3%81%AB%E3%81%AA%E3%82%8B) because the expression was not found in the checked JapaneseTest4You list. Rows 121–122 match JapaneseTest4You. These additions use new progress IDs and enter the same all-target written/listening tests and browser layout audits as the earlier cards. Continue at row 123; N4 remains OPEN.
+
+[Stage 10A-58 CI](https://github.com/Xyron22/tenka-nihongo/actions/runs/49065997410) passed on `b4cbefe`, with all 111 vocabulary cards covered in 327 written/listening sessions and checked at five viewport widths.
+
+## Stage 10A-59 — Getting angry, waking someone and recalling a memory
+
+Cards `n4-v-112` through `n4-v-114` add six original Japanese/kana/Indonesian examples. 怒る contrasts becoming angry with still being angry. 起こす marks the person being woken with を, contrasting with N5 起きる. 思い出す shows both a memory triggered by a song and a name someone cannot recall even though they remember the face.
+
+JLPT Sensei rows 123–127 were checked against JapaneseTest4You. The [vocabulary ledger](n4-kotoba-coverage.json) maps 遅れる to its existing N4 card and 送る to its existing N5 card for sending; neither review ID was duplicated. The new cards enter the full-deck written/listening and browser checks. Continue at row 128; N4 remains OPEN.

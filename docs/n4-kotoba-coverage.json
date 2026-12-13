@@ -3,7 +3,7 @@
   "checked": "2026-12-13",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "111 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "114 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -2649,6 +2649,81 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-112",
+      "term": "怒る",
+      "role": "introduced",
+      "scope": "Getting angry versus still feeling angry; distinguishes the homophone 起こる.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "怒る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "怒る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-113",
+      "term": "起こす",
+      "role": "introduced",
+      "scope": "Waking another person, contrasted with the existing N5 起きる card for waking up.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "起こす",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "起こす",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-114",
+      "term": "思い出す",
+      "role": "introduced",
+      "scope": "A song triggers a school memory; recall of a name contrasts with continued recognition of a face.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "思い出す",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "思い出す",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -2881,6 +2956,36 @@
         {
           "term": "行う",
           "cardId": "n4-v-111"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-13",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 123,
+      "lastRow": 127,
+      "scope": "Consecutive rows from the ordered source, all independently located in the comparison source. IDs map standalone TENKA vocabulary cards only; null means no such card yet, not absence from every example or grammar lesson.",
+      "rows": [
+        {
+          "term": "怒る",
+          "cardId": "n4-v-112"
+        },
+        {
+          "term": "起こす",
+          "cardId": "n4-v-113"
+        },
+        {
+          "term": "遅れる",
+          "cardId": "n4-v-82"
+        },
+        {
+          "term": "送る",
+          "cardId": "n5-v-22-gaps-021"
+        },
+        {
+          "term": "思い出す",
+          "cardId": "n4-v-114"
         }
       ]
     }
