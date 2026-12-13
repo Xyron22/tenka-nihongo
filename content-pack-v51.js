@@ -1274,6 +1274,48 @@ const rows=[
   "extraExampleReading": "あね が うたって、わたし は その うた に あわせて おどりました。",
   "extraExampleMeaning": "Kakak perempuan saya menyanyi, dan saya menari mengikuti irama lagunya.",
   "note": "踊る（おどる） berarti menari, sedangkan 踊り（おどり） adalah tariannya. Dengarkan bagian akhir: おどる berarti menari; おどろく berarti terkejut."
+},
+{
+  "id": "n4-v-109",
+  "term": "お出でになる",
+  "reading": "おいでになる",
+  "meaning": "berada / datang / pergi (bentuk hormat)",
+  "category": "Bahasa hormat",
+  "example": "先生は今日、何時まで図書室においでになりますか。",
+  "exampleReading": "せんせい は きょう、なんじ まで としょしつ に おいで に なります か。",
+  "exampleMeaning": "Hari ini Bapak/Ibu Guru berada di perpustakaan sekolah sampai pukul berapa?",
+  "extraExample": "来月、京都からお客様がこちらにおいでになります。",
+  "extraExampleReading": "らいげつ、きょうと から おきゃくさま が こちら に おいで に なります。",
+  "extraExampleMeaning": "Bulan depan, tamu dari Kyoto akan datang ke sini.",
+  "note": "Bentuk hormat untuk いる, 来る, atau 行く. Pada contoh pertama, 何時まで menanyakan sampai kapan guru berada di sana; pada contoh kedua, こちらに menunjukkan kedatangan ke sini. Gunakan untuk orang yang dihormati, bukan untuk diri sendiri."
+},
+{
+  "id": "n4-v-110",
+  "term": "お祝い",
+  "reading": "おいわい",
+  "meaning": "perayaan / hadiah untuk merayakan sesuatu",
+  "category": "Perayaan dan hadiah",
+  "example": "家族で妹の合格のお祝いをしました。",
+  "exampleReading": "かぞく で いもうと の ごうかく の おいわい を しました。",
+  "exampleMeaning": "Kami sekeluarga merayakan keberhasilan adik perempuan saya lulus ujian.",
+  "extraExample": "このペンは入学のお祝いです。学校で使ってください。",
+  "extraExampleReading": "この ぺん は にゅうがく の おいわい です。がっこう で つかって ください。",
+  "extraExampleMeaning": "Pulpen ini hadiah untuk merayakan kamu masuk sekolah. Pakailah di sekolah, ya.",
+  "note": "Dalam 合格のお祝いをする, お祝い menunjuk perayaan. Saat menyerahkan hadiah, 入学のお祝いです menjelaskan alasan pemberiannya. Untuk langsung mengucapkan “selamat”, katakan おめでとうございます."
+},
+{
+  "id": "n4-v-111",
+  "term": "行う",
+  "reading": "おこなう",
+  "meaning": "melaksanakan / menyelenggarakan",
+  "category": "Acara dan kegiatan",
+  "example": "来週、体育館で入学式を行います。",
+  "exampleReading": "らいしゅう、たいいくかん で にゅうがくしき を おこないます。",
+  "exampleMeaning": "Minggu depan, kami akan menyelenggarakan upacara penerimaan siswa baru di gedung olahraga.",
+  "extraExample": "昨日、駅前で行ったアンケートに、五十人が答えてくれました。",
+  "extraExampleReading": "きのう、えきまえ で おこなった あんけーと に、ごじゅうにん が こたえて くれました。",
+  "extraExampleMeaning": "Lima puluh orang menjawab survei yang kami lakukan kemarin di depan stasiun.",
+  "note": "Gunakan 行う untuk kegiatan terencana seperti upacara atau survei. Tulisan 行った punya dua bacaan: 調査を行った（おこなった） berarti melakukan survei; 駅に行った（いった） berarti pergi ke stasiun."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

@@ -3,7 +3,7 @@
   "checked": "2026-12-13",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "108 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "111 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -2568,6 +2568,87 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-109",
+      "term": "お出でになる",
+      "role": "introduced",
+      "scope": "Honorific presence or movement of a respected person. A time limit and a destination here distinguish being present from coming.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "お出でになる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "お出でになる",
+          "url": "https://bunpro.jp/ja/vocabs/%E3%81%8A%E5%87%BA%E3%81%A7%E3%81%AB%E3%81%AA%E3%82%8B"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-110",
+      "term": "お祝い",
+      "role": "introduced",
+      "scope": "Celebrating a successful exam as a family and giving a pen to mark school entry; distinguishes the noun from a spoken congratulation.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "お祝い",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "お祝い",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "お祝い",
+          "url": "https://bunpro.jp/vocabs/%E3%81%8A%E7%A5%9D%E3%81%84"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-111",
+      "term": "行う",
+      "role": "introduced",
+      "scope": "Carrying out an organized activity. A school ceremony and a station survey distinguish 行った read おこなった from いった.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "行う",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "行う",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -2768,6 +2849,38 @@
         {
           "term": "踊る",
           "cardId": "n4-v-108"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-13",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://bunpro.jp/ja/vocabs/%E3%81%8A%E5%87%BA%E3%81%A7%E3%81%AB%E3%81%AA%E3%82%8B",
+      "firstRow": 120,
+      "lastRow": 120,
+      "scope": "JapaneseTest4You had no matching おいで / お出で headword in the checked list. Bunpro independently lists the expression at N4 with presence, coming and going senses.",
+      "rows": [
+        {
+          "term": "お出でになる",
+          "cardId": "n4-v-109"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-13",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 121,
+      "lastRow": 122,
+      "scope": "Consecutive rows from the ordered source, all independently located in the comparison source. IDs map standalone TENKA vocabulary cards only; null means no such card yet, not absence from every example or grammar lesson.",
+      "rows": [
+        {
+          "term": "お祝い",
+          "cardId": "n4-v-110"
+        },
+        {
+          "term": "行う",
+          "cardId": "n4-v-111"
         }
       ]
     }

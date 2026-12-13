@@ -493,3 +493,11 @@ In the [vocabulary ledger](n4-kotoba-coverage.json), JLPT Sensei rows 110–114 
 Cards `n4-v-106` through `n4-v-108` add six original Japanese examples with kana and Indonesian translations. 入院 contrasts packing for a hospital stay with going home after outpatient visits. 驚く shows a reaction to a sudden bark and to the price of strawberries. 踊る describes dancing in a circle and keeping time with a song; the note distinguishes おどる from おどろく.
 
 All five headwords in JLPT Sensei rows 115–119 were also found in JapaneseTest4You. The [ledger](n4-kotoba-coverage.json) reuses the existing N4 cards for 入学 (`n4-v-34`) and 落ちる (`n4-v-44`) without changing their review IDs. Continue at row 120. N4 remains OPEN; the full-deck quiz regressions and browser audits run against the updated cards.
+
+[Stage 10A-57 CI and browser reports](https://github.com/Xyron22/tenka-nihongo/actions/runs/49033650514) passed on `837f1df`: 108 vocabulary cards at five widths and 273 written/listening sessions.
+
+## Stage 10A-58 — Respectful visits, celebrations and organized events
+
+Cards `n4-v-109` through `n4-v-111` teach お出でになる, お祝い and 行う with two original Japanese/kana/Indonesian examples each. A teacher’s time in the library contrasts with a guest coming from Kyoto. A family celebration contrasts with a pen given to mark the start of school. A ceremony and a survey show 行う in context, including how to read 行った as おこなった rather than いった.
+
+The [ledger](n4-kotoba-coverage.json) records separate comparisons: JLPT Sensei row 120 uses [Bunpro’s N4 entry](https://bunpro.jp/ja/vocabs/%E3%81%8A%E5%87%BA%E3%81%A7%E3%81%AB%E3%81%AA%E3%82%8B) because the expression was not found in the checked JapaneseTest4You list. Rows 121–122 match JapaneseTest4You. These additions use new progress IDs and enter the same all-target written/listening tests and browser layout audits as the earlier cards. Continue at row 123; N4 remains OPEN.
