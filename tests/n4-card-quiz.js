@@ -25,10 +25,19 @@ for(const e of coverage.entries){assert(byId.has(e.cardId)&&e.scope&&e.practice.
 for(const w of coverage.referenceWindows){
  assert.equal(w.rows.length,w.lastRow-w.firstRow+1);
  assert.equal(new Set(w.rows.map(row=>row.term)).size,w.rows.length);
- for(const {term,cardId} of w.rows){
-  const matches=[...D.jlpt.N5.vocab,...byId.values()].filter(c=>c.term===term);
-  if(cardId===null)assert.equal(matches.length,0,'reconcile this newly installed headword: '+term);
-  else assert(matches.some(c=>c.id===cardId),'mapped vocabulary identity for '+term);
+ for(const {term,cardId,cardTerm=term,reading,cardMeaning} of w.rows){
+  const matches=[...D.jlpt.N5.vocab,...byId.values()].filter(c=>c.term===cardTerm);
+  if(cardId===null){
+   assert.equal(cardTerm,term,'unmapped source headwords must be checked as printed');
+   assert.equal(matches.length,0,'reconcile this newly installed headword: '+term);
+  }else{
+   const card=matches.find(c=>c.id===cardId);
+   assert(card,'mapped vocabulary identity for '+term);
+   if(cardTerm!==term){
+    assert.equal(reading,card.reading,'alternate spelling must match the reading: '+term);
+    assert.equal(cardMeaning,card.meaning,'alternate spelling must map the taught sense: '+term);
+   }
+  }
  }
 }
 const outward=coverage.entries.find(e=>e.cardId==='n4-v-14');assert(outward.referenceMatches.some(r=>r.source==='bunpro'&&r.level==='N2'),'retain the publisher level disagreement, not fabricated N4 lexical support');

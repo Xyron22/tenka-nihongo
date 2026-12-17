@@ -509,3 +509,11 @@ The [ledger](n4-kotoba-coverage.json) records separate comparisons: JLPT Sensei 
 Cards `n4-v-112` through `n4-v-114` add six original Japanese/kana/Indonesian examples. 怒る contrasts becoming angry with still being angry. 起こす marks the person being woken with を, contrasting with N5 起きる. 思い出す shows both a memory triggered by a song and a name someone cannot recall even though they remember the face.
 
 JLPT Sensei rows 123–127 were checked against JapaneseTest4You. The [vocabulary ledger](n4-kotoba-coverage.json) maps 遅れる to its existing N4 card and 送る to its existing N5 card for sending; neither review ID was duplicated. The new cards enter the full-deck written/listening and browser checks. Continue at row 128; N4 remains OPEN.
+
+[Stage 10A-59 CI](https://github.com/Xyron22/tenka-nihongo/actions/runs/49097525062) passed on `7e50c9b`.
+
+## Stage 10A-60 — A branch breaks; someone folds or breaks an object
+
+New cards `n4-v-115` (折れる) and `n4-v-116` (折る) use four original Japanese/kana/Indonesian examples. A branch snapping and an already broken pencil lead illustrate が and the resulting state. Folding paper for an envelope and snapping a chocolate bar illustrate を and the two senses of 折る. Learners can compare 枝が折れた with 枝を折った and see おれて versus おって in the examples.
+
+The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 128–130 against JapaneseTest4You. Row 129 prints 下りる for getting off a vehicle. The [independent N5 entry](https://japanesetest4you.com/flashcard/learn-jlpt-n5-vocabulary-%E9%99%8D%E3%82%8A%E3%82%8B-oriru/) gives both spellings; the [usage guide, entry 038](https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93927001_12.pdf#page=14) uses 降りる for leaving a vehicle. That sense stays on `n5-v-33`. The regression checks the mapping against its real card ID, spelling, reading and meaning. No N5 study history is reset. The new cards enter the existing full-deck written/listening and browser audits. Continue at row 131; N4 remains OPEN.

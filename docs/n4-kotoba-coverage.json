@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-12-13",
+  "checked": "2026-12-17",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "114 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "116 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -2724,6 +2724,56 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-115",
+      "term": "折れる",
+      "role": "introduced",
+      "scope": "A branch snaps in the wind; a pencil lead is already broken. Contrasts the changing object marked by が with an object someone breaks, marked by を.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "折れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "折れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-116",
+      "term": "折る",
+      "role": "introduced",
+      "scope": "Folding a sheet of paper and breaking a chocolate bar into two; contrasts the object marked by を and the forms 折って and 折れて.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "折る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "折る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -2986,6 +3036,52 @@
         {
           "term": "思い出す",
           "cardId": "n4-v-114"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-17",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 128,
+      "lastRow": 128,
+      "scope": "Both N4 lists include 折れる in the intransitive breaking sense.",
+      "rows": [
+        {
+          "term": "折れる",
+          "cardId": "n4-v-115"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-17",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/flashcard/learn-jlpt-n5-vocabulary-%E9%99%8D%E3%82%8A%E3%82%8B-oriru/",
+      "firstRow": 129,
+      "lastRow": 129,
+      "scope": "The ordered N4 source prints 下りる for getting off. The independent N5 entry lists both spellings and illustrates leaving a train with 降りる. Map only that vehicle sense to the existing N5 card; do not infer other senses or a new N4 review target.",
+      "usageSource": "https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93927001_12.pdf#page=14",
+      "rows": [
+        {
+          "term": "下りる",
+          "cardId": "n5-v-33",
+          "cardTerm": "降りる",
+          "reading": "おりる",
+          "cardMeaning": "turun dari kendaraan"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-17",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 130,
+      "lastRow": 130,
+      "scope": "Both N4 lists include the transitive verb. JLPT Sensei explicitly includes folding as well as breaking; JapaneseTest4You lists the breaking sense.",
+      "rows": [
+        {
+          "term": "折る",
+          "cardId": "n4-v-116"
         }
       ]
     }

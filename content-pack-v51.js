@@ -1358,6 +1358,34 @@ const rows=[
   "extraExampleReading": "かお は おぼえて います が、なまえ が どうしても おもいだせません。",
   "extraExampleMeaning": "Saya masih ingat wajahnya, tetapi meski sudah mencoba, saya tidak bisa mengingat kembali namanya.",
   "note": "覚えている berarti sesuatu masih tersimpan dalam ingatan. 思い出す dipakai ketika hal itu muncul lagi di benak, baik karena suatu pemicu maupun karena kita mencoba mengingatnya."
+},
+{
+  "id": "n4-v-115",
+  "term": "折れる",
+  "reading": "おれる",
+  "meaning": "patah",
+  "category": "Perubahan pada benda",
+  "example": "強い風で、庭の木の枝が一本折れました。",
+  "exampleReading": "つよい かぜ で、にわ の き の えだ が いっぽん おれました。",
+  "exampleMeaning": "Satu ranting pohon di halaman patah karena angin kencang.",
+  "extraExample": "字を書こうとしたら、鉛筆の芯が折れていました。",
+  "extraExampleReading": "じ を かこう と したら、えんぴつ の しん が おれて いました。",
+  "extraExampleMeaning": "Saat hendak menulis, ternyata isi pensil saya sudah patah.",
+  "note": "枝が折れた berarti rantingnya patah. が menandai benda yang mengalami perubahan. Kalau menceritakan tindakan seseorang, gunakan 枝を折った (mematahkan ranting). 折れている menggambarkan keadaan benda setelah patah."
+},
+{
+  "id": "n4-v-116",
+  "term": "折る",
+  "reading": "おる",
+  "meaning": "melipat / mematahkan",
+  "category": "Tindakan pada benda",
+  "example": "紙を半分に折って、封筒に入れてください。",
+  "exampleReading": "かみ を はんぶん に おって、ふうとう に いれて ください。",
+  "exampleMeaning": "Tolong lipat kertasnya menjadi dua, lalu masukkan ke dalam amplop.",
+  "extraExample": "板チョコを二つに折って、妹と分けました。",
+  "extraExampleReading": "いたちょこ を ふたつ に おって、いもうと と わけました。",
+  "extraExampleMeaning": "Saya mematahkan sebatang cokelat menjadi dua, lalu membaginya dengan adik perempuan saya.",
+  "note": "を menandai benda yang dilipat atau dipatahkan: 紙を折る berarti melipat kertas, 枝を折る berarti mematahkan ranting. Perhatikan bentuk て: 折る menjadi 折って（おって）, sedangkan 折れる menjadi 折れて（おれて）."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
