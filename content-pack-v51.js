@@ -1457,6 +1457,48 @@ const rows=[
   "extraExampleReading": "るす の あいだ、となり の ひと が はな に みず を やって くれました。",
   "extraExampleMeaning": "Selama saya pergi, tetangga membantu menyiram bunga saya.",
   "note": "留守 menjelaskan bahwa orangnya sedang pergi dari rumah atau tempat biasanya. 部屋に誰もいない hanya menyatakan bahwa ruangan itu kosong. Untuk menyebut orang yang tinggal menjaga rumah, gunakan 留守番（るすばん）."
+},
+{
+  "id": "n4-v-122",
+  "term": "下がる",
+  "reading": "さがる",
+  "meaning": "turun (suhu, harga, atau tingkat)",
+  "category": "Perubahan suhu dan harga",
+  "example": "日が沈むと、気温が急に下がりました。",
+  "exampleReading": "ひ が しずむ と、きおん が きゅう に さがりました。",
+  "exampleMeaning": "Setelah matahari terbenam, suhu udara tiba-tiba turun.",
+  "extraExample": "値段が下がったら、このかばんを買いたいです。",
+  "extraExampleReading": "ねだん が さがったら、この かばん を かいたい です。",
+  "extraExampleMeaning": "Kalau harganya turun, saya ingin membeli tas ini.",
+  "note": "値段が下がった menjelaskan perubahan harga tanpa menyebut siapa yang mengubahnya. Kalau ingin menyebut tindakan penjual, katakan 店の人が値段を下げた."
+},
+{
+  "id": "n4-v-123",
+  "term": "探す",
+  "reading": "さがす",
+  "meaning": "mencari sesuatu",
+  "category": "Pencarian sehari-hari",
+  "example": "鍵がないので、かばんの中を探しました。",
+  "exampleReading": "かぎ が ない ので、かばん の なか を さがしました。",
+  "exampleMeaning": "Karena kuncinya tidak ada, saya mencarinya di dalam tas.",
+  "extraExample": "駅の近くで、静かな部屋を探しています。",
+  "extraExampleReading": "えき の ちかく で、しずかな へや を さがして います。",
+  "extraExampleMeaning": "Saya sedang mencari kamar yang tenang di dekat stasiun.",
+  "note": "鍵を探す menyebut benda yang dicari, sedangkan かばんの中を探す menyebut tempat yang diperiksa. 探した berarti sudah mencari; kalau sudah berhasil menemukan, gunakan 見つけた."
+},
+{
+  "id": "n4-v-124",
+  "term": "下げる",
+  "reading": "さげる",
+  "meaning": "menurunkan / mengecilkan volume",
+  "category": "Mengubah harga dan volume",
+  "example": "店の人が、夕方にパンの値段を下げました。",
+  "exampleReading": "みせ の ひと が、ゆうがた に ぱん の ねだん を さげました。",
+  "exampleMeaning": "Menjelang malam, penjual menurunkan harga roti.",
+  "extraExample": "電話の声が聞こえないので、テレビの音を少し下げてください。",
+  "extraExampleReading": "でんわ の こえ が きこえない ので、てれび の おと を すこし さげて ください。",
+  "extraExampleMeaning": "Tolong kecilkan sedikit suara televisinya karena suara orang di telepon tidak terdengar.",
+  "note": "値段を下げる berarti seseorang menurunkan harga; 値段が下がる berarti harganya turun. Pada テレビの音を下げる, yang dikecilkan adalah volume, bukan posisi televisinya."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

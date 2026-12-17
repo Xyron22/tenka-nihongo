@@ -533,3 +533,11 @@ The [vocabulary ledger](n4-kotoba-coverage.json) maps JLPT Sensei rows 131–134
 Cards `n4-v-120` and `n4-v-121` add four original Japanese examples with kana and Indonesian translations. Taking a bus and needing a library card show を利用する and の利用. The existing N5 card for 使う keeps its ID. A missed visit and a neighbour watering flowers show 留守でした and 留守の間, with a contrast between being away and staying behind to look after a home (留守番).
 
 The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 135–136 with JapaneseTest4You. Both cards enter the written/listening quiz regressions and the phone/laptop browser audits. Continue at row 137; N4 remains OPEN.
+
+[Stage 10A-62 CI and browser audits](https://github.com/Xyron22/tenka-nihongo/actions/runs/50051198622) passed on `6f187be`.
+
+## Stage 10A-63 — Prices going down, lowering a volume and looking for something
+
+Cards `n4-v-122` through `n4-v-124` add six original Japanese examples with kana and Indonesian translations. A falling temperature and a cheaper bag show what changes with が. A seller lowering a bread price and a listener asking for quieter TV audio show what is changed with を. 探す distinguishes the place searched (a bag) from the thing sought (a room), and searching from finding.
+
+The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 137–139 against JapaneseTest4You. All three cards enter the full-deck written/listening quizzes and phone/laptop browser audits. Existing cards keep their review IDs. Continue at row 140; N4 remains OPEN.

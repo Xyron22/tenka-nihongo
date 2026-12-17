@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "121 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "124 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -2899,6 +2899,81 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-122",
+      "term": "下がる",
+      "role": "introduced",
+      "scope": "A fall in air temperature and a price drop, marked by が; contrast with lowering a price.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "下がる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "下がる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-123",
+      "term": "探す",
+      "role": "introduced",
+      "scope": "Searching a bag for keys and looking for a quiet room; distinguish the search from a successful find.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "探す",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "探す",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-124",
+      "term": "下げる",
+      "role": "introduced",
+      "scope": "A shop worker lowers a price and a listener requests a lower TV volume; the affected object takes を.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "下げる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "下げる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -3271,6 +3346,28 @@
         {
           "term": "留守",
           "cardId": "n4-v-121"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-18",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 137,
+      "lastRow": 139,
+      "scope": "Both independent N4 inventories list these headwords. The cards contrast a level falling with someone lowering it and distinguish searching from finding.",
+      "rows": [
+        {
+          "term": "下がる",
+          "cardId": "n4-v-122"
+        },
+        {
+          "term": "探す",
+          "cardId": "n4-v-123"
+        },
+        {
+          "term": "下げる",
+          "cardId": "n4-v-124"
         }
       ]
     }
