@@ -46,6 +46,8 @@ assert(!policy.allowed(byTerm('素晴らしい'),byTerm('すごい'))&&!policy.a
 // Both verbs can translate as “say”; neither is a fair distractor for the other.
 const humbleSay=byTerm('申す'),addressSomeone=byTerm('申し上げる');
 assert(!policy.allowed(humbleSay,addressSomeone)&&!policy.allowed(addressSomeone,humbleSay),'overlapping humble-speech choices must never compete');
+const respectfulSay=byTerm('仰る');
+for(const humble of [humbleSay,addressSomeone])assert(!policy.allowed(respectfulSay,humble)&&!policy.allowed(humble,respectfulSay),'respectful and humble speech cannot compete as translations');
 const minutes=D.jlpt.N5.vocab.find(c=>c.id==='n5-v-20-counter-026'),enough=byTerm('十分');
 assert.equal(minutes.term,enough.term);assert.notEqual(minutes.id,enough.id);
 assert.equal(policy.primaryReading(minutes),'じゅっぷん');assert.equal(policy.primaryReading(enough),'じゅうぶん');

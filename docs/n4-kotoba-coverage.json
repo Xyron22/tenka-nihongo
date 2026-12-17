@@ -3,7 +3,7 @@
   "checked": "2026-12-17",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "116 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "119 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -2774,6 +2774,81 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-117",
+      "term": "仰る",
+      "role": "introduced",
+      "scope": "Respect the person who speaks; report a teacher’s words and ask a listener to repeat what they said. Contrast with one’s own 言います and 申します.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "仰る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "仰る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-118",
+      "term": "冷房",
+      "role": "introduced",
+      "scope": "Cooling on a bus and selecting the cooling mode on a remote; distinguish 冷房 from 暖房.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "冷房",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "冷房",
+          "url": "https://bunpro.jp/vocabs/%E5%86%B7%E6%88%BF"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-119",
+      "term": "連絡",
+      "role": "introduced",
+      "scope": "Contact a friend by phone and receive a notice from school; distinguish the recipient, means and source of contact.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "連絡",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "連絡",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -3082,6 +3157,52 @@
         {
           "term": "折る",
           "cardId": "n4-v-116"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-17",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 131,
+      "lastRow": 132,
+      "scope": "Both N4 inventories list the two headwords; the dropping sense of 落とす already has a card.",
+      "rows": [
+        {
+          "term": "仰る",
+          "cardId": "n4-v-117"
+        },
+        {
+          "term": "落とす",
+          "cardId": "n4-v-45"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-17",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://bunpro.jp/vocabs/%E5%86%B7%E6%88%BF",
+      "firstRow": 133,
+      "lastRow": 133,
+      "scope": "Bunpro independently lists the indoor cooling sense at N4.",
+      "rows": [
+        {
+          "term": "冷房",
+          "cardId": "n4-v-118"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-17",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 134,
+      "lastRow": 134,
+      "scope": "Both N4 inventories list contact or getting in touch.",
+      "rows": [
+        {
+          "term": "連絡",
+          "cardId": "n4-v-119"
         }
       ]
     }

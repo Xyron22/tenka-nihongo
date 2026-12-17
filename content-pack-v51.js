@@ -1013,7 +1013,7 @@ const rows=[
   "reading": "もうしあげる",
   "meaning": "menyampaikan sesuatu kepada orang yang dihormati",
   "category": "Bahasa dalam pertemuan resmi",
-  "quizGroup": "humble-say",
+  "quizGroup": "speech-register",
   "example": "まず、皆様にお礼を申し上げます。",
   "exampleReading": "まず、みなさま に おれい を もうしあげます。",
   "exampleMeaning": "Pertama-tama, saya mengucapkan terima kasih kepada Bapak dan Ibu sekalian.",
@@ -1028,7 +1028,7 @@ const rows=[
   "reading": "もうす",
   "meaning": "bernama / berkata (tentang diri sendiri secara formal)",
   "category": "Bahasa dalam pertemuan resmi",
-  "quizGroup": "humble-say",
+  "quizGroup": "speech-register",
   "example": "初めまして。受付の森と申します。",
   "exampleReading": "はじめまして。うけつけ の もり と もうします。",
   "exampleMeaning": "Salam kenal. Saya Mori, petugas resepsionis.",
@@ -1386,6 +1386,49 @@ const rows=[
   "extraExampleReading": "いたちょこ を ふたつ に おって、いもうと と わけました。",
   "extraExampleMeaning": "Saya mematahkan sebatang cokelat menjadi dua, lalu membaginya dengan adik perempuan saya.",
   "note": "を menandai benda yang dilipat atau dipatahkan: 紙を折る berarti melipat kertas, 枝を折る berarti mematahkan ranting. Perhatikan bentuk て: 折る menjadi 折って（おって）, sedangkan 折れる menjadi 折れて（おれて）."
+},
+{
+  "id": "n4-v-117",
+  "term": "仰る",
+  "reading": "おっしゃる",
+  "meaning": "berkata (bentuk hormat untuk ucapan orang lain)",
+  "category": "Bahasa hormat",
+  "quizGroup": "speech-register",
+  "example": "先生は「明日は九時に来てください」とおっしゃいました。",
+  "exampleReading": "せんせい は「あした は くじ に きて ください」と おっしゃいました。",
+  "exampleMeaning": "Guru berkata, “Besok tolong datang pukul sembilan.”",
+  "extraExample": "すみません。今、何とおっしゃいましたか。",
+  "extraExampleReading": "すみません。いま、なん と おっしゃいました か。",
+  "extraExampleMeaning": "Maaf, tadi apa yang Anda katakan?",
+  "note": "Gunakan おっしゃる untuk menghormati orang yang berbicara. Bentuk sopannya おっしゃいます. Untuk ucapan sendiri, gunakan 言います; saat memperkenalkan nama sendiri secara formal, gunakan ～と申します."
+},
+{
+  "id": "n4-v-118",
+  "term": "冷房",
+  "reading": "れいぼう",
+  "meaning": "pendingin ruangan / mode dingin pada AC",
+  "category": "Suhu ruangan",
+  "example": "外は暑かったのに、冷房の効いたバスの中では上着が必要でした。",
+  "exampleReading": "そと は あつかった のに、れいぼう の きいた ばす の なか では うわぎ が ひつよう でした。",
+  "exampleMeaning": "Di luar panas, tetapi di dalam bus yang ber-AC saya perlu memakai jaket.",
+  "extraExample": "リモコンの「冷房」を押したら、冷たい風が出てきました。",
+  "extraExampleReading": "りもこん の「れいぼう」を おしたら、つめたい かぜ が でて きました。",
+  "extraExampleMeaning": "Saat saya menekan tombol “mode dingin” di remote, udara dingin mulai keluar.",
+  "note": "Pada remote AC, 冷房 mendinginkan ruangan dan 暖房（だんぼう）menghangatkannya. 冷房が効いている berarti pendinginnya bekerja dan efek dinginnya terasa."
+},
+{
+  "id": "n4-v-119",
+  "term": "連絡",
+  "reading": "れんらく",
+  "meaning": "kabar / menghubungi (連絡する)",
+  "category": "Komunikasi sehari-hari",
+  "example": "バスが遅れているので、友だちに電話で連絡しました。",
+  "exampleReading": "ばす が おくれて いる ので、ともだち に でんわ で れんらく しました。",
+  "exampleMeaning": "Karena busnya terlambat, saya menelepon teman untuk mengabarinya.",
+  "extraExample": "学校から遠足についての連絡が来ました。",
+  "extraExampleReading": "がっこう から えんそく に ついて の れんらく が きました。",
+  "extraExampleMeaning": "Ada pemberitahuan dari sekolah tentang karyawisata.",
+  "note": "Dalam 友だちに電話で連絡する, に menandai orang yang dihubungi dan で menandai caranya. Dalam 学校から連絡が来た, 連絡 adalah kabar yang diterima; から menunjukkan asal kabarnya."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
