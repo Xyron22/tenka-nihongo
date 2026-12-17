@@ -525,3 +525,11 @@ The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 128
 Cards `n4-v-117` through `n4-v-119` add six original Japanese examples with kana and Indonesian translations. 仰る is used for a teacher’s words and when asking someone what they said; compare the polite form おっしゃいます with 申します for one’s own formal introduction. [Digital Daijisen](https://kotobank.jp/word/%E4%BB%B0%E3%82%8B-453078) documents the honorific use. The quiz now excludes 仰る, 申す and 申し上げる as competing translations in both directions, without changing any review IDs. 冷房 contrasts effective cooling on a bus with selecting a mode on a remote. 連絡 distinguishes contacting a friend by phone from receiving a school notice.
 
 The [vocabulary ledger](n4-kotoba-coverage.json) maps JLPT Sensei rows 131–134. JapaneseTest4You independently lists 仰る, 落とす and 連絡; [Bunpro](https://bunpro.jp/vocabs/%E5%86%B7%E6%88%BF) corroborates 冷房. 落とす keeps `n4-v-45`. The full-deck written/listening regressions and phone/laptop browser audits include the new cards. Continue at row 135; N4 remains OPEN.
+
+[Stage 10A-61 CI and browser audits](https://github.com/Xyron22/tenka-nihongo/actions/runs/49990969858) passed on `88735a3`.
+
+## Stage 10A-62 — Using a service and being away from home
+
+Cards `n4-v-120` and `n4-v-121` add four original Japanese examples with kana and Indonesian translations. Taking a bus and needing a library card show を利用する and の利用. The existing N5 card for 使う keeps its ID. A missed visit and a neighbour watering flowers show 留守でした and 留守の間, with a contrast between being away and staying behind to look after a home (留守番).
+
+The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 135–136 with JapaneseTest4You. Both cards enter the written/listening quiz regressions and the phone/laptop browser audits. Continue at row 137; N4 remains OPEN.

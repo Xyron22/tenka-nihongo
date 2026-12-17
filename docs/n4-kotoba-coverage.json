@@ -3,7 +3,7 @@
   "checked": "2026-12-17",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "119 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "121 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -2849,6 +2849,56 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-120",
+      "term": "利用",
+      "role": "introduced",
+      "scope": "Using a bus service and a library facility; contrasts を利用する and の利用 with everyday tool use (使う).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "利用",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "利用",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-121",
+      "term": "留守",
+      "role": "introduced",
+      "scope": "An unsuccessful visit and a neighbour watering flowers during an absence. Distinguishes 留守 from an empty room and 留守番.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "留守",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "留守",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -3203,6 +3253,24 @@
         {
           "term": "連絡",
           "cardId": "n4-v-119"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-17",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 135,
+      "lastRow": 136,
+      "scope": "Both independent N4 inventories list these headwords. The reference window covers using a service or facility and being away from home.",
+      "rows": [
+        {
+          "term": "利用",
+          "cardId": "n4-v-120"
+        },
+        {
+          "term": "留守",
+          "cardId": "n4-v-121"
         }
       ]
     }

@@ -1429,6 +1429,34 @@ const rows=[
   "extraExampleReading": "がっこう から えんそく に ついて の れんらく が きました。",
   "extraExampleMeaning": "Ada pemberitahuan dari sekolah tentang karyawisata.",
   "note": "Dalam 友だちに電話で連絡する, に menandai orang yang dihubungi dan で menandai caranya. Dalam 学校から連絡が来た, 連絡 adalah kabar yang diterima; から menunjukkan asal kabarnya."
+},
+{
+  "id": "n4-v-120",
+  "term": "利用",
+  "reading": "りよう",
+  "meaning": "penggunaan / memanfaatkan layanan atau fasilitas",
+  "category": "Layanan dan fasilitas",
+  "example": "雨の日は、駅まで行くのにバスを利用しています。",
+  "exampleReading": "あめ の ひ は、えき まで いく のに ばす を りよう して います。",
+  "exampleMeaning": "Saat hujan, saya biasanya naik bus untuk pergi ke stasiun.",
+  "extraExample": "この図書館の利用にはカードが必要です。",
+  "extraExampleReading": "この としょかん の りよう には かーど が ひつよう です。",
+  "extraExampleMeaning": "Untuk menggunakan perpustakaan ini, diperlukan kartu.",
+  "note": "バスを利用する menekankan penggunaan layanan bus. Dalam 図書館の利用, 利用 adalah kata benda. Untuk alat sehari-hari, seperti memakai pensil, 鉛筆を使う lebih lazim."
+},
+{
+  "id": "n4-v-121",
+  "term": "留守",
+  "reading": "るす",
+  "meaning": "sedang tidak di rumah / sedang tidak di tempat",
+  "category": "Rumah dan kunjungan",
+  "example": "本を返しに友だちの家へ行きましたが、留守でした。",
+  "exampleReading": "ほん を かえし に ともだち の いえ へ いきました が、るす でした。",
+  "exampleMeaning": "Saya pergi ke rumah teman untuk mengembalikan buku, tetapi dia sedang tidak di rumah.",
+  "extraExample": "留守の間、隣の人が花に水をやってくれました。",
+  "extraExampleReading": "るす の あいだ、となり の ひと が はな に みず を やって くれました。",
+  "extraExampleMeaning": "Selama saya pergi, tetangga membantu menyiram bunga saya.",
+  "note": "留守 menjelaskan bahwa orangnya sedang pergi dari rumah atau tempat biasanya. 部屋に誰もいない hanya menyatakan bahwa ruangan itu kosong. Untuk menyebut orang yang tinggal menjaga rumah, gunakan 留守番（るすばん）."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
