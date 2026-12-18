@@ -1583,6 +1583,48 @@ const rows=[
   "extraExampleReading": "せんそう が おわる と、むら の ひとたち は こわれた はし を なおしました。",
   "extraExampleMeaning": "Setelah perang berakhir, warga desa memperbaiki jembatan yang rusak.",
   "note": "戦争 dipakai untuk perang. Jika dua teman bertengkar, gunakan けんか: 友達とけんかした berarti bertengkar dengan teman."
+},
+{
+  "id": "n4-v-131",
+  "term": "説明",
+  "reading": "せつめい",
+  "meaning": "penjelasan",
+  "category": "Komunikasi",
+  "example": "店の人が、私にカメラの使い方を説明してくれました。",
+  "exampleReading": "みせ の ひと が、わたし に かめら の つかいかた を せつめい して くれました。",
+  "exampleMeaning": "Pegawai toko menjelaskan kepada saya cara menggunakan kamera.",
+  "extraExample": "先生の説明を聞いて、答えが違う理由が分かりました。",
+  "extraExampleReading": "せんせい の せつめい を きいて、こたえ が ちがう りゆう が わかりました。",
+  "extraExampleMeaning": "Setelah mendengarkan penjelasan guru, saya mengerti mengapa jawabannya berbeda.",
+  "note": "Dalam 人に使い方を説明する, に menandai orang yang menerima penjelasan dan を menandai hal yang dijelaskan. 説明を聞く berarti mendengarkan penjelasan; 説明する berarti memberikan penjelasan."
+},
+{
+  "id": "n4-v-132",
+  "term": "試合",
+  "reading": "しあい",
+  "meaning": "pertandingan",
+  "category": "Olahraga",
+  "example": "雨で、今日の野球の試合は中止になりました。",
+  "exampleReading": "あめ で、きょう の やきゅう の しあい は ちゅうし に なりました。",
+  "exampleMeaning": "Pertandingan bisbol hari ini dibatalkan karena hujan.",
+  "extraExample": "来週、隣の学校のチームと試合をします。",
+  "extraExampleReading": "らいしゅう、となり の がっこう の ちーむ と しあい を します。",
+  "extraExampleMeaning": "Minggu depan kami akan bertanding melawan tim dari sekolah sebelah.",
+  "note": "チームと試合をする menyebut lawan tanding dengan と. 試合 adalah pertandingan; 練習 adalah latihan untuk meningkatkan kemampuan."
+},
+{
+  "id": "n4-v-133",
+  "term": "叱る",
+  "reading": "しかる",
+  "meaning": "memarahi / menegur dengan tegas",
+  "category": "Tindakan dan sikap",
+  "example": "先生は、廊下を走っていた生徒を叱りました。",
+  "exampleReading": "せんせい は、ろうか を はしって いた せいと を しかりました。",
+  "exampleMeaning": "Guru menegur dengan tegas murid yang berlari di lorong.",
+  "extraExample": "弟は、約束を守らなかったので、父に叱られました。",
+  "extraExampleReading": "おとうと は、やくそく を まもらなかった ので、ちち に しかられました。",
+  "extraExampleMeaning": "Adik laki-laki saya dimarahi ayah karena tidak menepati janji.",
+  "note": "生徒を叱る menempatkan murid sebagai orang yang ditegur. Dalam bentuk pasif 父に叱られる, ayahlah yang menegur. 叱る menyebut tindakan menegur; 怒る（おこる）juga bisa menyatakan rasa marah."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

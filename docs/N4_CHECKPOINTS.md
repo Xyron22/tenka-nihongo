@@ -557,3 +557,11 @@ The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 140
 Cards `n4-v-128` through `n4-v-130` introduce 生活, 生産 and 戦争 with two original examples each, kana readings and Indonesian translations. Learners compare living in a place with describing daily life there, connect 野菜の生産 with 野菜を生産する, and distinguish a war from a quarrel between friends.
 
 The [vocabulary ledger](n4-kotoba-coverage.json) links rows 143–145 of JLPT Sensei to JapaneseTest4You and to the cards used for written and listening practice. No existing progress IDs change. Continue at row 146 (説明); N4 remains OPEN.
+
+[Stage 10A-65 CI and browser reports](https://github.com/Xyron22/tenka-nihongo/actions/runs/50325105175) passed on `7455299`: 130 cards at five widths and 363 written/listening sessions.
+
+## Stage 10A-66 — Explaining, competing and correcting someone
+
+Cards `n4-v-131` through `n4-v-133` add six original examples with kana and Indonesian translations. 説明 distinguishes explaining a camera to someone from listening to an explanation. 試合 names a baseball match and uses と to introduce an opponent. 叱る contrasts a teacher scolding a pupil with a child being scolded by a parent.
+
+The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 146–148 with JapaneseTest4You. All three cards enter written and listening practice; earlier review IDs are unchanged. Continue at row 149 (試験). N4 remains OPEN.

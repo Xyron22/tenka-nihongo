@@ -3,7 +3,7 @@
   "checked": "2026-12-19",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "130 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "133 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -3124,6 +3124,81 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-131",
+      "term": "説明",
+      "role": "introduced",
+      "scope": "Explaining a camera to a customer and listening to a teacher explain an answer; distinguish the recipient and the subject matter.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "説明",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "説明",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-132",
+      "term": "試合",
+      "role": "introduced",
+      "scope": "A baseball game cancelled by rain and a match against another school; distinguish a competitive match from practice.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "試合",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "試合",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-133",
+      "term": "叱る",
+      "role": "introduced",
+      "scope": "A teacher correcting a pupil and a younger brother being scolded for breaking a promise; contrast active and passive roles.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "叱る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "叱る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -3562,6 +3637,28 @@
         {
           "term": "戦争",
           "cardId": "n4-v-130"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-19",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 146,
+      "lastRow": 148,
+      "scope": "Both publishers list 説明, 試合 and 叱る. The cards teach an explanation and its participants, a match and its opponent, and the two roles in a reprimand.",
+      "rows": [
+        {
+          "term": "説明",
+          "cardId": "n4-v-131"
+        },
+        {
+          "term": "試合",
+          "cardId": "n4-v-132"
+        },
+        {
+          "term": "叱る",
+          "cardId": "n4-v-133"
         }
       ]
     }
