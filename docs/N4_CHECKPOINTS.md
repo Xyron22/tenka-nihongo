@@ -549,3 +549,11 @@ The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 137
 Cards `n4-v-125` through `n4-v-127` add six original Japanese/kana/Indonesian examples. 差し上げる marks the respected recipient with に and contrasts with くださる when the direction reverses. 騒ぐ describes people making noise, including a request for quiet; 触る describes touching a painting or feeling cloth. Their notes distinguish the spoken forms さわいで and さわって.
 
 The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 140–142 with JapaneseTest4You. Existing N5 giving and receiving cards retain their review IDs. The new N4 cards enter the existing all-target written/listening regressions and browser layout audits. Continue at row 143; N4 remains OPEN.
+
+[Stage 10A-64 CI and browser reports](https://github.com/Xyron22/tenka-nihongo/actions/runs/50264866526) passed on `0abb349`: all 127 vocabulary cards at five widths and 417 written/listening sessions.
+
+## Stage 10A-65 — Everyday life, production and war in a history context
+
+Cards `n4-v-128` through `n4-v-130` introduce 生活, 生産 and 戦争 with two original examples each, kana readings and Indonesian translations. Learners compare living in a place with describing daily life there, connect 野菜の生産 with 野菜を生産する, and distinguish a war from a quarrel between friends.
+
+The [vocabulary ledger](n4-kotoba-coverage.json) links rows 143–145 of JLPT Sensei to JapaneseTest4You and to the cards used for written and listening practice. No existing progress IDs change. Continue at row 146 (説明); N4 remains OPEN.

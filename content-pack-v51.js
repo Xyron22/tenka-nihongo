@@ -1541,6 +1541,48 @@ const rows=[
   "extraExampleReading": "ぬの に さわって みたら、とても やわらかかった です。",
   "extraExampleMeaning": "Ketika saya coba merabanya, kain itu terasa sangat lembut.",
   "note": "Dalam 布に触る, に menandai benda yang disentuh. 布を持つ berarti memegang atau membawa kainnya; 触る cukup dengan menyentuh permukaannya. Bedakan 触って（さわって）dari 騒いで（さわいで）."
+},
+{
+  "id": "n4-v-128",
+  "term": "生活",
+  "reading": "せいかつ",
+  "meaning": "kehidupan sehari-hari",
+  "category": "Rumah dan kebiasaan",
+  "example": "この町での生活には、もう慣れました。",
+  "exampleReading": "この まち での せいかつ には、もう なれました。",
+  "exampleMeaning": "Saya sudah terbiasa dengan kehidupan sehari-hari di kota ini.",
+  "extraExample": "一人で生活するようになってから、毎朝、自分でご飯を作っています。",
+  "extraExampleReading": "ひとり で せいかつ する よう に なって から、まいあさ、じぶん で ごはん を つくって います。",
+  "extraExampleMeaning": "Sejak mulai hidup sendiri, saya menyiapkan makanan sendiri setiap pagi.",
+  "note": "生活する menyoroti cara menjalani hari-hari. この町に住む memberi tahu di mana seseorang tinggal; この町で生活する menyoroti kehidupan yang ia jalani di sana."
+},
+{
+  "id": "n4-v-129",
+  "term": "生産",
+  "reading": "せいさん",
+  "meaning": "produksi",
+  "category": "Pekerjaan dan industri",
+  "example": "この工場では、一年に一万台の自転車を生産しています。",
+  "exampleReading": "この こうじょう では、いちねん に いちまんだい の じてんしゃ を せいさん して います。",
+  "exampleMeaning": "Pabrik ini memproduksi sepuluh ribu sepeda per tahun.",
+  "extraExample": "この町では、野菜の生産が盛んです。",
+  "extraExampleReading": "この まち では、やさい の せいさん が さかん です。",
+  "extraExampleMeaning": "Kota ini banyak menghasilkan sayuran.",
+  "note": "野菜の生産 berarti produksi sayuran; 野菜を生産する berarti memproduksi sayuran. Untuk membuat satu hidangan di rumah, ungkapan sehari-harinya adalah 料理を作る."
+},
+{
+  "id": "n4-v-130",
+  "term": "戦争",
+  "reading": "せんそう",
+  "meaning": "perang",
+  "category": "Masyarakat dan sejarah",
+  "example": "学校の図書館で、戦争と平和についての本を借りました。",
+  "exampleReading": "がっこう の としょかん で、せんそう と へいわ について の ほん を かりました。",
+  "exampleMeaning": "Saya meminjam buku tentang perang dan perdamaian di perpustakaan sekolah.",
+  "extraExample": "戦争が終わると、村の人たちは壊れた橋を直しました。",
+  "extraExampleReading": "せんそう が おわる と、むら の ひとたち は こわれた はし を なおしました。",
+  "extraExampleMeaning": "Setelah perang berakhir, warga desa memperbaiki jembatan yang rusak.",
+  "note": "戦争 dipakai untuk perang. Jika dua teman bertengkar, gunakan けんか: 友達とけんかした berarti bertengkar dengan teman."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

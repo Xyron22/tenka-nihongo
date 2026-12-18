@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "127 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "130 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -3049,6 +3049,81 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-128",
+      "term": "生活",
+      "role": "introduced",
+      "scope": "Daily life in a town and living alone; distinguish residence (住む) from how one lives (生活する).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "生活",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "生活",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-129",
+      "term": "生産",
+      "role": "introduced",
+      "scope": "Producing bicycles and growing vegetables as a local industry; contrast industrial or agricultural production with making a meal.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "生産",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "生産",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-130",
+      "term": "戦争",
+      "role": "introduced",
+      "scope": "A library book about war and peace, and rebuilding a village bridge after a war; distinguish war from an argument between friends.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "戦争",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "戦争",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -3465,6 +3540,28 @@
         {
           "term": "触る",
           "cardId": "n4-v-127"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-19",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 143,
+      "lastRow": 145,
+      "scope": "Both publishers list all three headwords. The daily-life and production cards also teach their する forms. The history card teaches 戦争 as a noun.",
+      "rows": [
+        {
+          "term": "生活",
+          "cardId": "n4-v-128"
+        },
+        {
+          "term": "生産",
+          "cardId": "n4-v-129"
+        },
+        {
+          "term": "戦争",
+          "cardId": "n4-v-130"
         }
       ]
     }
