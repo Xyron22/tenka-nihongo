@@ -3,7 +3,7 @@
   "checked": "2026-12-18",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "124 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "127 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -2974,6 +2974,81 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-125",
+      "term": "差し上げる",
+      "role": "introduced",
+      "scope": "Giving flowers to a teacher and handing a visitor a map; contrast the direction of the gift with くださる.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "差し上げる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "差し上げる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-126",
+      "term": "騒ぐ",
+      "role": "introduced",
+      "scope": "Children making noise and a request for quiet in a corridor; distinguish noisy behaviour from the adjective うるさい.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "騒ぐ",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "騒ぐ",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-127",
+      "term": "触る",
+      "role": "introduced",
+      "scope": "A museum-style request not to touch a painting and feeling the texture of cloth; compare touching with holding.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "触る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "触る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -3368,6 +3443,28 @@
         {
           "term": "下げる",
           "cardId": "n4-v-124"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-18",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 140,
+      "lastRow": 142,
+      "scope": "All three headwords appear in both N4 inventories. The new cards teach humble giving, noisy behaviour and physical touch.",
+      "rows": [
+        {
+          "term": "差し上げる",
+          "cardId": "n4-v-125"
+        },
+        {
+          "term": "騒ぐ",
+          "cardId": "n4-v-126"
+        },
+        {
+          "term": "触る",
+          "cardId": "n4-v-127"
         }
       ]
     }

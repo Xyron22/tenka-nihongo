@@ -1499,6 +1499,48 @@ const rows=[
   "extraExampleReading": "でんわ の こえ が きこえない ので、てれび の おと を すこし さげて ください。",
   "extraExampleMeaning": "Tolong kecilkan sedikit suara televisinya karena suara orang di telepon tidak terdengar.",
   "note": "値段を下げる berarti seseorang menurunkan harga; 値段が下がる berarti harganya turun. Pada テレビの音を下げる, yang dikecilkan adalah volume, bukan posisi televisinya."
+},
+{
+  "id": "n4-v-125",
+  "term": "差し上げる",
+  "reading": "さしあげる",
+  "meaning": "memberi kepada orang yang dihormati (bentuk merendah)",
+  "category": "Memberi dan menerima",
+  "example": "卒業の日、先生に花を差し上げました。",
+  "exampleReading": "そつぎょう の ひ、せんせい に はな を さしあげました。",
+  "exampleMeaning": "Pada hari kelulusan, saya memberikan bunga kepada guru.",
+  "extraExample": "受付で、お客様に町の地図を差し上げました。",
+  "extraExampleReading": "うけつけ で、おきゃくさま に まち の ちず を さしあげました。",
+  "extraExampleMeaning": "Di meja resepsionis, saya memberikan peta kota kepada tamu.",
+  "note": "差し上げる adalah bentuk merendah dari あげる: pemberinya saya atau pihak saya, dan penerimanya dihormati. Dalam 先生に花を差し上げた, guru menerima bunga. Jika justru guru memberi bunga kepada saya, gunakan 先生が花をくださった."
+},
+{
+  "id": "n4-v-126",
+  "term": "騒ぐ",
+  "reading": "さわぐ",
+  "meaning": "ribut / membuat kegaduhan",
+  "category": "Suara dan perilaku",
+  "example": "図書館の前で子どもたちが騒いでいました。",
+  "exampleReading": "としょかん の まえ で こどもたち が さわいで いました。",
+  "exampleMeaning": "Anak-anak sedang ribut di depan perpustakaan.",
+  "extraExample": "もう夜なので、廊下で騒がないでください。",
+  "extraExampleReading": "もう よる なので、ろうか で さわがないで ください。",
+  "extraExampleMeaning": "Hari sudah malam, jadi tolong jangan ribut di lorong.",
+  "note": "騒ぐ menyatakan tindakan membuat gaduh; うるさい menggambarkan suara atau keadaan yang terasa bising. Bentuk て dari 騒ぐ adalah 騒いで（さわいで）."
+},
+{
+  "id": "n4-v-127",
+  "term": "触る",
+  "reading": "さわる",
+  "meaning": "menyentuh",
+  "category": "Sentuhan dan benda",
+  "example": "この絵には手で触らないでください。",
+  "exampleReading": "この え には て で さわらないで ください。",
+  "exampleMeaning": "Tolong jangan sentuh lukisan ini dengan tangan.",
+  "extraExample": "布に触ってみたら、とても柔らかかったです。",
+  "extraExampleReading": "ぬの に さわって みたら、とても やわらかかった です。",
+  "extraExampleMeaning": "Ketika saya coba merabanya, kain itu terasa sangat lembut.",
+  "note": "Dalam 布に触る, に menandai benda yang disentuh. 布を持つ berarti memegang atau membawa kainnya; 触る cukup dengan menyentuh permukaannya. Bedakan 触って（さわって）dari 騒いで（さわいで）."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

@@ -541,3 +541,11 @@ The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 135
 Cards `n4-v-122` through `n4-v-124` add six original Japanese examples with kana and Indonesian translations. A falling temperature and a cheaper bag show what changes with が. A seller lowering a bread price and a listener asking for quieter TV audio show what is changed with を. 探す distinguishes the place searched (a bag) from the thing sought (a room), and searching from finding.
 
 The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 137–139 against JapaneseTest4You. All three cards enter the full-deck written/listening quizzes and phone/laptop browser audits. Existing cards keep their review IDs. Continue at row 140; N4 remains OPEN.
+
+[Stage 10A-63 CI and browser reports](https://github.com/Xyron22/tenka-nihongo/actions/runs/50124451020) passed on `285bb32`: all 124 vocabulary cards at five widths and 402 written/listening sessions.
+
+## Stage 10A-64 — Giving respectfully, making noise and touching an object
+
+Cards `n4-v-125` through `n4-v-127` add six original Japanese/kana/Indonesian examples. 差し上げる marks the respected recipient with に and contrasts with くださる when the direction reverses. 騒ぐ describes people making noise, including a request for quiet; 触る describes touching a painting or feeling cloth. Their notes distinguish the spoken forms さわいで and さわって.
+
+The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 140–142 with JapaneseTest4You. Existing N5 giving and receiving cards retain their review IDs. The new N4 cards enter the existing all-target written/listening regressions and browser layout audits. Continue at row 143; N4 remains OPEN.
