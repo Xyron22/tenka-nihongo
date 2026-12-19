@@ -573,3 +573,9 @@ The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 146
 Cards `n4-v-134` through `n4-v-136` add six original examples with kana and Indonesian translations. 試験 contrasts taking an exam with passing it. 失敗 describes learning from a baking attempt that went wrong. 調べる distinguishes looking for a dictionary from using one to look up a word.
 
 The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 149–151 with JapaneseTest4You. The new cards enter written and listening practice. The N5 テスト and N4 探す cards retain their original review IDs. Continue at row 152 (知らせる); N4 remains OPEN.
+
+[Stage 10A-67 CI and browser audits](https://github.com/Xyron22/tenka-nihongo/actions/runs/50469684300) passed on `a020898`: 136 cards at five widths, 423 written/listening sessions.
+
+## Stage 10A-68 — Adaptive vocabulary sub-unit: communication, activities, quantities and travel
+
+The first adaptive sub-unit covers rows 152–174 of the existing verb-reference sequence. Nineteen new cards (`n4-v-137`–`n4-v-155`) have 38 original Japanese/kana/Indonesian contexts. Two existing cards (卒業 and 捨てる) retain their IDs. The 21 mapped headwords match the two captured publisher lists; 空く teaches both easing crowding and hunger. 生じる (Bunpro N1) and 誕生 (Meshclass N2/JLearn N3) are not listed in the checked JapaneseTest4You N4 inventory; both remain explicit gaps rather than fabricated matches. The next row is 175 (止める); the broader lexical unit and N4 stay OPEN. The target of the new owner-approved workflow is complete units where feasible; this first sub-unit deliberately limits scope to a manageable batch while maintaining all gates. See [roadmap](PROJECT_ROADMAP.md) for the new process. Exact-head CI must confirm regression and browser checks before advancing.

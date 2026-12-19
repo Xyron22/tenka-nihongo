@@ -3,7 +3,7 @@
   "checked": "2026-12-19",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "136 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "155 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -3274,6 +3274,481 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-137",
+      "term": "知らせる",
+      "role": "introduced",
+      "scope": "人に内容を知らせる: に menandai penerima, を menandai informasi. 知る berarti mengetahui sendiri.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "知らせる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "知らせる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-138",
+      "term": "紹介",
+      "role": "introduced",
+      "scope": "紹介する dapat memperkenalkan orang atau merekomendasikan tempat; 自己紹介 khusus perkenalan diri.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "紹介",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "紹介",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-139",
+      "term": "育てる",
+      "role": "introduced",
+      "scope": "育てる memakai を untuk anak atau tanaman yang dirawat; 育つ berarti tumbuh.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "育てる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "育てる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-140",
+      "term": "相談",
+      "role": "introduced",
+      "scope": "相談する dapat dilakukan dengan に (meminta saran kepada orang) atau と (berunding bersama); belum tentu masalah selesai.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "相談",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "相談",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-141",
+      "term": "滑る",
+      "role": "introduced",
+      "scope": "滑る adalah gerak meluncur, bisa disengaja atau tidak; tidak selalu sampai jatuh.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "滑る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "滑る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-142",
+      "term": "水泳",
+      "role": "introduced",
+      "scope": "水泳 adalah nama kegiatan olahraga; 泳ぐ adalah kata kerja berenang.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "水泳",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "水泳",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-143",
+      "term": "空く",
+      "role": "introduced",
+      "scope": "空く（すく）dapat menunjukkan berkurangnya kepadatan atau お腹が空く. Jangan menyamaratakan bacaan 空く（あく）.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "空く",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "空く",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-144",
+      "term": "済む",
+      "role": "introduced",
+      "scope": "済む menyatakan urusan telah selesai; bedakan dari 住む（すむ）yang berarti tinggal.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "済む",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "済む",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-145",
+      "term": "進む",
+      "role": "introduced",
+      "scope": "進む menandai hal yang maju dengan が. 進める menyatakan memajukan atau mengerjakan sesuatu lebih lanjut.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "進む",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "進む",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-146",
+      "term": "退院",
+      "role": "introduced",
+      "scope": "退院 adalah keluar setelah dirawat inap; lawannya 入院. Kata ini tidak menjamin semua penyakit sembuh.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "退院",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "退院",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-147",
+      "term": "倒れる",
+      "role": "introduced",
+      "scope": "倒れる menunjukkan jatuh atau roboh dari posisi tegak; penyebab pada orang tidak bisa diketahui hanya dari kata ini.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "倒れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "倒れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-148",
+      "term": "足りる",
+      "role": "introduced",
+      "scope": "足りる adalah kata kerja kecukupan; bentuk negatif 足りない, bandingkan 十分（じゅうぶん, cukup）.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "足りる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "足りる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-149",
+      "term": "足す",
+      "role": "introduced",
+      "scope": "AにBを足す berarti menambahkan B pada A. Bedakan dari 足りる yang menyatakan cukup.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "足す",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "足す",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-150",
+      "term": "建てる",
+      "role": "introduced",
+      "scope": "建てる untuk mendirikan bangunan; 立てる（たてる）antara lain menegakkan benda atau menyusun rencana.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "建てる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "建てる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-151",
+      "term": "尋ねる",
+      "role": "introduced",
+      "scope": "尋ねる berarti bertanya; berbeda dengan 訪ねる yang memiliki bacaan sama tetapi berarti mengunjungi.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "尋ねる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "尋ねる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-152",
+      "term": "訪ねる",
+      "role": "introduced",
+      "scope": "訪ねる berarti mengunjungi orang atau tempat, berbeda dari 尋ねる (bertanya); bacaan keduanya たずねる.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "訪ねる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "訪ねる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-153",
+      "term": "手伝う",
+      "role": "introduced",
+      "scope": "手伝う biasanya memberi bantuan pada kegiatan atau tugas; 助ける lebih luas dan bisa berarti menolong dari kesulitan atau bahaya.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "手伝う",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "手伝う",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-154",
+      "term": "届ける",
+      "role": "introduced",
+      "scope": "届ける menekankan pengantaran atau penyerahan kepada tujuan; 送る menyatakan pengiriman, 届く menyatakan sesuatu sampai.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "届ける",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "届ける",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-155",
+      "term": "泊まる",
+      "role": "introduced",
+      "scope": "Tempat menginap ditandai に. Bedakan 泊まる dari 止まる（とまる）yang berarti berhenti.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "泊まる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "泊まる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -3756,6 +4231,127 @@
         {
           "term": "調べる",
           "cardId": "n4-v-136"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-19",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 152,
+      "lastRow": 174,
+      "scope": "Adaptive first sub-unit: 19 new cards, two existing cards, two unresolved source-level disagreements. The 21 mapped headwords match both lists; 空く teaches both hunger and easing crowding. The window remains OPEN.",
+      "rows": [
+        {
+          "term": "知らせる",
+          "cardId": "n4-v-137"
+        },
+        {
+          "term": "生じる",
+          "cardId": null,
+          "reason": "Not found in JapaneseTest4You N4 list; Bunpro N1, defer pending level reconciliation.",
+          "levelDisagreement": {
+            "source": "bunpro",
+            "level": "N1",
+            "url": "https://bunpro.jp/vocabs/%E7%94%9F%E3%81%98%E3%82%8B"
+          }
+        },
+        {
+          "term": "紹介",
+          "cardId": "n4-v-138"
+        },
+        {
+          "term": "育てる",
+          "cardId": "n4-v-139"
+        },
+        {
+          "term": "卒業",
+          "cardId": "n4-v-35"
+        },
+        {
+          "term": "相談",
+          "cardId": "n4-v-140"
+        },
+        {
+          "term": "滑る",
+          "cardId": "n4-v-141"
+        },
+        {
+          "term": "水泳",
+          "cardId": "n4-v-142"
+        },
+        {
+          "term": "空く",
+          "cardId": "n4-v-143"
+        },
+        {
+          "term": "済む",
+          "cardId": "n4-v-144"
+        },
+        {
+          "term": "進む",
+          "cardId": "n4-v-145"
+        },
+        {
+          "term": "捨てる",
+          "cardId": "n4-v-84"
+        },
+        {
+          "term": "退院",
+          "cardId": "n4-v-146"
+        },
+        {
+          "term": "誕生",
+          "cardId": null,
+          "reason": "Not found in JapaneseTest4You N4 list; Meshclass N2, JLearn N3; defer pending level reconciliation.",
+          "levelDisagreements": [
+            {
+              "source": "meshclass",
+              "level": "N2",
+              "url": "https://meshclass.com/ja/vocabulary/detail/753474317936684d4d4b43393159354c6635745156673d3d"
+            },
+            {
+              "source": "jlearn",
+              "level": "N3",
+              "url": "https://jlearn.net/dictionary/%E8%AA%95%E7%94%9F"
+            }
+          ]
+        },
+        {
+          "term": "倒れる",
+          "cardId": "n4-v-147"
+        },
+        {
+          "term": "足りる",
+          "cardId": "n4-v-148"
+        },
+        {
+          "term": "足す",
+          "cardId": "n4-v-149"
+        },
+        {
+          "term": "建てる",
+          "cardId": "n4-v-150"
+        },
+        {
+          "term": "尋ねる",
+          "cardId": "n4-v-151"
+        },
+        {
+          "term": "訪ねる",
+          "cardId": "n4-v-152"
+        },
+        {
+          "term": "手伝う",
+          "cardId": "n4-v-153"
+        },
+        {
+          "term": "届ける",
+          "cardId": "n4-v-154"
+        },
+        {
+          "term": "泊まる",
+          "cardId": "n4-v-155"
         }
       ]
     }
