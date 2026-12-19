@@ -565,3 +565,11 @@ The [vocabulary ledger](n4-kotoba-coverage.json) links rows 143–145 of JLPT Se
 Cards `n4-v-131` through `n4-v-133` add six original examples with kana and Indonesian translations. 説明 distinguishes explaining a camera to someone from listening to an explanation. 試合 names a baseball match and uses と to introduce an opponent. 叱る contrasts a teacher scolding a pupil with a child being scolded by a parent.
 
 The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 146–148 with JapaneseTest4You. All three cards enter written and listening practice; earlier review IDs are unchanged. Continue at row 149 (試験). N4 remains OPEN.
+
+[Stage 10A-66 CI and browser reports](https://github.com/Xyron22/tenka-nihongo/actions/runs/50400308384) passed on `ab3552b`: 133 cards at five widths and 450 written/listening sessions.
+
+## Stage 10A-67 — Taking an exam, learning from failure and looking things up
+
+Cards `n4-v-134` through `n4-v-136` add six original examples with kana and Indonesian translations. 試験 contrasts taking an exam with passing it. 失敗 describes learning from a baking attempt that went wrong. 調べる distinguishes looking for a dictionary from using one to look up a word.
+
+The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 149–151 with JapaneseTest4You. The new cards enter written and listening practice. The N5 テスト and N4 探す cards retain their original review IDs. Continue at row 152 (知らせる); N4 remains OPEN.

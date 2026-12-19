@@ -1625,6 +1625,48 @@ const rows=[
   "extraExampleReading": "おとうと は、やくそく を まもらなかった ので、ちち に しかられました。",
   "extraExampleMeaning": "Adik laki-laki saya dimarahi ayah karena tidak menepati janji.",
   "note": "生徒を叱る menempatkan murid sebagai orang yang ditegur. Dalam bentuk pasif 父に叱られる, ayahlah yang menegur. 叱る menyebut tindakan menegur; 怒る（おこる）juga bisa menyatakan rasa marah."
+},
+{
+  "id": "n4-v-134",
+  "term": "試験",
+  "reading": "しけん",
+  "meaning": "ujian",
+  "category": "Pendidikan",
+  "example": "来週、学校で日本語の試験を受けます。",
+  "exampleReading": "らいしゅう、がっこう で にほんご の しけん を うけます。",
+  "exampleMeaning": "Minggu depan saya akan mengikuti ujian bahasa Jepang di sekolah.",
+  "extraExample": "姉は試験に合格して、春から大学に通います。",
+  "extraExampleReading": "あね は しけん に ごうかく して、はる から だいがく に かよいます。",
+  "extraExampleMeaning": "Kakak perempuan saya lulus ujian dan akan mulai kuliah pada musim semi.",
+  "note": "試験を受ける berarti mengikuti ujian; hasilnya belum diketahui. Untuk mengatakan lulus, gunakan 試験に合格する. テスト juga bisa berarti tes atau ujian."
+},
+{
+  "id": "n4-v-135",
+  "term": "失敗",
+  "reading": "しっぱい",
+  "meaning": "kegagalan",
+  "category": "Usaha dan hasil",
+  "example": "初めて作ったパンは、うまくふくらみませんでした。この失敗から多くのことを学びました。",
+  "exampleReading": "はじめて つくった ぱん は、うまく ふくらみませんでした。この しっぱい から おおく の こと を まなびました。",
+  "exampleMeaning": "Roti pertama yang saya buat tidak mengembang dengan baik. Saya belajar banyak dari kegagalan ini.",
+  "extraExample": "昨日はケーキ作りに失敗しましたが、今日はうまくできました。",
+  "extraExampleReading": "きのう は けーきづくり に しっぱい しました が、きょう は うまく できました。",
+  "extraExampleMeaning": "Kemarin saya gagal membuat kue, tetapi hari ini hasilnya bagus.",
+  "note": "失敗 adalah hasil yang tidak sesuai harapan. Dalam ケーキ作りに失敗する, に menandai usaha yang gagal. Jika yang dimaksud keliru memilih jawaban, bisa gunakan 答えを間違える."
+},
+{
+  "id": "n4-v-136",
+  "term": "調べる",
+  "reading": "しらべる",
+  "meaning": "mencari tahu / memeriksa",
+  "category": "Informasi sehari-hari",
+  "example": "知らない言葉の意味を辞書で調べました。",
+  "exampleReading": "しらない ことば の いみ を じしょ で しらべました。",
+  "exampleMeaning": "Saya mencari arti kata yang belum saya kenal di kamus.",
+  "extraExample": "出かける前に、駅のサイトで最後の電車の時間を調べておきましょう。",
+  "extraExampleReading": "でかける まえ に、えき の さいと で さいご の でんしゃ の じかん を しらべて おきましょう。",
+  "extraExampleMeaning": "Sebelum berangkat, mari kita cek dulu jadwal kereta terakhir di situs stasiun.",
+  "note": "辞書を探す berarti mencari kamusnya; 辞書で意味を調べる berarti kamusnya sudah ada dan dipakai untuk mencari arti. Dalam contoh kedua, を menandai informasi yang diperiksa dan で menandai sumbernya."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}

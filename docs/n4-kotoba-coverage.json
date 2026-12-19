@@ -3,7 +3,7 @@
   "checked": "2026-12-19",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "133 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "136 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -3199,6 +3199,81 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-134",
+      "term": "試験",
+      "role": "introduced",
+      "scope": "Taking an exam versus passing it; contrast を受ける with に合格する without changing the N5 テスト card.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "試験",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "試験",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-135",
+      "term": "失敗",
+      "role": "introduced",
+      "scope": "Learning from bread that did not rise and trying a cake again; distinguish an unsuccessful attempt from choosing a wrong answer.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "失敗",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "失敗",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-136",
+      "term": "調べる",
+      "role": "introduced",
+      "scope": "Using a dictionary and checking the last train time online; contrast looking for a dictionary (探す) with using it to look up a meaning.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "調べる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "調べる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
     }
   ],
   "remainingWork": [
@@ -3659,6 +3734,28 @@
         {
           "term": "叱る",
           "cardId": "n4-v-133"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-19",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 149,
+      "lastRow": 151,
+      "scope": "Both publishers list 試験, 失敗 and 調べる. The exam card teaches taking versus passing; the other cards teach unsuccessful attempts and looking up information.",
+      "rows": [
+        {
+          "term": "試験",
+          "cardId": "n4-v-134"
+        },
+        {
+          "term": "失敗",
+          "cardId": "n4-v-135"
+        },
+        {
+          "term": "調べる",
+          "cardId": "n4-v-136"
         }
       ]
     }
