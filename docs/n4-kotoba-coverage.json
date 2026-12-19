@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "155 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "167 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -3749,11 +3749,441 @@
         "kana-word-plus-example-listening",
         "translated-result-review"
       ]
+    },
+    {
+      "cardId": "n4-v-156",
+      "term": "止める",
+      "role": "introduced",
+      "scope": "Mesin atau aliran air menjadi objek を. 止まる berarti berhenti. Untuk berhenti melakukan kegiatan, baca やめる, bukan とめる.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "止める",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "jlptmatome",
+          "level": "N4",
+          "topic": "止める（とめる）",
+          "url": "https://www.jlptmatome.com/lessons/n4/vocabulary/6013-%E6%AD%A2%E3%82%81%E3%82%8B"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-157",
+      "term": "取り替える",
+      "role": "introduced",
+      "scope": "Dalam AをBに取り替える, A dilepas dan B penggantinya. 直す berarti memperbaiki, belum tentu mengganti bagian.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "取り替える",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "取り替える",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-158",
+      "term": "漬ける",
+      "role": "introduced",
+      "scope": "Bahan memakai を, cairannya に. Bunyinya sama dengan つける dalam 電気をつける (menyalakan lampu), tetapi maknanya berbeda.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "漬ける",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "漬ける",
+          "url": "https://bunpro.jp/vocabs/%E6%BC%AC%E3%81%91%E3%82%8B"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-159",
+      "term": "付く",
+      "role": "introduced",
+      "scope": "Yang menempel memakai が; permukaannya に. 着く juga dibaca つく, tetapi berarti tiba di suatu tempat.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "付く",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "付く",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-160",
+      "term": "包む",
+      "role": "introduced",
+      "scope": "Yang dibungkus memakai を, bahan pembungkus memakai で. 箱に入れる berarti memasukkan ke kotak, belum tentu membungkus.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "包む",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "包む",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-161",
+      "term": "動く",
+      "role": "introduced",
+      "scope": "Mesin atau benda yang bergerak memakai が. 紙を動かす menyatakan seseorang menggerakkan kertas.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "動く",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "動く",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-162",
+      "term": "沸かす",
+      "role": "introduced",
+      "scope": "お湯を沸かす menyatakan tindakan seseorang. お湯が沸く menyatakan airnya mendidih.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "沸かす",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "沸かす",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-163",
+      "term": "沸く",
+      "role": "introduced",
+      "scope": "お湯が沸いた memberitahu keadaan air. Permintaan untuk mendidihkannya memakai 沸かしてください.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "沸く",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "沸く",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-164",
+      "term": "割れる",
+      "role": "introduced",
+      "scope": "皿が割れる menjelaskan apa yang terjadi pada piring. 皿を割る menyebut tindakan seseorang, sengaja atau tidak.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "割れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "割れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-165",
+      "term": "焼ける",
+      "role": "introduced",
+      "scope": "Dalam konteks hasil, パンが焼けた berarti roti sudah matang. パンを焼いた berarti seseorang memanggangnya. 焼ける di sini tidak berarti gosong.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "焼ける",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "焼ける",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-166",
+      "term": "焼く",
+      "role": "introduced",
+      "scope": "Makanan yang dipanggang memakai を. Saat membicarakan hasilnya, gunakan 魚が焼けた (ikannya sudah matang dipanggang).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "焼く",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "焼く",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-167",
+      "term": "汚れる",
+      "role": "introduced",
+      "scope": "服が汚れる menyoroti pakaian yang menjadi kotor. 服を汚す berarti seseorang atau sesuatu mengotorinya.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "汚れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "汚れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
     }
   ],
   "remainingWork": [
     "Capture and reconcile full independent N4 vocabulary inventories and actual N5 overlaps.",
     "Expand contextual comprehension, Kanji/Bushu and reading/listening objectives before N4 closure."
+  ],
+  "appliedUnits": [
+    {
+      "unitId": "dapur",
+      "stage": "10A-69",
+      "objective": "Interpret kitchen instructions and distinguish actions from results.",
+      "sourcePages": [
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+      ],
+      "reviewedRows": [
+        {
+          "row": 175,
+          "cardId": "n4-v-156",
+          "term": "止める"
+        },
+        {
+          "row": 177,
+          "cardId": "n4-v-157",
+          "term": "取り替える"
+        },
+        {
+          "row": 181,
+          "cardId": "n4-v-158",
+          "term": "漬ける"
+        },
+        {
+          "row": 182,
+          "cardId": "n4-v-159",
+          "term": "付く"
+        },
+        {
+          "row": 186,
+          "cardId": "n4-v-160",
+          "term": "包む"
+        },
+        {
+          "row": 188,
+          "cardId": "n4-v-161",
+          "term": "動く"
+        },
+        {
+          "row": 195,
+          "cardId": "n4-v-162",
+          "term": "沸かす"
+        },
+        {
+          "row": 196,
+          "cardId": "n4-v-163",
+          "term": "沸く"
+        },
+        {
+          "row": 198,
+          "cardId": "n4-v-164",
+          "term": "割れる"
+        },
+        {
+          "row": 199,
+          "cardId": "n4-v-165",
+          "term": "焼ける"
+        },
+        {
+          "row": 200,
+          "cardId": "n4-v-166",
+          "term": "焼く"
+        },
+        {
+          "row": 205,
+          "cardId": "n4-v-167",
+          "term": "汚れる"
+        }
+      ],
+      "reused": [
+        "n4-v-153",
+        "n4-v-148",
+        "n4-v-149",
+        "n4-v-83"
+      ],
+      "remainingRows175to212": [
+        176,
+        178,
+        179,
+        180,
+        183,
+        184,
+        185,
+        187,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        197,
+        201,
+        202,
+        203,
+        204,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212
+      ],
+      "dispositions": "Use JLPTMatome for とめる; the やめる entry at JapaneseTest4You is not evidence for this reading. Bunpro verifies the cooking sense of 漬ける. Remaining rows may already have a card; do not re-add by default.",
+      "reading": [
+        "bawaan",
+        "alat",
+        "titipan"
+      ],
+      "listening": [
+        "bungkus",
+        "belanja",
+        "piring"
+      ]
+    }
   ],
   "referenceWindows": [
     {

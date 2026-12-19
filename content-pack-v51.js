@@ -1933,6 +1933,178 @@ const rows=[
   "extraExampleReading": "こんや は ともだち の いえ に とまります。",
   "extraExampleMeaning": "Malam ini saya menginap di rumah teman.",
   "note": "Tempat menginap ditandai に. Bedakan 泊まる dari 止まる（とまる）yang berarti berhenti."
+},
+{
+  "id": "n4-v-156",
+  "term": "止める",
+  "reading": "とめる",
+  "meaning": "menghentikan mesin atau aliran",
+  "category": "Kelas memasak",
+  "example": "ふたを開ける前に、ミキサーを止めてください。",
+  "exampleReading": "ふた を あける まえ に、みきさー を とめて ください。",
+  "exampleMeaning": "Hentikan blender sebelum membuka tutupnya.",
+  "extraExample": "洗い終わったら、水を止めます。",
+  "extraExampleReading": "あらいおわったら、みず を とめます。",
+  "extraExampleMeaning": "Setelah selesai mencuci, saya mematikan aliran air.",
+  "note": "Mesin atau aliran air menjadi objek を. 止まる berarti berhenti. Untuk berhenti melakukan kegiatan, baca やめる, bukan とめる."
+},
+{
+  "id": "n4-v-157",
+  "term": "取り替える",
+  "reading": "とりかえる",
+  "meaning": "mengganti sesuatu dengan penggantinya",
+  "category": "Kelas memasak",
+  "example": "汚れた布を新しい布に取り替えました。",
+  "exampleReading": "よごれた ぬの を あたらしい ぬの に とりかえました。",
+  "exampleMeaning": "Saya mengganti kain kotor dengan kain baru.",
+  "extraExample": "時計が止まったので、電池を取り替えました。",
+  "extraExampleReading": "とけい が とまった ので、でんち を とりかえました。",
+  "extraExampleMeaning": "Jamnya berhenti, jadi saya mengganti baterainya.",
+  "note": "Dalam AをBに取り替える, A dilepas dan B penggantinya. 直す berarti memperbaiki, belum tentu mengganti bagian."
+},
+{
+  "id": "n4-v-158",
+  "term": "漬ける",
+  "reading": "つける",
+  "meaning": "merendam bahan makanan dalam bumbu atau larutan",
+  "category": "Kelas memasak",
+  "example": "きゅうりを塩水に漬けます。",
+  "exampleReading": "きゅうり を しおみず に つけます。",
+  "exampleMeaning": "Saya merendam mentimun dalam air garam.",
+  "extraExample": "魚をしょうゆに十分間漬けてから焼きます。",
+  "extraExampleReading": "さかな を しょうゆ に じゅっぷんかん つけて から やきます。",
+  "extraExampleMeaning": "Saya merendam ikan dalam kecap asin selama sepuluh menit sebelum memanggangnya.",
+  "note": "Bahan memakai を, cairannya に. Bunyinya sama dengan つける dalam 電気をつける (menyalakan lampu), tetapi maknanya berbeda."
+},
+{
+  "id": "n4-v-159",
+  "term": "付く",
+  "reading": "つく",
+  "meaning": "menempel pada suatu permukaan",
+  "category": "Kelas memasak",
+  "example": "手に小麦粉が付きました。",
+  "exampleReading": "て に こむぎこ が つきました。",
+  "exampleMeaning": "Tepung terigu menempel di tangan saya.",
+  "extraExample": "服にソースが付いています。",
+  "extraExampleReading": "ふく に そーす が ついて います。",
+  "extraExampleMeaning": "Ada saus yang menempel pada pakaian.",
+  "note": "Yang menempel memakai が; permukaannya に. 着く juga dibaca つく, tetapi berarti tiba di suatu tempat."
+},
+{
+  "id": "n4-v-160",
+  "term": "包む",
+  "reading": "つつむ",
+  "meaning": "membungkus",
+  "category": "Kelas memasak",
+  "example": "パンを一つずつ紙で包みます。",
+  "exampleReading": "ぱん を ひとつずつ かみ で つつみます。",
+  "exampleMeaning": "Saya membungkus roti satu per satu dengan kertas.",
+  "extraExample": "皿をタオルで包んで、箱に入れました。",
+  "extraExampleReading": "さら を たおる で つつんで、はこ に いれました。",
+  "extraExampleMeaning": "Saya membungkus piring dengan handuk lalu memasukkannya ke kotak.",
+  "note": "Yang dibungkus memakai を, bahan pembungkus memakai で. 箱に入れる berarti memasukkan ke kotak, belum tentu membungkus."
+},
+{
+  "id": "n4-v-161",
+  "term": "動く",
+  "reading": "うごく",
+  "meaning": "bergerak atau berfungsi (mesin)",
+  "category": "Kelas memasak",
+  "example": "スイッチを入れても、ミキサーが動きません。",
+  "exampleReading": "すいっち を いれて も、みきさー が うごきません。",
+  "exampleMeaning": "Meski sakelarnya dinyalakan, blender tidak bekerja.",
+  "extraExample": "風でテーブルの上の紙が動きました。",
+  "extraExampleReading": "かぜ で てーぶる の うえ の かみ が うごきました。",
+  "extraExampleMeaning": "Kertas di atas meja bergerak karena angin.",
+  "note": "Mesin atau benda yang bergerak memakai が. 紙を動かす menyatakan seseorang menggerakkan kertas."
+},
+{
+  "id": "n4-v-162",
+  "term": "沸かす",
+  "reading": "わかす",
+  "meaning": "mendidihkan air",
+  "category": "Kelas memasak",
+  "example": "お茶を入れる前に、やかんでお湯を沸かします。",
+  "exampleReading": "おちゃ を いれる まえ に、やかん で おゆ を わかします。",
+  "exampleMeaning": "Sebelum menyeduh teh, saya mendidihkan air di ketel.",
+  "extraExample": "二人分のお湯を沸かしてください。",
+  "extraExampleReading": "ふたりぶん の おゆ を わかして ください。",
+  "extraExampleMeaning": "Tolong didihkan air untuk dua orang.",
+  "note": "お湯を沸かす menyatakan tindakan seseorang. お湯が沸く menyatakan airnya mendidih.",
+  "quizGroup": "kitchen-boil"
+},
+{
+  "id": "n4-v-163",
+  "term": "沸く",
+  "reading": "わく",
+  "meaning": "mendidih (air)",
+  "category": "Kelas memasak",
+  "example": "お湯が沸いたら、お茶を入れます。",
+  "exampleReading": "おゆ が わいたら、おちゃ を いれます。",
+  "exampleMeaning": "Kalau air sudah mendidih, saya akan menyeduh teh.",
+  "extraExample": "まだお湯が沸いていないので、少し待ちましょう。",
+  "extraExampleReading": "まだ おゆ が わいて いない ので、すこし まちましょう。",
+  "extraExampleMeaning": "Karena airnya belum mendidih, mari tunggu sebentar.",
+  "note": "お湯が沸いた memberitahu keadaan air. Permintaan untuk mendidihkannya memakai 沸かしてください.",
+  "quizGroup": "kitchen-boil"
+},
+{
+  "id": "n4-v-164",
+  "term": "割れる",
+  "reading": "われる",
+  "meaning": "pecah (benda keras)",
+  "category": "Kelas memasak",
+  "example": "皿が落ちて、二つに割れました。",
+  "exampleReading": "さら が おちて、ふたつ に われました。",
+  "exampleMeaning": "Piringnya jatuh dan pecah menjadi dua.",
+  "extraExample": "割れたコップは使わないでください。",
+  "extraExampleReading": "われた こっぷ は つかわないで ください。",
+  "extraExampleMeaning": "Jangan gunakan gelas yang sudah pecah.",
+  "note": "皿が割れる menjelaskan apa yang terjadi pada piring. 皿を割る menyebut tindakan seseorang, sengaja atau tidak."
+},
+{
+  "id": "n4-v-165",
+  "term": "焼ける",
+  "reading": "やける",
+  "meaning": "matang dipanggang",
+  "category": "Kelas memasak",
+  "example": "パンが焼けたので、オーブンから出しました。",
+  "exampleReading": "ぱん が やけた ので、おーぶん から だしました。",
+  "exampleMeaning": "Karena rotinya sudah matang, saya mengeluarkannya dari oven.",
+  "extraExample": "魚はもう焼けましたか。",
+  "extraExampleReading": "さかな は もう やけました か。",
+  "extraExampleMeaning": "Apakah ikannya sudah matang dipanggang?",
+  "note": "Dalam konteks hasil, パンが焼けた berarti roti sudah matang. パンを焼いた berarti seseorang memanggangnya. 焼ける di sini tidak berarti gosong.",
+  "quizGroup": "kitchen-bake"
+},
+{
+  "id": "n4-v-166",
+  "term": "焼く",
+  "reading": "やく",
+  "meaning": "memanggang makanan",
+  "category": "Kelas memasak",
+  "example": "朝、オーブンでパンを焼きました。",
+  "exampleReading": "あさ、おーぶん で ぱん を やきました。",
+  "exampleMeaning": "Pagi ini saya memanggang roti di oven.",
+  "extraExample": "魚の両面をよく焼いてください。",
+  "extraExampleReading": "さかな の りょうめん を よく やいて ください。",
+  "extraExampleMeaning": "Tolong panggang kedua sisi ikan hingga matang.",
+  "note": "Makanan yang dipanggang memakai を. Saat membicarakan hasilnya, gunakan 魚が焼けた (ikannya sudah matang dipanggang).",
+  "quizGroup": "kitchen-bake"
+},
+{
+  "id": "n4-v-167",
+  "term": "汚れる",
+  "reading": "よごれる",
+  "meaning": "menjadi kotor",
+  "category": "Kelas memasak",
+  "example": "料理をして、エプロンが汚れました。",
+  "exampleReading": "りょうり を して、えぷろん が よごれました。",
+  "exampleMeaning": "Celemek saya menjadi kotor saat memasak.",
+  "extraExample": "靴が汚れないように、ここで履き替えます。",
+  "extraExampleReading": "くつ が よごれない よう に、ここ で はきかえます。",
+  "extraExampleMeaning": "Saya berganti sepatu di sini supaya sepatu saya tidak kotor.",
+  "note": "服が汚れる menyoroti pakaian yang menjadi kotor. 服を汚す berarti seseorang atau sesuatu mengotorinya."
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
@@ -1950,5 +2122,122 @@ function allowed(a,b){
 }
 function primaryReading(c){return String(c.reading||c.term||c.kanji||'').split('・')[0].trim()}
 function voice(c){return c.exampleReading?primaryReading(c)+'。'+c.exampleReading:primaryReading(c)}
+// A bounded situation: earlier flashcards keep their existing SRS identities.
+window.TENKA_N4_KITCHEN={
+  "id": "dapur",
+  "title": "Di dapur kelas memasak",
+  "vocab": [
+    "n4-v-153",
+    "n4-v-148",
+    "n4-v-149",
+    "n4-v-157",
+    "n4-v-161",
+    "n4-v-156",
+    "n4-v-158",
+    "n4-v-166",
+    "n4-v-165",
+    "n4-v-162",
+    "n4-v-163",
+    "n4-v-160",
+    "n4-v-164",
+    "n4-v-159",
+    "n4-v-167",
+    "n4-v-83"
+  ],
+  "reading": [
+    {
+      "id": "bawaan",
+      "title": "Catatan sebelum kelas",
+      "jp": "お昼にパンを焼きます。エプロンは教室で用意します。焼いたパンを持って帰る人は、家から袋を持ってきてください。",
+      "kana": "おひる に ぱん を やきます。えぷろん は きょうしつ で ようい します。やいた ぱん を もって かえる ひと は、いえ から ふくろ を もって きて ください。",
+      "idn": "Siang ini kita akan memanggang roti. Celemek disediakan di kelas. Yang ingin membawa pulang roti diminta membawa kantong dari rumah.",
+      "question": "Apa yang harus dibawa sendiri oleh peserta yang ingin membawa pulang roti?",
+      "correct": "Kantong untuk roti.",
+      "wrong": [
+        "Celemek sendiri.",
+        "Roti yang sudah matang.",
+        "Celemek untuk seluruh kelas."
+      ],
+      "why": "持って帰る人は membatasi instruksi pada peserta yang membawa roti pulang. Yang dibawa dari rumah adalah 袋, sedangkan celemek disediakan."
+    },
+    {
+      "id": "alat",
+      "title": "Pesan di meja kerja",
+      "jp": "大きいミキサーは動きません。小さいミキサーを使ってください。使い終わったら、先生が洗いますから、そのまま机の上に置いてください。",
+      "kana": "おおきい みきさー は うごきません。ちいさい みきさー を つかって ください。つかいおわったら、せんせい が あらいます から、そのまま つくえ の うえ に おいて ください。",
+      "idn": "Blender besar tidak berfungsi. Gunakan blender kecil. Setelah selesai, biarkan di atas meja karena guru yang akan mencucinya.",
+      "question": "Blender mana yang dipakai, dan apa yang harus dilakukan setelahnya?",
+      "correct": "Pakai yang kecil, lalu tinggalkan di meja untuk guru.",
+      "wrong": [
+        "Pakai yang besar, lalu tinggalkan di meja.",
+        "Pakai yang kecil, lalu cuci sendiri.",
+        "Cuci yang besar sebelum memakainya."
+      ],
+      "why": "大きいミキサーは動きません menyingkirkan yang besar. 先生が洗います menyebut siapa yang mencuci; peserta cukup meletakkannya di meja."
+    },
+    {
+      "id": "titipan",
+      "title": "Catatan di sisi kotak",
+      "jp": "クッキーは一人二枚です。今日来られなかった人の分は、別の箱に入れてください。その箱は明日、先生が届けます。",
+      "kana": "くっきー は ひとり にまい です。きょう こられなかった ひと の ぶん は、べつ の はこ に いれて ください。その はこ は あした、せんせい が とどけます。",
+      "idn": "Setiap orang mendapat dua keping kue. Porsi orang yang tidak bisa hadir hari ini dimasukkan ke kotak terpisah. Besok guru akan mengantarkan kotak itu.",
+      "question": "Apa tugas peserta hari ini untuk teman yang tidak hadir?",
+      "correct": "Menaruh jatah kuenya di kotak terpisah.",
+      "wrong": [
+        "Mengantarkan kotaknya hari ini.",
+        "Membagikan jatahnya kepada yang hadir.",
+        "Membiarkan kotak kosong sampai besok."
+      ],
+      "why": "今日来られなかった人の分 berarti jatah orang yang tidak bisa datang hari ini. Peserta memasukkan kue; guru yang mengantarkan besok."
+    }
+  ],
+  "listening": [
+    {
+      "id": "bungkus",
+      "title": "Instruksi dari dapur",
+      "jp": "お湯はもう沸きました。お茶は私が入れます。パンはまだ焼けていません。パンが焼けたら、二つずつ紙で包んでください。",
+      "kana": "おゆ は もう わきました。おちゃ は わたし が いれます。ぱん は まだ やけて いません。ぱん が やけたら、ふたつずつ かみ で つつんで ください。",
+      "idn": "Air sudah mendidih. Saya yang akan menyeduh teh. Rotinya belum matang. Kalau sudah matang, tolong bungkus dengan kertas, dua buah per bungkus.",
+      "question": "Apa yang diminta dari pendengar?",
+      "correct": "Menunggu roti matang lalu membungkusnya dua buah per bungkus.",
+      "wrong": [
+        "Membungkus setiap roti satu per satu sekarang.",
+        "Menyeduh teh sambil menunggu roti matang.",
+        "Mendidihkan air lagi sebelum membungkus roti."
+      ],
+      "why": "焼けたら memberi syarat waktunya dan 二つずつ berarti dua buah per bungkus. Pembicara sendiri yang akan menyeduh teh."
+    },
+    {
+      "id": "belanja",
+      "title": "Pesan sebelum berangkat",
+      "jp": "明日の料理教室ですが、卵は足りています。牛乳が一本足りません。来るときに牛乳を一本買ってきてください。お金は教室で渡します。",
+      "kana": "あした の りょうりきょうしつ です が、たまご は たりて います。ぎゅうにゅう が いっぽん たりません。くる とき に ぎゅうにゅう を いっぽん かって きて ください。おかね は きょうしつ で わたします。",
+      "idn": "Telur untuk kelas besok sudah cukup. Susunya kurang satu botol. Tolong beli satu botol susu dalam perjalanan ke sini. Uangnya saya berikan di kelas.",
+      "question": "Apa yang perlu dibeli pendengar sebelum tiba?",
+      "correct": "Satu botol susu.",
+      "wrong": [
+        "Sebungkus telur saja.",
+        "Susu dan telur sekaligus.",
+        "Dua botol susu."
+      ],
+      "why": "足りています berarti telur sudah cukup. 牛乳が一本足りません menyebut barang yang kurang dan jumlahnya: satu botol susu."
+    },
+    {
+      "id": "piring",
+      "title": "Pesan saat beres-beres",
+      "jp": "青い皿が一枚割れました。青い皿はもう足りませんから、今日は白い皿を使いましょう。白い皿を六枚、テーブルに並べてください。",
+      "kana": "あおい さら が いちまい われました。あおい さら は もう たりません から、きょう は しろい さら を つかいましょう。しろい さら を ろくまい、てーぶる に ならべて ください。",
+      "idn": "Satu piring biru pecah. Karena piring biru tidak cukup lagi, hari ini kita pakai piring putih. Tolong tata enam piring putih di meja.",
+      "question": "Apa yang harus ditata di meja sekarang?",
+      "correct": "Enam piring putih.",
+      "wrong": [
+        "Satu piring putih.",
+        "Enam piring biru.",
+        "Satu piring biru."
+      ],
+      "why": "一枚 menghitung piring biru yang pecah. Instruksi terakhir menyebut warna dan jumlah yang berbeda: 白い皿を六枚."
+    }
+  ]
+};
 window.TENKA_N4_QUIZ={allowed,primaryReading,voice};
 })();

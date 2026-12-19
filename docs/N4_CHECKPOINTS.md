@@ -579,3 +579,23 @@ The [vocabulary ledger](n4-kotoba-coverage.json) reconciles JLPT Sensei rows 149
 ## Stage 10A-68 — Adaptive vocabulary sub-unit: communication, activities, quantities and travel
 
 The first adaptive sub-unit covers rows 152–174 of the existing verb-reference sequence. Nineteen new cards (`n4-v-137`–`n4-v-155`) have 38 original Japanese/kana/Indonesian contexts. Two existing cards (卒業 and 捨てる) retain their IDs. The 21 mapped headwords match the two captured publisher lists; 空く teaches both easing crowding and hunger. 生じる (Bunpro N1) and 誕生 (Meshclass N2/JLearn N3) are not listed in the checked JapaneseTest4You N4 inventory; both remain explicit gaps rather than fabricated matches. The next row is 175 (止める); the broader lexical unit and N4 stay OPEN. The target of the new owner-approved workflow is complete units where feasible; this first sub-unit deliberately limits scope to a manageable batch while maintaining all gates. See [roadmap](PROJECT_ROADMAP.md) for the new process. Exact-head CI must confirm regression and browser checks before advancing.
+
+[Stage 10A-68 passed on `1238f80`](https://github.com/Xyron22/tenka-nihongo/actions/runs/50472798625/job/155737486579), including phone/laptop browser audits and regression. Production deployment was skipped.
+
+## Stage 10A-69 — Di dapur kelas memasak: instructions and results
+
+**Path in the app:** JLPT → N4 → Di dapur kelas memasak. Follow the sixteen-card sequence, read a class note or listen to a different message. Twelve new cards (`n4-v-156`–`n4-v-167`) each have two original Japanese examples with kana and Indonesian plus a usage contrast. Four earlier cards for helping, having enough, adding and tidying up use the same SRS IDs. This is the kitchen part of a larger class scenario; enrollment, reservations and timetable changes are still OPEN.
+
+| Decision practiced | How the learner demonstrates it |
+| --- | --- |
+| Equipment, supplies and cooking | Distinguish 漬ける from turning a light on, and お湯を沸かす／お湯が沸く and 魚を焼く／魚が焼ける (action/result). |
+| Read to decide what to do | Three notices: what to bring, which working mixer to use and leave for the teacher, and what to do with an absent participant’s cookies. Optional kana, no translation until review. |
+| Listen for timing, quantity and speaker roles | Three different messages: when and in what quantities to wrap bread, what to buy on the way, and which plates to set out. Repeat the kana speech without showing the transcript before answering. |
+
+The two comprehension modes are untimed, with one keyed answer and three distractors each. Review shows the learner’s answer, Japanese, kana, Indonesian and why the key follows. Reading and listening have separate best scores/session counts. Word-level timed quizzes and review records keep their keys.
+
+**Editorial check:** compared the [selected source rows](n4-kotoba-coverage.json) with the installed decks and a second publisher; chose only the cooking senses. For とめる, the JapaneseTest4You entry やめる is a different reading, so the second match is JLPTMatome. Bunpro verifies the food sense of 漬ける, distinct from the existing N5 つける. The author also reviewed the distractors against each notice/message; source comparison is not an independent human review.
+
+**Validation and scope:** `node tests/n4-kitchen-unit.js` tests real app paths, answer evidence, full/replayed kana without answer leakage, no time limit, reload, and old progress. It runs inside the existing N4 lexical CI gate. `bash scripts/check-local.sh` is the full syntax/regression gate. The N4 Chromium browser audit exercises the actual controls on five widths (320–1440 px). Speech interception verifies the requested Japanese text, not sound on a physical device. The [PR checks](https://github.com/Xyron22/tenka-nihongo/pull/16/checks) must pass on this checkout’s commit before advancing.
+
+**Adaptive batch:** the earlier combined class plan did not reach a testable checkpoint. This independently usable kitchen portion adds 12 words and six decisions; the booking portion is deferred, not marked done. Twelve specific rows in 175–212 are mapped; 26 await reconciliation, starting at 176 通る (some may already exist). Do not treat the end row or the counts as level completion.

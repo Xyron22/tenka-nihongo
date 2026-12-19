@@ -4,7 +4,7 @@ Updated from the owner's instruction on 2026-11-04 (Asia/Tokyo). Work continues 
 
 ## Priority and completion boundaries
 
-1. Preserve **N5 CLOSED** and close the selected **Kaigo basic workplace-language unit** with its objective ledgers and current practice gates.
+1. Preserve **N5 CLOSED** and the **CLOSED** status of the selected **Kaigo basic workplace-language unit** with its objective ledgers and current practice gates.
 2. Build and audit **N4**: grammar, vocabulary, Kanji/Bushu, contextual practice and level-appropriate reading/listening work. Reconcile references and level disagreements before claiming closure.
 3. Build and audit **N3** with the same quality requirements. N4/N3 closure is a curriculum/practice status, not learner mastery or a guarantee of passing an examination.
 4. Add a dedicated **介護福祉士国家試験** learning track, using the official subject/criteria framework and guided original practice. Book-companion research is recorded now in [KOKUSHI_TRACK.md](KOKUSHI_TRACK.md); unseen chapters remain unmapped.
@@ -16,13 +16,22 @@ At `5f2f2c1`, N4 contains one grammar sample, two vocabulary cards and one Kanji
 
 The initial N4 experience lesson overlaps an audited N5 prerequisite. Retain its legacy ID and explicitly classify the bridge/review role in the N4 coverage ledger; it must not inflate the number of distinct covered objectives.
 
-## Current implementation checkpoint — 2026-12-19
+## Current implementation checkpoint — 2026-12-20
 
-Stage 10A-68 (first adaptive sub-unit, pending exact-head CI): 149 grammar lessons, 155 vocabulary cards (19 new cards across communication, daily activities, travel, movement, quantities and hospital discharge) and one legacy Kanji sample. All 317 rows in the two captured publisher grammar inventories now have scoped dispositions and actual teaching/prerequisite evidence. This only reconciles those snapshots; full independent vocabulary and Kanji inventories still need capture and reconciliation.
+Stage 10A-69: 149 grammar lessons, 167 vocabulary cards and one legacy Kanji sample. One guided N4 kitchen unit uses 12 new and four earlier words, three written notices and three different spoken messages. The 317 grammar reference rows have scoped teaching/prerequisite dispositions; that reconciles two snapshots, not the whole N4 curriculum.
 
-The first contiguous N4 verb comparison (JLPT Sensei rows 86–92, checked against JapaneseTest4You) now maps all seven headwords to standalone cards. Rows 93–100 now map to seven N4 cards and one existing N5 prerequisite (泣く). Rows 101–105 map to five N4 cards, reusing the existing 直る and 治る cards. Rows 106–109 map to four new cards. Rows 110–114 map to four N4 cards and the existing N5 card for 塗る. Rows 115–119 map to five N4 cards, including the existing 入学 and 落ちる cards. Row 120 uses Bunpro as the independent match for お出でになる; rows 121–122 match JapaneseTest4You. Rows 123–127 reuse N4 遅れる and N5 送る and add three N4 cards. Rows 128–130 introduce 折れる and 折る; the vehicle sense of 下りる reuses N5 降りる. Rows 131–134 add respectful speech, room cooling and contacting someone, while reusing N4 落とす. Rows 135–136 add 利用 and 留守. Rows 137–139 cover 下がる, 探す and 下げる. Rows 140–142 cover 差し上げる, 騒ぐ and 触る. Rows 143–145 cover 生活, 生産 and 戦争. Rows 146–148 cover 説明, 試合 and 叱る. Rows 149–151 cover 試験, 失敗 and 調べる. Rows 152–174 map 21 headwords (19 new; existing 卒業 and 捨てる reused) and retain two explicit gaps, 生じる and 誕生, for level reconciliation. Continue at row 175 (止める). Wider reconciliation remains open.
+The first contiguous N4 verb comparison (JLPT Sensei rows 86–92, checked against JapaneseTest4You) now maps all seven headwords to standalone cards. Rows 93–100 now map to seven N4 cards and one existing N5 prerequisite (泣く). Rows 101–105 map to five N4 cards, reusing the existing 直る and 治る cards. Rows 106–109 map to four new cards. Rows 110–114 map to four N4 cards and the existing N5 card for 塗る. Rows 115–119 map to five N4 cards, including the existing 入学 and 落ちる cards. Row 120 uses Bunpro as the independent match for お出でになる; rows 121–122 match JapaneseTest4You. Rows 123–127 reuse N4 遅れる and N5 送る and add three N4 cards. Rows 128–130 introduce 折れる and 折る; the vehicle sense of 下りる reuses N5 降りる. Rows 131–134 add respectful speech, room cooling and contacting someone, while reusing N4 落とす. Rows 135–136 add 利用 and 留守. Rows 137–139 cover 下がる, 探す and 下げる. Rows 140–142 cover 差し上げる, 騒ぐ and 触る. Rows 143–145 cover 生活, 生産 and 戦争. Rows 146–148 cover 説明, 試合 and 叱る. Rows 149–151 cover 試験, 失敗 and 調べる. Rows 152–174 map 21 headwords (19 new; existing 卒業 and 捨てる reused) and retain two explicit gaps, 生じる and 誕生, for level reconciliation. Stage 69 reconciles 12 selected rows in 175–212 (including 175); 26 rows in that tail remain, starting at 176 通る. See the exact selected/pending rows in the vocabulary ledger before adding cards. Wider reconciliation remains open.
 
-Next: continue lexical reconciliation and capture full independent vocabulary inventories, then build reviewed vocabulary/Kanji/Bushu batches and mature reading/listening/contextual practice. N4 and N3 stay OPEN; N5 and the bounded Kaigo basic unit remain CLOSED. The dedicated certification track remains planned separately.
+| Strand | Available on the branch | Still needed for Learning Ready |
+| --- | --- | --- |
+| N4 Kotoba | 167 cards; one guided kitchen unit from preparing ingredients to describing a result | Reconcile remaining source rows and N5 overlaps; cover travel, school/work communication and appointments, then reconcile the broader noun, adjective and adverb lists. |
+| N4 Bunpou | 149 lessons with contextual practice | Validate sequence and contrast in unseen passages and a mixed exam. |
+| N4 Kanji/Bushu | One retained sample | Map independent references; teach readings/words, verified radicals, components and explicitly labelled memory aids. |
+| N4 reading/listening | One kitchen situation: three notices and three spoken messages with saved scores | Add schedule changes, public notices/services, dialogue, gist and sequencing; audit unseen tasks across topics. |
+| N4 assessment/progress | Timed word/grammar drills, SRS and bounded comprehension practice | Build and validate the integrated exam; rerun returning-learner and phone/laptop acceptance with the completed curriculum. |
+| N3 | One retained sample each for vocabulary, grammar and Kanji | Inventory and develop N3 units after N4 Learning Ready. No N3 completion estimate yet. |
+
+N4 and N3 are OPEN; N5 and bounded Kaigo basic stay CLOSED. N2/N1 and the separate certification track remain deferred. [Stage 69 checkpoint](N4_CHECKPOINTS.md#stage-10a-69--di-dapur-kelas-memasak-instructions-and-results).
 
 ## Adaptive Development Workflow — owner approved 2026-12-19
 
@@ -34,7 +43,7 @@ Target: N4, then N3 Learning Ready by the end of February 2027 if feasible for t
 - Resume from current verified HEAD and keep only one writer. Use expected-head fast-forward updates; stop on concurrent changes, permission or release-boundary issues. Track scope, unresolved rows, throughput, obstacles and next work. No new scheduled workers or auto-merge.
 - Learning Ready requires audited curriculum and separately evidenced reading/listening, reliable practice, saved progress and usable study access. N5 and bounded Kaigo basic remain CLOSED. N2/N1 and certification work stay deferred until N3 Learning Ready.
 
-Progress estimate: baseline 136 N4 cards, first adaptive sub-unit adds 19 (155 total); exact-head acceptance pending. Full vocabulary/Kanji inventory and N3 scope are not yet captured, so a defensible calendar forecast is not available. Record measured accepted throughput across subsequent checkpoints, including idle/failed runs, before revising target.
+Throughput: Stages 63–67 added 15 cards across five accepted batches. [Stage 68](https://github.com/Xyron22/tenka-nihongo/actions/runs/50472798625) added 19 in one accepted batch. Stage 69 exchanges some volume for a usable path and six comprehension decisions: count its 12 new cards only after its own CI succeeds. The 26 remaining verb-list rows in this tail suggest roughly two comparable lexical batches if most require new cards, but sense conflicts or reuse can change that. Full N4 vocabulary/Kanji and N3 inventories are not sized; February remains a target, not an extrapolated finish date. Next optimization: reuse this practice format for a second everyday situation and measure accepted units per elapsed week, including interrupted runs.
 
 ## Quality gates for each level
 
