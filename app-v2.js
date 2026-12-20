@@ -243,19 +243,20 @@ function level(){
     <button class="study-row tone-purple" onclick="openGrammar('${l}')"><span class="study-row-icon">📝</span><div class="study-row-copy"><b>Bunpou ${l}</b><small>${gd}/${d.grammar.length} ditandai paham</small></div><span class="study-row-end">›</span></button>
     <button class="study-row tone-gold" onclick="startQuiz('${l}','mix')"><span class="study-row-icon">🎮</span><div class="study-row-copy"><b>Quiz 30 detik</b><small>Pilihan ganda • satu jawaban satu feedback</small></div><span class="study-row-end">›</span></button>
     <button class="study-row tone-green" onclick="startQuiz('${l}','listening')"><span class="study-row-icon">🎧</span><div class="study-row-copy"><b>Listening Quiz</b><small>Dengar Jepang → pilih arti</small></div><span class="study-row-end">›</span></button>
-  </div>${l==='N4'?kitchenMenu():''}`;
+  </div>${l==='N4'?appliedUnits().map(appliedMenu).join(''):''}`;
 }
-function kitchenMenu(){
-  const u=window.TENKA_N4_KITCHEN;if(!u)return '';
-  const btn=(mode,title,sub,disabled=false)=>`<button class="study-row tone-cyan" onclick="openKitchen('${mode}')" ${disabled?'disabled':''}><div class="study-row-copy"><b>${htmlSafe(title)}</b><small>${htmlSafe(sub)}</small></div><span class="study-row-end">›</span></button>`;
+function appliedUnits(){return [window.TENKA_N4_KITCHEN,window.TENKA_N4_PLAN].filter(Boolean)}
+function appliedMenu(u){
+  const btn=(mode,title,sub,disabled=false)=>`<button class="study-row tone-cyan" onclick="openN4Practice('${u.id}','${mode}')" ${disabled?'disabled':''}><div class="study-row-copy"><b>${htmlSafe(title)}</b><small>${htmlSafe(sub)}</small></div><span class="study-row-end">›</span></button>`;
   const practice=mode=>{
     const key=`N4-${u.id}-${mode}`,n=state.progress.quizRuns[key]||0,audio=mode==='listening',blocked=audio&&(!state.settings.voice||!('speechSynthesis' in window));
-    return btn(mode,audio?'Simak pesan dari dapur':'Baca catatan kelas',blocked?(state.settings.voice?'Pemutar suara tidak tersedia di browser ini.':'Aktifkan suara di Setting untuk menyimak.'):`${u[mode].length} soal tanpa timer · ${n?`${n} sesi selesai · terbaik ${state.progress.best[key]}%`:'Belum dikerjakan'}`,blocked);
+    return btn(mode,audio?(u.listeningLabel||'Simak pesan dari dapur'):(u.readingLabel||'Baca catatan kelas'),blocked?(state.settings.voice?'Pemutar suara tidak tersedia di browser ini.':'Aktifkan suara di Setting untuk menyimak.'):`${u[mode].length} soal tanpa timer · ${n?`${n} sesi selesai · terbaik ${state.progress.best[key]}%`:'Belum dikerjakan'}`,blocked);
   };
-  return `<section aria-label="Unit dapur"><h3>${htmlSafe(u.title)}</h3><p>Ikuti instruksi dan cek hasilnya: apakah air harus dididihkan, atau sudah mendidih?</p><div class="study-list">${btn('cards','Pelajari kosakata dapur',`${u.vocab.length} kartu dari persiapan sampai beres-beres`)}${practice('reading')}${practice('listening')}</div></section>`;
+  return `<section aria-label="Unit ${htmlSafe(u.id)}"><h3>${htmlSafe(u.title)}</h3><p>${htmlSafe(u.intro||'Ikuti instruksi dan cek hasilnya: apakah air harus dididihkan, atau sudah mendidih?')}</p><div class="study-list">${btn('cards',u.cardsLabel||'Pelajari kosakata dapur',`${u.vocab.length} kartu ${u.deckHint||'dari persiapan sampai beres-beres'}`)}${practice('reading')}${practice('listening')}</div></section>`;
 }
-function openKitchen(mode){
-  const u=window.TENKA_N4_KITCHEN;if(!u||state.level!=='N4'||state.view!=='level')return;
+function openKitchen(mode){openN4Practice('dapur',mode)}
+function openN4Practice(id,mode){
+  const u=appliedUnits().find(unit=>unit.id===id);if(!u||state.level!=='N4'||state.view!=='level')return;
   if(mode==='cards'){
     const byId=new Map(allLevelCards('N4').map(c=>[c.id,c]));openCustomFlash(u.vocab.map(id=>byId.get(id)),'level','vocab');return;
   }
@@ -869,7 +870,7 @@ function setAudioSetting(key,value){if(key==='volume')value=Math.max(0,Math.min(
 function previewAudio(event){window.TENKA_AUDIO?.playEvent?.(event)}
 function resetProgress(){if(confirm('Reset semua progress belajar di perangkat ini?')){state.progress=defaultProgress();save();render();toast('Progress direset')}}
 
-Object.assign(window,{openKitchen,replayPassage,startGreeting,go,homePrimary,dailyStart,openLevel,openFlash,openReview,flipCard,rateCard,openGrammar,toggleGrammar,startGrammarQuiz,speakText,startQuiz,answerQuiz,startKaigoQuiz,startMedicalToolQuiz,openKaigoFlash,openKaigoCategory,setMedicalToolCategory,openMedicalToolFlash,openMedicalToolReview,openMedicalTool,stepMedicalTool,stepToolFlash,openHoukokuPractice,houkokuPick,houkokuRemove,houkokuDragStart,houkokuDrop,houkokuCheck,houkokuReset,houkokuShowResult,finishHoukoku,openHoukokuEssay,houkokuEssayReveal,houkokuEssayRevise,finishHoukokuEssay,openHandoffPractice,handoffNextSentence,handoffToQuestion,handoffAnswer,finishHandoff,openKakijun,animateStrokes,clearCanvas,toggleGuide,setSetting,setAudioSetting,previewAudio,resetProgress});
+Object.assign(window,{openN4Practice,openKitchen,replayPassage,startGreeting,go,homePrimary,dailyStart,openLevel,openFlash,openReview,flipCard,rateCard,openGrammar,toggleGrammar,startGrammarQuiz,speakText,startQuiz,answerQuiz,startKaigoQuiz,startMedicalToolQuiz,openKaigoFlash,openKaigoCategory,setMedicalToolCategory,openMedicalToolFlash,openMedicalToolReview,openMedicalTool,stepMedicalTool,stepToolFlash,openHoukokuPractice,houkokuPick,houkokuRemove,houkokuDragStart,houkokuDrop,houkokuCheck,houkokuReset,houkokuShowResult,finishHoukoku,openHoukokuEssay,houkokuEssayReveal,houkokuEssayRevise,finishHoukokuEssay,openHandoffPractice,handoffNextSentence,handoffToQuestion,handoffAnswer,finishHandoff,openKakijun,animateStrokes,clearCanvas,toggleGuide,setSetting,setAudioSetting,previewAudio,resetProgress});
 window.TENKA_CORE={state,render,dueCards,allLevelCards,allKaigoCards,allMedicalToolCards,allKaigoStudyCards,totalDue};
 window.TENKA_APP_VERSION=APP_VERSION;
 render();

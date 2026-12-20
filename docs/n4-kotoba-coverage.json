@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-12-20",
+  "checked": "2026-12-21",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "167 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "179 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -48,6 +48,12 @@
           "level": "N4",
           "topic": "続ける",
           "url": "https://jlptsensei.com/learn-japanese-vocabulary/%E7%B6%9A%E3%81%91%E3%82%8B-%E3%81%A4%E3%81%A5%E3%81%91%E3%82%8B-tsudzukeru-meaning/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "続ける",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
         }
       ],
       "practice": [
@@ -4061,6 +4067,324 @@
         "translated-result-review",
         "guided-kitchen-flashcards"
       ]
+    },
+    {
+      "cardId": "n4-v-168",
+      "term": "通る",
+      "role": "introduced",
+      "scope": "Tempat yang dilewati memakai を. 通る tidak berarti berhenti sebentar di sana; mampir dinyatakan dengan 寄る.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "通る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "通る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-169",
+      "term": "続く",
+      "role": "introduced",
+      "scope": "授業が続く menyoroti berlangsungnya kelas. 授業を続ける menyoroti orang yang meneruskan kelas itu.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "続く",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "続く",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-170",
+      "term": "伝える",
+      "role": "introduced",
+      "scope": "Isi pesan memakai を atau kutipan と; penerimanya に. 知らせる menekankan membuat orang tahu. Maknanya dapat beririsan saat memberi kabar.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "伝える",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "伝える",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-171",
+      "term": "伺う",
+      "role": "introduced",
+      "scope": "Bentuk rendah hati untuk tindakan diri sendiri atau pihak sendiri. Sebagai verba netral, 尋ねる berarti bertanya dan 訪ねる berarti berkunjung; jangan memakai 伺う untuk meninggikan tindakan guru.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "伺う",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "伺う",
+          "url": "https://bunpro.jp/ja/vocabs/1655"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-172",
+      "term": "受ける",
+      "role": "introduced",
+      "scope": "Dalam レッスンを受ける kita adalah peserta. 試験を受ける berarti mengikuti ujian; lulus dinyatakan dengan 試験に合格する.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "受ける",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "受ける",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N5",
+          "topic": "受ける",
+          "url": "https://bunpro.jp/ja/vocabs/%E5%8F%97%E3%81%91%E3%82%8B"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-173",
+      "term": "移る",
+      "role": "introduced",
+      "scope": "Orang atau kegiatan berpindah ke tujuan に. 移す dipakai bila seseorang memindahkan sesuatu, misalnya いすを隣の部屋に移す.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "移る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "移る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-174",
+      "term": "写す",
+      "role": "introduced",
+      "scope": "Yang disalin memakai を dan media tujuannya に. 写す di sini menghasilkan salinan. 移す juga dibaca うつす tetapi berarti memindahkan.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "写す",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "写す",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-175",
+      "term": "約束",
+      "role": "introduced",
+      "scope": "約束 melibatkan janji atau kesepakatan. 予定 bisa hanya rencana sendiri; untuk memesan tempat ke penyedia layanan gunakan 予約.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "約束",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "約束",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-176",
+      "term": "寄る",
+      "role": "introduced",
+      "scope": "Tempat yang disinggahi memakai に. 本屋の前を通る hanya mengatakan kita melewati depan toko; belum tentu mampir.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "寄る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "寄る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-177",
+      "term": "予定",
+      "role": "introduced",
+      "scope": "Bentuk kamus + 予定です menyatakan rencana. Rencana belum tentu janji dengan orang lain (約束) atau pemesanan (予約).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "予定",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "予定",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-178",
+      "term": "用意",
+      "role": "introduced",
+      "scope": "皿を用意する berarti menyiapkan piring. Tidak harus membeli piring baru. 予習 khusus untuk mempelajari bahan pelajaran sebelum kelas.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "用意",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "用意",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-179",
+      "term": "予約",
+      "role": "introduced",
+      "scope": "予約 membuat layanan atau tempat disediakan untuk kita. 行く予定です hanya menyatakan rencana pergi; tempatnya belum tentu dipesan.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "予約",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "予約",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
     }
   ],
   "remainingWork": [
@@ -4182,6 +4506,119 @@
         "bungkus",
         "belanja",
         "piring"
+      ]
+    },
+    {
+      "unitId": "jadwal-kelas",
+      "stage": "10A-70",
+      "objective": "Follow registration instructions, relay messages and distinguish a changed room, route or meeting place from an unchanged time.",
+      "sourcePages": [
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+      ],
+      "reviewedRows": [
+        {
+          "row": 176,
+          "cardId": "n4-v-168",
+          "term": "通る"
+        },
+        {
+          "row": 178,
+          "cardId": "n4-v-02",
+          "term": "続ける"
+        },
+        {
+          "row": 179,
+          "cardId": "n4-v-169",
+          "term": "続く"
+        },
+        {
+          "row": 185,
+          "cardId": "n4-v-170",
+          "term": "伝える"
+        },
+        {
+          "row": 189,
+          "cardId": "n4-v-171",
+          "term": "伺う"
+        },
+        {
+          "row": 190,
+          "cardId": "n4-v-172",
+          "term": "受ける"
+        },
+        {
+          "row": 192,
+          "cardId": "n4-v-173",
+          "term": "移る"
+        },
+        {
+          "row": 193,
+          "cardId": "n4-v-174",
+          "term": "写す"
+        },
+        {
+          "row": 202,
+          "cardId": "n4-v-175",
+          "term": "約束"
+        },
+        {
+          "row": 207,
+          "cardId": "n4-v-176",
+          "term": "寄る"
+        },
+        {
+          "row": 208,
+          "cardId": "n4-v-32",
+          "term": "予習"
+        },
+        {
+          "row": 209,
+          "cardId": "n4-v-177",
+          "term": "予定"
+        },
+        {
+          "row": 210,
+          "cardId": "n4-v-178",
+          "term": "用意"
+        },
+        {
+          "row": 211,
+          "cardId": "n4-v-179",
+          "term": "予約"
+        }
+      ],
+      "reused": [
+        "n4-v-151",
+        "n4-v-152",
+        "n4-v-137",
+        "n4-v-01",
+        "n4-v-82"
+      ],
+      "remainingRows175to212": [
+        180,
+        183,
+        184,
+        187,
+        191,
+        194,
+        197,
+        201,
+        203,
+        204,
+        206,
+        212
+      ],
+      "dispositions": "Rows 178 and 208 retain their canonical SRS IDs. Bunpro confirms the humble asking and visiting senses of 伺う. For 受ける, JLPT Sensei teaches taking a lesson or test; JapaneseTest4You lists the headword more broadly, and Bunpro assigns it N5. This unit practices the lesson/test sense and adds no N5 record.",
+      "reading": [
+        "ruang",
+        "daftar",
+        "rute"
+      ],
+      "listening": [
+        "terlambat",
+        "tempat",
+        "jemput"
       ]
     }
   ],

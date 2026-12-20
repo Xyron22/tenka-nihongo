@@ -6,7 +6,8 @@ const D=window.TENKA_DATA;if(!D?.jlpt?.N4)return;
 const legacy={
   'n4-v-01':{category:'Tindakan dan kelanjutan',exampleReading:'しごと に まにあいました。',note:'間に合う berarti sempat atau tiba sebelum batas waktu. Gunakan 仕事に間に合う. Bedakan 間に合わない (tidak sempat) dari ゆっくり (perlahan); bukan semua tindakan lambat pasti terlambat.',
     extraExample:'走りましたが、九時のバスには間に合いませんでした。',extraExampleReading:'はしりました が、くじ の ばす に は まにあいません でした。',extraExampleMeaning:'Saya sudah berlari, tetapi tetap tidak sempat naik bus pukul sembilan.'},
-  'n4-v-02':{category:'Tindakan dan kelanjutan',exampleReading:'べんきょう を つづけます。',note:'続ける ialah verba transitif: 勉強を続ける berarti melanjutkan belajar. 続く menyebut sesuatu berlanjut. どんどん menerangkan laju atau perkembangan, sedangkan 続ける menyebut tindakan melanjutkan.'}
+  'n4-v-02':{category:'Tindakan dan kelanjutan',exampleReading:'べんきょう を つづけます。',note:'続ける ialah verba transitif: 勉強を続ける berarti melanjutkan belajar. 続く menyebut sesuatu berlanjut. どんどん menerangkan laju atau perkembangan, sedangkan 続ける menyebut tindakan melanjutkan.',
+    extraExample:'休み時間が終わってから、先生は説明を続けました。',extraExampleReading:'やすみじかん が おわって から、せんせい は せつめい を つづけました。',extraExampleMeaning:'Setelah waktu istirahat selesai, guru melanjutkan penjelasannya.'}
 };
 for(const [id,fields] of Object.entries(legacy)){const c=D.jlpt.N4.vocab.find(v=>v.id===id);if(c)for(const [key,value] of Object.entries(fields))if(c[key]===undefined)c[key]=value;}
 const rows=[
@@ -2105,6 +2106,200 @@ const rows=[
   "extraExampleReading": "くつ が よごれない よう に、ここ で はきかえます。",
   "extraExampleMeaning": "Saya berganti sepatu di sini supaya sepatu saya tidak kotor.",
   "note": "服が汚れる menyoroti pakaian yang menjadi kotor. 服を汚す berarti seseorang atau sesuatu mengotorinya."
+},
+{
+  "id": "n4-v-168",
+  "term": "通る",
+  "reading": "とおる",
+  "meaning": "melewati suatu jalan atau tempat",
+  "category": "Jadwal dan pendaftaran",
+  "example": "学校へ行くバスは駅前を通ります。",
+  "exampleReading": "がっこう へ いく ばす は えきまえ を とおります。",
+  "exampleMeaning": "Bus yang menuju sekolah melewati depan stasiun.",
+  "extraExample": "西の門を通って、教室に来てください。",
+  "extraExampleReading": "にし の もん を とおって、きょうしつ に きて ください。",
+  "extraExampleMeaning": "Masuklah melalui gerbang barat untuk menuju ruang kelas.",
+  "note": "Tempat yang dilewati memakai を. 通る tidak berarti berhenti sebentar di sana; mampir dinyatakan dengan 寄る."
+},
+{
+  "id": "n4-v-169",
+  "term": "続く",
+  "reading": "つづく",
+  "meaning": "terus berlangsung",
+  "category": "Jadwal dan pendaftaran",
+  "example": "この料理教室は三月まで続きます。",
+  "exampleReading": "この りょうりきょうしつ は さんがつ まで つづきます。",
+  "exampleMeaning": "Kelas memasak ini berlangsung sampai Maret.",
+  "extraExample": "雨の日が三日続きました。",
+  "extraExampleReading": "あめ の ひ が みっか つづきました。",
+  "extraExampleMeaning": "Hari hujan berlangsung tiga hari berturut-turut.",
+  "note": "授業が続く menyoroti berlangsungnya kelas. 授業を続ける menyoroti orang yang meneruskan kelas itu.",
+  "quizAvoid": [
+    "n4-v-02"
+  ]
+},
+{
+  "id": "n4-v-170",
+  "term": "伝える",
+  "reading": "つたえる",
+  "meaning": "menyampaikan pesan",
+  "category": "Jadwal dan pendaftaran",
+  "example": "集合時間を友達に伝えました。",
+  "exampleReading": "しゅうごうじかん を ともだち に つたえました。",
+  "exampleMeaning": "Saya menyampaikan waktu berkumpul kepada teman.",
+  "extraExample": "先生に「五分遅れます」と伝えてください。",
+  "extraExampleReading": "せんせい に「ごふん おくれます」と つたえて ください。",
+  "extraExampleMeaning": "Tolong sampaikan kepada guru bahwa saya akan terlambat lima menit.",
+  "note": "Isi pesan memakai を atau kutipan と; penerimanya に. 知らせる menekankan membuat orang tahu. Maknanya dapat beririsan saat memberi kabar.",
+  "quizAvoid": [
+    "n4-v-119",
+    "n4-v-137"
+  ]
+},
+{
+  "id": "n4-v-171",
+  "term": "伺う",
+  "reading": "うかがう",
+  "meaning": "bertanya atau berkunjung dengan merendahkan diri",
+  "category": "Jadwal dan pendaftaran",
+  "example": "先生に、次の授業の時間を伺いました。",
+  "exampleReading": "せんせい に、つぎ の じゅぎょう の じかん を うかがいました。",
+  "exampleMeaning": "Saya menanyakan waktu pelajaran berikutnya kepada guru dengan sopan.",
+  "extraExample": "明日の午後、そちらに伺います。",
+  "extraExampleReading": "あした の ごご、そちら に うかがいます。",
+  "extraExampleMeaning": "Besok siang saya akan datang ke tempat Anda.",
+  "note": "Bentuk rendah hati untuk tindakan diri sendiri atau pihak sendiri. Sebagai verba netral, 尋ねる berarti bertanya dan 訪ねる berarti berkunjung; jangan memakai 伺う untuk meninggikan tindakan guru.",
+  "quizAvoid": [
+    "n4-v-151",
+    "n4-v-152",
+    "n4-v-176"
+  ]
+},
+{
+  "id": "n4-v-172",
+  "term": "受ける",
+  "reading": "うける",
+  "meaning": "mengikuti pelajaran atau menempuh ujian",
+  "category": "Jadwal dan pendaftaran",
+  "example": "土曜日にパン作りのレッスンを受けます。",
+  "exampleReading": "どようび に ぱんづくり の れっすん を うけます。",
+  "exampleMeaning": "Saya mengikuti pelajaran membuat roti pada hari Sabtu.",
+  "extraExample": "来月、日本語の試験を受けます。",
+  "extraExampleReading": "らいげつ、にほんご の しけん を うけます。",
+  "extraExampleMeaning": "Bulan depan saya akan menempuh ujian bahasa Jepang.",
+  "note": "Dalam レッスンを受ける kita adalah peserta. 試験を受ける berarti mengikuti ujian; lulus dinyatakan dengan 試験に合格する."
+},
+{
+  "id": "n4-v-173",
+  "term": "移る",
+  "reading": "うつる",
+  "meaning": "berpindah ke tempat lain",
+  "category": "Jadwal dan pendaftaran",
+  "example": "人数が増えたので、広い部屋に移りました。",
+  "exampleReading": "にんずう が ふえた ので、ひろい へや に うつりました。",
+  "exampleMeaning": "Karena jumlah peserta bertambah, kami pindah ke ruangan yang lebih luas.",
+  "extraExample": "食事のあと、庭から家の中に移りました。",
+  "extraExampleReading": "しょくじ の あと、にわ から いえ の なか に うつりました。",
+  "extraExampleMeaning": "Setelah makan, kami berpindah dari halaman ke dalam rumah.",
+  "note": "Orang atau kegiatan berpindah ke tujuan に. 移す dipakai bila seseorang memindahkan sesuatu, misalnya いすを隣の部屋に移す.",
+  "quizAvoid": [
+    "n4-v-93",
+    "n4-v-145",
+    "n4-v-161"
+  ]
+},
+{
+  "id": "n4-v-174",
+  "term": "写す",
+  "reading": "うつす",
+  "meaning": "menyalin tulisan atau gambar",
+  "category": "Jadwal dan pendaftaran",
+  "example": "黒板の予定をノートに写しました。",
+  "exampleReading": "こくばん の よてい を のーと に うつしました。",
+  "exampleMeaning": "Saya menyalin jadwal di papan tulis ke buku catatan.",
+  "extraExample": "地図を紙に写して、友達に渡しました。",
+  "extraExampleReading": "ちず を かみ に うつして、ともだち に わたしました。",
+  "extraExampleMeaning": "Saya menyalin peta ke kertas lalu memberikannya kepada teman.",
+  "note": "Yang disalin memakai を dan media tujuannya に. 写す di sini menghasilkan salinan. 移す juga dibaca うつす tetapi berarti memindahkan."
+},
+{
+  "id": "n4-v-175",
+  "term": "約束",
+  "reading": "やくそく",
+  "meaning": "janji atau kesepakatan dengan seseorang",
+  "category": "Jadwal dan pendaftaran",
+  "example": "友達と一緒に料理を作る約束をしました。",
+  "exampleReading": "ともだち と いっしょ に りょうり を つくる やくそく を しました。",
+  "exampleMeaning": "Saya berjanji dengan teman untuk memasak bersama.",
+  "extraExample": "十時に駅で会う約束です。",
+  "extraExampleReading": "じゅうじ に えき で あう やくそく です。",
+  "extraExampleMeaning": "Kami sudah berjanji untuk bertemu di stasiun pukul sepuluh.",
+  "note": "約束 melibatkan janji atau kesepakatan. 予定 bisa hanya rencana sendiri; untuk memesan tempat ke penyedia layanan gunakan 予約.",
+  "quizGroup": "class-arrangements"
+},
+{
+  "id": "n4-v-176",
+  "term": "寄る",
+  "reading": "よる",
+  "meaning": "mampir sebentar",
+  "category": "Jadwal dan pendaftaran",
+  "example": "教室へ行く前に、受付に寄ってください。",
+  "exampleReading": "きょうしつ へ いく まえ に、うけつけ に よって ください。",
+  "exampleMeaning": "Sebelum ke ruang kelas, mampirlah ke meja pendaftaran.",
+  "extraExample": "帰りに本屋に寄りました。",
+  "extraExampleReading": "かえり に ほんや に よりました。",
+  "extraExampleMeaning": "Dalam perjalanan pulang saya mampir ke toko buku.",
+  "note": "Tempat yang disinggahi memakai に. 本屋の前を通る hanya mengatakan kita melewati depan toko; belum tentu mampir.",
+  "quizAvoid": [
+    "n4-v-152"
+  ]
+},
+{
+  "id": "n4-v-177",
+  "term": "予定",
+  "reading": "よてい",
+  "meaning": "rencana atau jadwal",
+  "category": "Jadwal dan pendaftaran",
+  "example": "次の料理教室では魚を焼く予定です。",
+  "exampleReading": "つぎ の りょうりきょうしつ で は さかな を やく よてい です。",
+  "exampleMeaning": "Di kelas memasak berikutnya kami berencana memanggang ikan.",
+  "extraExample": "土曜日の予定が変わりました。",
+  "extraExampleReading": "どようび の よてい が かわりました。",
+  "extraExampleMeaning": "Rencana untuk hari Sabtu berubah.",
+  "note": "Bentuk kamus + 予定です menyatakan rencana. Rencana belum tentu janji dengan orang lain (約束) atau pemesanan (予約).",
+  "quizGroup": "class-arrangements"
+},
+{
+  "id": "n4-v-178",
+  "term": "用意",
+  "reading": "ようい",
+  "meaning": "persiapan / menyiapkan yang diperlukan",
+  "category": "Jadwal dan pendaftaran",
+  "example": "先生が人数分の皿を用意しました。",
+  "exampleReading": "せんせい が にんずうぶん の さら を ようい しました。",
+  "exampleMeaning": "Guru menyiapkan piring sejumlah peserta.",
+  "extraExample": "出かける用意ができました。",
+  "extraExampleReading": "でかける ようい が できました。",
+  "extraExampleMeaning": "Saya sudah siap untuk berangkat.",
+  "note": "皿を用意する berarti menyiapkan piring. Tidak harus membeli piring baru. 予習 khusus untuk mempelajari bahan pelajaran sebelum kelas.",
+  "quizAvoid": [
+    "n4-v-32"
+  ]
+},
+{
+  "id": "n4-v-179",
+  "term": "予約",
+  "reading": "よやく",
+  "meaning": "reservasi / memesan tempat atau layanan",
+  "category": "Jadwal dan pendaftaran",
+  "example": "電話で来週の料理教室を予約しました。",
+  "exampleReading": "でんわ で らいしゅう の りょうりきょうしつ を よやく しました。",
+  "exampleMeaning": "Saya memesan tempat di kelas memasak minggu depan lewat telepon.",
+  "extraExample": "店に電話して、四人分の席を予約します。",
+  "extraExampleReading": "みせ に でんわ して、よにんぶん の せき を よやく します。",
+  "extraExampleMeaning": "Saya menelepon restoran untuk memesan tempat duduk bagi empat orang.",
+  "note": "予約 membuat layanan atau tempat disediakan untuk kita. 行く予定です hanya menyatakan rencana pergi; tempatnya belum tentu dipesan.",
+  "quizGroup": "class-arrangements"
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
@@ -2112,6 +2307,7 @@ for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)O
 const stop=new Set(['yang','atau','dari','untuk','dengan','secara','dalam','menurut','pembicara']);
 function allowed(a,b){
   if(a.id===b.id||(a.term||a.kanji)===(b.term||b.kanji)||a.quizGroup&&a.quizGroup===b.quizGroup)return false;
+  if(a.quizAvoid?.includes(b.id)||b.quizAvoid?.includes(a.id))return false;
   if(a.reading&&b.reading&&primaryReading(a)===primaryReading(b))return false;
   const words=c=>{
     const gloss=String(c.meaning||'').toLowerCase().replace(/\([^)]*\)/g,' ').trim();
@@ -2236,6 +2432,130 @@ window.TENKA_N4_KITCHEN={
         "Satu piring biru."
       ],
       "why": "一枚 menghitung piring biru yang pecah. Instruksi terakhir menyebut warna dan jumlah yang berbeda: 白い皿を六枚."
+    }
+  ]
+};
+window.TENKA_N4_PLAN={
+  "id": "jadwal-kelas",
+  "title": "Mendaftar kelas dan mengikuti perubahan jadwal",
+  "intro": "Bedakan rencana, janji, dan reservasi. Lalu cari informasi yang berubah dan yang tetap.",
+  "cardsLabel": "Pelajari kosakata jadwal",
+  "readingLabel": "Baca pengumuman kelas",
+  "listeningLabel": "Simak pesan tentang jadwal",
+  "deckHint": "dari memesan tempat sampai tiba di kelas",
+  "vocab": [
+    "n4-v-177",
+    "n4-v-175",
+    "n4-v-179",
+    "n4-v-172",
+    "n4-v-32",
+    "n4-v-178",
+    "n4-v-151",
+    "n4-v-152",
+    "n4-v-171",
+    "n4-v-137",
+    "n4-v-170",
+    "n4-v-174",
+    "n4-v-168",
+    "n4-v-176",
+    "n4-v-173",
+    "n4-v-01",
+    "n4-v-82",
+    "n4-v-02",
+    "n4-v-169"
+  ],
+  "reading": [
+    {
+      "id": "ruang",
+      "title": "Pengumuman hari Sabtu",
+      "jp": "土曜日の料理教室は、一階の部屋から二階の部屋に移ります。始まる時間は十時のままです。予約した人は、二階へ直接来てください。",
+      "kana": "どようび の りょうりきょうしつ は、いっかい の へや から にかい の へや に うつります。はじまる じかん は じゅうじ の まま です。よやく した ひと は、にかい へ ちょくせつ きて ください。",
+      "idn": "Kelas memasak hari Sabtu pindah dari lantai satu ke lantai dua. Jam mulainya tetap pukul sepuluh. Peserta yang sudah memesan tempat diminta langsung ke lantai dua.",
+      "question": "Kamu sudah terdaftar. Ke mana kamu harus pergi agar siap saat kelas dimulai?",
+      "correct": "Langsung ke lantai dua untuk kelas pukul sepuluh.",
+      "wrong": [
+        "Ke lantai satu pukul sepuluh untuk menunggu guru.",
+        "Ke lantai dua pukul sebelas karena kelas diundur.",
+        "Ke lantai satu untuk memesan tempat lagi."
+      ],
+      "why": "一階から二階に移ります memberi lokasi baru. 十時のまま berarti jamnya tetap sepuluh; 直接 berarti langsung."
+    },
+    {
+      "id": "daftar",
+      "title": "Cara memesan tempat",
+      "jp": "日曜日のクラスに参加したい方は、金曜日の午後五時までに、メールでお名前をお知らせください。お金は日曜日に教室で払ってください。",
+      "kana": "にちようび の くらす に さんか したい かた は、きんようび の ごご ごじ まで に、めーる で おなまえ を おしらせ ください。おかね は にちようび に きょうしつ で はらって ください。",
+      "idn": "Yang ingin mengikuti kelas Minggu diminta mengirimkan nama lewat surel paling lambat Jumat pukul lima sore. Pembayaran dilakukan hari Minggu di kelas.",
+      "question": "Apa yang harus dilakukan paling lambat Jumat pukul lima sore?",
+      "correct": "Mengirimkan nama lewat surel.",
+      "wrong": [
+        "Membayar di ruang kelas.",
+        "Mengirim bukti pembayaran lewat surel.",
+        "Datang ke meja pendaftaran untuk membayar."
+      ],
+      "why": "金曜日の午後五時までに membatasi pengiriman nama melalui メール. Kalimat kedua menetapkan hari Minggu untuk pembayaran."
+    },
+    {
+      "id": "rute",
+      "title": "Petunjuk masuk gedung",
+      "jp": "今日は東の門が閉まっています。西の門を通ってください。二階の受付で名前を書いてから、三階の教室へ来てください。",
+      "kana": "きょう は ひがし の もん が しまって います。にし の もん を とおって ください。にかい の うけつけ で なまえ を かいて から、さんがい の きょうしつ へ きて ください。",
+      "idn": "Hari ini gerbang timur tertutup. Lewatlah gerbang barat. Setelah menuliskan nama di meja pendaftaran lantai dua, datanglah ke kelas di lantai tiga.",
+      "question": "Urutan mana yang sesuai petunjuk?",
+      "correct": "Gerbang barat, daftar di lantai dua, lalu ke lantai tiga.",
+      "wrong": [
+        "Gerbang timur, daftar di lantai dua, lalu ke lantai tiga.",
+        "Gerbang barat, langsung ke lantai tiga tanpa mendaftar.",
+        "Gerbang barat, daftar di lantai tiga, lalu ke lantai dua."
+      ],
+      "why": "西の門 menetapkan gerbang barat. 名前を書いてから menempatkan pendaftaran di lantai dua sebelum naik ke ruang kelas."
+    }
+  ],
+  "listening": [
+    {
+      "id": "terlambat",
+      "title": "Pesan dari teman",
+      "jp": "すみません。先生に伝えてください。電車が遅れているので、十分ほど遅れます。私を待たないで、先に始めてください。",
+      "kana": "すみません。せんせい に つたえて ください。でんしゃ が おくれて いる ので、じゅっぷん ほど おくれます。わたし を またないで、さき に はじめて ください。",
+      "idn": "Maaf, tolong sampaikan kepada guru. Karena keretanya terlambat, saya akan datang terlambat sekitar sepuluh menit. Silakan mulai dahulu tanpa menunggu saya.",
+      "question": "Pesan apa yang perlu diteruskan kepada guru?",
+      "correct": "Mulai kelas tanpa menunggu peserta yang terlambat.",
+      "wrong": [
+        "Tunda kelas sepuluh menit sampai peserta tiba.",
+        "Tunggu peserta itu di stasiun.",
+        "Batalkan tempatnya karena ia tidak akan hadir."
+      ],
+      "why": "遅れます berarti akan terlambat, bukan batal datang. 待たないで、先に始めてください meminta kelas dimulai dahulu."
+    },
+    {
+      "id": "tempat",
+      "title": "Jawaban dari petugas",
+      "jp": "明日の午前のクラスは、あと一人だけ入れます。午後二時のクラスは、まだ二人入れます。お二人で一緒に受けるなら、午後はいかがですか。",
+      "kana": "あした の ごぜん の くらす は、あと ひとり だけ はいれます。ごご にじ の くらす は、まだ ふたり はいれます。おふたり で いっしょ に うける なら、ごご は いかが です か。",
+      "idn": "Kelas pagi besok hanya punya satu tempat tersisa. Kelas pukul dua siang masih bisa menerima dua orang. Kalau ingin ikut berdua, bagaimana kalau memilih sesi siang?",
+      "question": "Kamu dan teman ingin mengikuti sesi yang sama. Pilihan apa yang ditawarkan?",
+      "correct": "Keduanya ikut kelas pukul dua siang.",
+      "wrong": [
+        "Keduanya ikut kelas pagi.",
+        "Yang satu ikut pagi dan yang lain ikut siang.",
+        "Datang pagi tanpa mendaftar karena masih ada dua tempat."
+      ],
+      "why": "あと一人だけ membatasi sesi pagi pada satu orang. 午後二時 dan まだ二人 menyebut sesi yang masih dapat menerima keduanya."
+    },
+    {
+      "id": "jemput",
+      "title": "Pesan sebelum bertemu",
+      "jp": "駅の前で九時に会う約束でしたね。でも、駅の前は今、工事中です。時間は変えずに、駅の中の本屋の前で会いましょう。",
+      "kana": "えき の まえ で くじ に あう やくそく でした ね。でも、えき の まえ は いま、こうじちゅう です。じかん は かえず に、えき の なか の ほんや の まえ で あいましょう。",
+      "idn": "Kita tadinya berjanji bertemu di depan stasiun pukul sembilan. Namun, sekarang di depan stasiun sedang ada pekerjaan konstruksi. Jamnya tetap; mari bertemu di depan toko buku yang ada di dalam stasiun.",
+      "question": "Di mana dan kapan kalian akhirnya akan bertemu?",
+      "correct": "Pukul sembilan di depan toko buku di dalam stasiun.",
+      "wrong": [
+        "Pukul sembilan di depan stasiun.",
+        "Pukul sepuluh di depan toko buku di dalam stasiun.",
+        "Pukul sembilan di dalam toko buku di luar stasiun."
+      ],
+      "why": "約束でした menyebut janji semula. 時間は変えずに mempertahankan pukul sembilan, sementara 駅の中の本屋の前 menentukan titik temu baru."
     }
   ]
 };

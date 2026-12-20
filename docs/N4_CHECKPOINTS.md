@@ -599,3 +599,21 @@ The two comprehension modes are untimed, with one keyed answer and three distrac
 **Validation and scope:** `node tests/n4-kitchen-unit.js` tests real app paths, answer evidence, full/replayed kana without answer leakage, no time limit, reload, and old progress. It runs inside the existing N4 lexical CI gate. `bash scripts/check-local.sh` is the full syntax/regression gate. The N4 Chromium browser audit exercises the actual controls on five widths (320–1440 px). Speech interception verifies the requested Japanese text, not sound on a physical device. The [PR checks](https://github.com/Xyron22/tenka-nihongo/pull/16/checks) must pass on this checkout’s commit before advancing.
 
 **Adaptive batch:** the earlier combined class plan did not reach a testable checkpoint. This independently usable kitchen portion adds 12 words and six decisions; the booking portion is deferred, not marked done. Twelve specific rows in 175–212 are mapped; 26 await reconciliation, starting at 176 通る (some may already exist). Do not treat the end row or the counts as level completion.
+
+[Stage 69 passed on `5b77ccf`](https://github.com/Xyron22/tenka-nihongo/actions/runs/50547192505/job/155967918074): all 167 cards, 522 written/listening sessions and five Chromium widths; deployment skipped.
+
+## Stage 10A-70 — Mendaftar kelas dan mengikuti perubahan jadwal
+
+**Path:** JLPT → N4 → Mendaftar kelas dan mengikuti perubahan jadwal. Learn nineteen words in sequence, then read a registration notice or listen to a separate message. The twelve new cards (`n4-v-168`–`n4-v-179`) have 24 original examples with kana, Indonesian translations and usage contrasts. Seven earlier cards retain their SRS keys; 続ける gains one extra example, paired with the new 続く.
+
+| Skill | What the learner decides |
+| --- | --- |
+| Make arrangements | Choose between a plan (予定), an agreement with someone (約束) and a booking (予約); distinguish 受ける from passing an exam, and 伺う from the neutral asking and visiting verbs. |
+| Read three notices | Identify a new room when the time stays the same, separate the registration deadline from the payment day, and follow the order of gate, reception and classroom. |
+| Understand three different messages | Relay a request from a late participant, choose a session with enough places for two and identify the new meeting place at the original time. |
+
+**Review:** fourteen rows in the [source ledger](n4-kotoba-coverage.json) now map to twelve new cards and two existing cards (続ける and 予習). Five other earlier cards support this study sequence. JLPT Sensei and JapaneseTest4You were compared by headword and reading; Bunpro provides the second N4 reference for 伺う. For 受ける, the lesson/test usage is explicit in JLPT Sensei; JapaneseTest4You's broader gloss is not independent evidence of that particular sense. Bunpro classifies the word as N5. No N5 card or level status changes. Source comparison and editorial review were performed by the same contributor.
+
+**Validation:** `node tests/n4-class-plan.js` checks the keyed answers against Japanese clues, hidden transcripts, kana replay, old SRS records, and different scores after reload. The existing kitchen regression protects its original keys. `bash scripts/check-local.sh` runs the syntax and regression suite. The N4 Chromium audit opens each unit, exercises the twelve passages at five phone-to-laptop widths and reloads four distinct score records. Speech interception checks the requested utterance rather than audible output on a physical device. Accept the unit only after the [PR check for its exact commit](https://github.com/Xyron22/tenka-nihongo/pull/16/checks) passes.
+
+**Next:** twelve rows within the 175–212 window remain, beginning at 180 捕まえる. Verify existing cards first; group remaining words by a real learning objective. The two older level disagreements, wider vocabulary/Kanji coverage, unseen passages and integrated assessment remain open. See [roadmap](PROJECT_ROADMAP.md) for throughput and scope.
