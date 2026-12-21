@@ -245,7 +245,7 @@ function level(){
     <button class="study-row tone-green" onclick="startQuiz('${l}','listening')"><span class="study-row-icon">🎧</span><div class="study-row-copy"><b>Listening Quiz</b><small>Dengar Jepang → pilih arti</small></div><span class="study-row-end">›</span></button>
   </div>${l==='N4'?appliedUnits().map(appliedMenu).join(''):''}`;
 }
-function appliedUnits(){return [window.TENKA_N4_KITCHEN,window.TENKA_N4_PLAN].filter(Boolean)}
+function appliedUnits(){return [window.TENKA_N4_KITCHEN,window.TENKA_N4_PLAN,window.TENKA_N4_PARK].filter(Boolean)}
 function appliedMenu(u){
   const btn=(mode,title,sub,disabled=false)=>`<button class="study-row tone-cyan" onclick="openN4Practice('${u.id}','${mode}')" ${disabled?'disabled':''}><div class="study-row-copy"><b>${htmlSafe(title)}</b><small>${htmlSafe(sub)}</small></div><span class="study-row-end">›</span></button>`;
   const practice=mode=>{

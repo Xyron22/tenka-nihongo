@@ -2300,6 +2300,193 @@ const rows=[
   "extraExampleMeaning": "Saya menelepon restoran untuk memesan tempat duduk bagi empat orang.",
   "note": "予約 membuat layanan atau tempat disediakan untuk kita. 行く予定です hanya menyatakan rencana pergi; tempatnya belum tentu dipesan.",
   "quizGroup": "class-arrangements"
+},
+{
+  "id": "n4-v-180",
+  "term": "捕まえる",
+  "reading": "つかまえる",
+  "meaning": "menangkap",
+  "category": "Kegiatan di taman",
+  "example": "子どもたちは公園で虫を捕まえました。",
+  "exampleReading": "こどもたち は こうえん で むし を つかまえました。",
+  "exampleMeaning": "Anak-anak menangkap serangga di taman.",
+  "extraExample": "庭に入った犬を父が捕まえました。",
+  "extraExampleReading": "にわ に はいった いぬ を ちち が つかまえました。",
+  "extraExampleMeaning": "Ayah menangkap anjing yang masuk ke halaman.",
+  "note": "Yang ditangkap ditandai を. 捕まえる tidak menyebut alat yang dipakai; 釣る khusus untuk memancing dalam konteks ikan.",
+  "quizAvoid": [
+    "n4-v-182"
+  ]
+},
+{
+  "id": "n4-v-181",
+  "term": "連れる",
+  "reading": "つれる",
+  "meaning": "membawa seseorang ikut bersama",
+  "category": "Kegiatan di taman",
+  "example": "母は弟を連れて公園に来ました。",
+  "exampleReading": "はは は おとうと を つれて こうえん に きました。",
+  "exampleMeaning": "Ibu datang ke taman bersama adik laki-laki saya yang diajaknya.",
+  "extraExample": "犬を連れて散歩に行きます。",
+  "extraExampleReading": "いぬ を つれて さんぽ に いきます。",
+  "extraExampleMeaning": "Saya pergi berjalan-jalan sambil membawa anjing.",
+  "note": "Orang atau hewan yang diajak memakai を. Untuk membawa barang ke suatu tempat, gunakan 持って行く.",
+  "quizAvoid": [
+    "n4-v-92",
+    "n4-v-154"
+  ]
+},
+{
+  "id": "n4-v-182",
+  "term": "釣る",
+  "reading": "つる",
+  "meaning": "memancing ikan",
+  "category": "Kegiatan di taman",
+  "example": "朝、池で小さな魚を釣りました。",
+  "exampleReading": "あさ、いけ で ちいさな さかな を つりました。",
+  "exampleMeaning": "Pagi tadi saya mendapat ikan kecil dengan memancing di kolam.",
+  "extraExample": "兄は川で魚を釣るのが好きです。",
+  "extraExampleReading": "あに は かわ で さかな を つる の が すき です。",
+  "extraExampleMeaning": "Kakak laki-laki saya suka memancing ikan di sungai.",
+  "note": "川で魚を釣る menyebut lokasi dengan で dan sasaran dengan を. 魚を捕まえる dapat berarti menangkap ikan dengan cara lain juga."
+},
+{
+  "id": "n4-v-183",
+  "term": "植える",
+  "reading": "うえる",
+  "meaning": "menanam",
+  "category": "Kegiatan di taman",
+  "example": "公園の入り口に花を植えました。",
+  "exampleReading": "こうえん の いりぐち に はな を うえました。",
+  "exampleMeaning": "Kami menanam bunga di pintu masuk taman.",
+  "extraExample": "春になったら、庭に小さな木を植えます。",
+  "extraExampleReading": "はる に なったら、にわ に ちいさな き を うえます。",
+  "extraExampleMeaning": "Kalau musim semi tiba, saya akan menanam pohon kecil di halaman.",
+  "note": "花を植える adalah tindakan menanam. 花が咲く berarti bunganya mekar; penyiraman setelah menanam disebut 水をやる."
+},
+{
+  "id": "n4-v-184",
+  "term": "打つ",
+  "reading": "うつ",
+  "meaning": "memukul atau mengetuk",
+  "category": "Kegiatan di taman",
+  "example": "妹はバットでボールを打ちました。",
+  "exampleReading": "いもうと は ばっと で ぼーる を うちました。",
+  "exampleMeaning": "Adik perempuan saya memukul bola dengan pemukul bisbol.",
+  "extraExample": "お祭りで子どもたちが太鼓を打ちます。",
+  "extraExampleReading": "おまつり で こどもたち が たいこ を うちます。",
+  "extraExampleMeaning": "Saat festival, anak-anak menabuh drum.",
+  "note": "Yang dipukul memakai を; alat memakai で. ボールを打つ berarti memukul bola, berbeda dari ボールを投げる (melempar)."
+},
+{
+  "id": "n4-v-185",
+  "term": "別れる",
+  "reading": "わかれる",
+  "meaning": "berpisah dengan seseorang",
+  "category": "Kegiatan di taman",
+  "example": "公園の出口で友達と別れました。",
+  "exampleReading": "こうえん の でぐち で ともだち と わかれました。",
+  "exampleMeaning": "Saya berpisah dengan teman di pintu keluar taman.",
+  "extraExample": "駅で姉と別れて、一人で家に帰りました。",
+  "extraExampleReading": "えき で あね と わかれて、ひとり で いえ に かえりました。",
+  "extraExampleMeaning": "Saya berpisah dengan kakak perempuan di stasiun lalu pulang sendiri.",
+  "note": "友達と別れる di tempat tertentu biasanya berarti mengambil jalan masing-masing; tidak otomatis berarti persahabatan berakhir."
+},
+{
+  "id": "n4-v-186",
+  "term": "笑う",
+  "reading": "わらう",
+  "meaning": "tertawa atau tersenyum",
+  "category": "Kegiatan di taman",
+  "example": "弟の話がおもしろくて、みんなで笑いました。",
+  "exampleReading": "おとうと の はなし が おもしろくて、みんな で わらいました。",
+  "exampleMeaning": "Cerita adik laki-laki saya lucu sehingga kami semua tertawa.",
+  "extraExample": "赤ちゃんが母の顔を見て笑いました。",
+  "extraExampleReading": "あかちゃん が はは の かお を みて わらいました。",
+  "extraExampleMeaning": "Bayi itu tersenyum ketika melihat wajah ibunya.",
+  "note": "笑う menggambarkan ekspresi. 喜ぶ menekankan rasa senang terhadap sesuatu, meskipun orang itu tidak tertawa.",
+  "quizAvoid": [
+    "n4-v-190"
+  ]
+},
+{
+  "id": "n4-v-187",
+  "term": "役に立つ",
+  "reading": "やくにたつ",
+  "meaning": "berguna atau bermanfaat",
+  "category": "Kegiatan di taman",
+  "example": "公園の地図が道を探すのに役に立ちました。",
+  "exampleReading": "こうえん の ちず が みち を さがす の に やく に たちました。",
+  "exampleMeaning": "Peta taman berguna untuk menemukan jalan.",
+  "extraExample": "この言葉は旅行のときに役に立ちます。",
+  "extraExampleReading": "この ことば は りょこう の とき に やく に たちます。",
+  "extraExampleMeaning": "Ungkapan ini berguna saat bepergian.",
+  "note": "Yang berguna ditandai が. 道を探すのに menyatakan tujuannya. 手伝う berarti seseorang melakukan sesuatu untuk membantu.",
+  "quizAvoid": [
+    "n4-v-153"
+  ]
+},
+{
+  "id": "n4-v-188",
+  "term": "止む",
+  "reading": "やむ",
+  "meaning": "reda atau berhenti (hujan, angin, dan sejenisnya)",
+  "category": "Kegiatan di taman",
+  "example": "雨が止んでから、外に出ました。",
+  "exampleReading": "あめ が やんで から、そと に でました。",
+  "exampleMeaning": "Kami keluar setelah hujan berhenti.",
+  "extraExample": "夜になって、強い風が止みました。",
+  "extraExampleReading": "よる に なって、つよい かぜ が やみました。",
+  "extraExampleMeaning": "Ketika malam tiba, angin kencang berhenti bertiup.",
+  "note": "雨が止む menyoroti hujan yang berhenti sendiri. Untuk kendaraan yang berhenti gunakan 止まる; untuk tindakan menghentikan sesuatu gunakan 止める.",
+  "quizAvoid": [
+    "n4-v-156"
+  ]
+},
+{
+  "id": "n4-v-189",
+  "term": "痩せる",
+  "reading": "やせる",
+  "meaning": "menjadi lebih kurus",
+  "category": "Perubahan keadaan",
+  "example": "昔うちにいた猫は、年を取って少し痩せました。",
+  "exampleReading": "むかし うち に いた ねこ は、とし を とって すこし やせました。",
+  "exampleMeaning": "Kucing yang dulu kami pelihara menjadi sedikit lebih kurus ketika menua.",
+  "extraExample": "去年より少し痩せて、ズボンがゆるくなりました。",
+  "extraExampleReading": "きょねん より すこし やせて、ずぼん が ゆるく なりました。",
+  "extraExampleMeaning": "Saya sedikit lebih kurus dibanding tahun lalu, sehingga celana saya menjadi longgar.",
+  "note": "痩せる menyatakan perubahan; 痩せている menggambarkan keadaan. Kata ini sendiri tidak mengatakan penyebabnya atau apakah perubahan itu diinginkan."
+},
+{
+  "id": "n4-v-190",
+  "term": "喜ぶ",
+  "reading": "よろこぶ",
+  "meaning": "merasa gembira atas sesuatu",
+  "category": "Kegiatan di taman",
+  "example": "妹は初めて魚が釣れて、とても喜びました。",
+  "exampleReading": "いもうと は はじめて さかな が つれて、とても よろこびました。",
+  "exampleMeaning": "Adik perempuan saya sangat gembira karena untuk pertama kalinya berhasil memancing ikan.",
+  "extraExample": "祖父は私が送った写真を見て喜びました。",
+  "extraExampleReading": "そふ は わたし が おくった しゃしん を みて よろこびました。",
+  "extraExampleMeaning": "Kakek senang melihat foto yang saya kirim.",
+  "note": "喜ぶ ialah verba untuk reaksi gembira. うれしい ialah adjektiva; 私はうれしいです mengungkapkan perasaan sendiri secara langsung."
+},
+{
+  "id": "n4-v-191",
+  "term": "揺れる",
+  "reading": "ゆれる",
+  "meaning": "bergoyang atau berguncang",
+  "category": "Kegiatan di taman",
+  "example": "風で木の枝が揺れています。",
+  "exampleReading": "かぜ で き の えだ が ゆれて います。",
+  "exampleMeaning": "Dahan pohon bergoyang tertiup angin.",
+  "extraExample": "バスが大きく揺れて、目が覚めました。",
+  "extraExampleReading": "ばす が おおきく ゆれて、め が さめました。",
+  "extraExampleMeaning": "Bus berguncang kuat dan saya pun terbangun.",
+  "note": "枝が揺れる berfokus pada dahan yang bergoyang; 枝を揺らす berarti seseorang atau sesuatu menggoyangkan dahan.",
+  "quizAvoid": [
+    "n4-v-161"
+  ]
 }
 ];
 for(const row of rows){const old=D.jlpt.N4.vocab.find(v=>v.id===row.id);if(old)Object.assign(old,row);else D.jlpt.N4.vocab.push(row);}
@@ -2556,6 +2743,124 @@ window.TENKA_N4_PLAN={
         "Pukul sembilan di dalam toko buku di luar stasiun."
       ],
       "why": "約束でした menyebut janji semula. 時間は変えずに mempertahankan pukul sembilan, sementara 駅の中の本屋の前 menentukan titik temu baru."
+    }
+  ]
+};
+window.TENKA_N4_PARK={
+  "id": "taman",
+  "title": "Sehari di taman kota",
+  "intro": "Baca aturan kegiatan dan simak pesan teman. Perhatikan siapa yang ikut, urutan kegiatan, dan apa yang berubah saat hujan.",
+  "cardsLabel": "Pelajari kosakata taman",
+  "readingLabel": "Baca pengumuman taman",
+  "listeningLabel": "Simak pesan dari taman",
+  "deckHint": "untuk memahami kegiatan dan perubahan di taman",
+  "vocab": [
+    "n4-v-181",
+    "n4-v-177",
+    "n4-v-187",
+    "n4-v-183",
+    "n4-v-188",
+    "n4-v-178",
+    "n4-v-180",
+    "n4-v-182",
+    "n4-v-184",
+    "n4-v-191",
+    "n4-v-186",
+    "n4-v-190",
+    "n4-v-185"
+  ],
+  "reading": [
+    {
+      "id": "kebun",
+      "title": "Pengumuman kelompok kebun",
+      "jp": "日曜日は十時に公園の入口に集まってください。晴れたら、まず花を植えて、そのあとで名前を書いた紙を花のそばに置きます。雨なら、花は植えません。中の部屋で紙だけ作ります。",
+      "kana": "にちようび は じゅうじ に こうえん の いりぐち に あつまって ください。はれたら、まず はな を うえて、その あと で なまえ を かいた かみ を はな の そば に おきます。あめ なら、はな は うえません。なか の へや で かみ だけ つくります。",
+      "idn": "Hari Minggu berkumpullah di pintu masuk taman pukul sepuluh. Jika cerah, tanam bunga dahulu lalu letakkan kertas bertuliskan nama di dekat bunga. Jika hujan, kita hanya membuat kertas nama di dalam ruangan tanpa menanam bunga.",
+      "question": "Hari Minggu turun hujan. Kegiatan mana yang tetap dilakukan?",
+      "correct": "Membuat kertas nama di dalam ruangan.",
+      "wrong": [
+        "Menanam bunga di dekat pintu masuk.",
+        "Meletakkan kertas di dekat bunga setelah menanam.",
+        "Mengganti jam berkumpul menjadi siang."
+      ],
+      "why": "雨なら membatasi petunjuk terakhir pada hari hujan. 花は植えません dan 紙だけ berarti tidak menanam dan hanya membuat kertas nama."
+    },
+    {
+      "id": "kolam",
+      "title": "Papan di dekat kolam",
+      "jp": "池で魚を釣りたい人は、先に入口で黄色い紙をもらってください。紙は池のそばの係の人に渡します。子どもは大人と一緒に来てください。見るだけの人は、紙はいりません。",
+      "kana": "いけ で さかな を つりたい ひと は、さき に いりぐち で きいろい かみ を もらって ください。かみ は いけ の そば の かかり の ひと に わたします。こども は おとな と いっしょ に きて ください。みる だけ の ひと は、かみ は いりません。",
+      "idn": "Orang yang ingin memancing perlu mengambil kertas kuning dahulu di pintu masuk, lalu memberikannya kepada petugas di dekat kolam. Anak-anak datang bersama orang dewasa. Pengunjung yang hanya menonton tidak perlu mengambil kertas.",
+      "question": "Seorang dewasa ingin memancing. Apa yang harus ia lakukan?",
+      "correct": "Ambil kertas kuning di pintu masuk, lalu serahkan kepada petugas kolam.",
+      "wrong": [
+        "Ambil kertas kuning di kolam dan serahkan di pintu masuk.",
+        "Langsung memancing karena kertas hanya untuk anak-anak.",
+        "Ambil kertas sesudah selesai memancing."
+      ],
+      "why": "先に入口で menunjukkan tempat dan urutan mengambil kertas. 池のそばの係の人に渡します menjelaskan kepada siapa kertas diberikan."
+    },
+    {
+      "id": "bola",
+      "title": "Jadwal lapangan",
+      "jp": "午前中は小さい子どもが広場で遊ぶので、ボールを打つ練習はできません。午後一時から三時までは、西の広場で練習できます。東の広場は一日中使えません。",
+      "kana": "ごぜんちゅう は ちいさい こども が ひろば で あそぶ ので、ぼーる を うつ れんしゅう は できません。ごご いちじ から さんじ まで は、にし の ひろば で れんしゅう できます。ひがし の ひろば は いちにちじゅう つかえません。",
+      "idn": "Pagi hari anak-anak kecil bermain di lapangan sehingga latihan memukul bola tidak diperbolehkan. Dari pukul satu sampai tiga siang, lapangan barat boleh dipakai untuk berlatih. Lapangan timur tidak bisa dipakai sepanjang hari.",
+      "question": "Kapan dan di mana kamu boleh berlatih memukul bola?",
+      "correct": "Pukul dua siang di lapangan barat.",
+      "wrong": [
+        "Pukul sepuluh pagi di lapangan barat.",
+        "Pukul dua siang di lapangan timur.",
+        "Pukul empat sore di lapangan barat."
+      ],
+      "why": "午後一時から三時まで mencakup pukul dua. Hanya 西の広場 yang dibuka untuk latihan itu."
+    }
+  ],
+  "listening": [
+    {
+      "id": "berteduh",
+      "title": "Pesan saat cuaca berubah",
+      "jp": "雨はもう止んだよ。でも風が強くて、木の枝がまだ揺れているね。木の下で待つのはやめよう。私は今から公園の入口の店に行くから、そこで会おう。",
+      "kana": "あめ は もう やんだ よ。でも かぜ が つよくて、き の えだ が まだ ゆれて いる ね。き の した で まつ の は やめよう。わたし は いま から こうえん の いりぐち の みせ に いく から、そこ で あおう。",
+      "idn": "Hujan sudah berhenti, tetapi angin masih kencang dan dahan masih bergoyang. Jangan menunggu di bawah pohon. Aku akan pergi ke toko di pintu masuk taman; ayo bertemu di sana.",
+      "question": "Di mana temanmu mengusulkan untuk bertemu sekarang?",
+      "correct": "Di toko di pintu masuk taman.",
+      "wrong": [
+        "Di bawah pohon setelah angin reda.",
+        "Di dekat dahan yang bergoyang.",
+        "Di dalam taman setelah hujan turun lagi."
+      ],
+      "why": "木の下で待つのはやめよう membatalkan lokasi pertama. そこで menunjuk ke 公園の入口の店."
+    },
+    {
+      "id": "teman",
+      "title": "Pesan dari penjaga kegiatan",
+      "jp": "山田さん、小さい子を二人連れてきてください。お兄さんたちはもう池にいます。小さい子には池ではなく、花を植える場所を見せたいので、私と一緒に入口から歩きましょう。",
+      "kana": "やまださん、ちいさい こ を ふたり つれて きて ください。おにいさんたち は もう いけ に います。ちいさい こ に は いけ では なく、はな を うえる ばしょ を みせたい ので、わたし と いっしょ に いりぐち から あるきましょう。",
+      "idn": "Yamada, tolong ajak dua anak kecil ke sini. Kakak-kakak mereka sudah di kolam. Saya ingin menunjukkan tempat menanam bunga kepada anak-anak kecil, bukan kolamnya. Mari jalan bersama saya dari pintu masuk.",
+      "question": "Yamada diminta mengajak siapa dan ke mana?",
+      "correct": "Dua anak kecil ke tempat menanam bunga.",
+      "wrong": [
+        "Dua anak kecil langsung ke kolam.",
+        "Kakak-kakak yang ada di kolam ke pintu keluar.",
+        "Semua anak ke kolam untuk memancing."
+      ],
+      "why": "小さい子を二人 menyebut siapa yang diajak. 池ではなく membedakan tujuan mereka dari tempat kakak-kakaknya berada."
+    },
+    {
+      "id": "foto",
+      "title": "Pesan setelah pulang",
+      "jp": "今日はありがとう。みんなで笑っている写真、よく撮れたね。公園で別れる前に見せてくれた、あの写真だよ。おばあちゃんがきっと喜ぶから、私にも送ってくれる？",
+      "kana": "きょう は ありがとう。みんな で わらって いる しゃしん、よく とれた ね。こうえん で わかれる まえ に みせて くれた、あの しゃしん だ よ。おばあちゃん が きっと よろこぶ から、わたし に も おくって くれる？",
+      "idn": "Terima kasih untuk hari ini. Foto saat kita semua tertawa itu bagus, ya. Maksudku foto yang kamu tunjukkan sebelum kita berpisah di taman. Nenek pasti senang, jadi boleh kirim ke aku juga?",
+      "question": "Apa yang diminta oleh pengirim pesan?",
+      "correct": "Kirim kepadanya foto semua orang yang sedang tertawa.",
+      "wrong": [
+        "Kembali ke taman untuk memotret nenek.",
+        "Kirim foto nenek langsung kepada semua peserta.",
+        "Ambil foto baru setelah mereka berpisah."
+      ],
+      "why": "あの写真だよ menunjuk foto yang sudah ada. 私にも送ってくれる meminta salinan untuk si pembicara, sedangkan nenek disebut sebagai alasan."
     }
   ]
 };

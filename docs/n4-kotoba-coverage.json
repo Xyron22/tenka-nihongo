@@ -3,7 +3,7 @@
   "checked": "2026-12-21",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "179 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "191 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -4385,6 +4385,317 @@
         "translated-result-review",
         "guided-class-plan-flashcards"
       ]
+    },
+    {
+      "cardId": "n4-v-180",
+      "term": "捕まえる",
+      "role": "introduced",
+      "scope": "Yang ditangkap ditandai を. 捕まえる tidak menyebut alat yang dipakai; 釣る khusus untuk memancing dalam konteks ikan.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "捕まえる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "捕まえる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-181",
+      "term": "連れる",
+      "role": "introduced",
+      "scope": "Orang atau hewan yang diajak memakai を. Untuk membawa barang ke suatu tempat, gunakan 持って行く.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "連れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "連れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-182",
+      "term": "釣る",
+      "role": "introduced",
+      "scope": "川で魚を釣る menyebut lokasi dengan で dan sasaran dengan を. 魚を捕まえる dapat berarti menangkap ikan dengan cara lain juga.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "釣る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "釣る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-183",
+      "term": "植える",
+      "role": "introduced",
+      "scope": "花を植える adalah tindakan menanam. 花が咲く berarti bunganya mekar; penyiraman setelah menanam disebut 水をやる.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "植える",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "植える",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-184",
+      "term": "打つ",
+      "role": "introduced",
+      "scope": "Yang dipukul memakai を; alat memakai で. ボールを打つ berarti memukul bola, berbeda dari ボールを投げる (melempar).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "打つ",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "打つ",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-185",
+      "term": "別れる",
+      "role": "introduced",
+      "scope": "友達と別れる di tempat tertentu biasanya berarti mengambil jalan masing-masing; tidak otomatis berarti persahabatan berakhir.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "別れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "別れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-186",
+      "term": "笑う",
+      "role": "introduced",
+      "scope": "笑う menggambarkan ekspresi. 喜ぶ menekankan rasa senang terhadap sesuatu, meskipun orang itu tidak tertawa.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "笑う",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "笑う",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-187",
+      "term": "役に立つ",
+      "role": "introduced",
+      "scope": "Yang berguna ditandai が. 道を探すのに menyatakan tujuannya. 手伝う berarti seseorang melakukan sesuatu untuk membantu.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "役に立つ",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "役に立つ",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-188",
+      "term": "止む",
+      "role": "introduced",
+      "scope": "雨が止む menyoroti hujan yang berhenti sendiri. Untuk kendaraan yang berhenti gunakan 止まる; untuk tindakan menghentikan sesuatu gunakan 止める.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "止む",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "止む",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-189",
+      "term": "痩せる",
+      "role": "introduced",
+      "scope": "痩せる menyatakan perubahan; 痩せている menggambarkan keadaan. Kata ini sendiri tidak mengatakan penyebabnya atau apakah perubahan itu diinginkan.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "痩せる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "痩せる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-190",
+      "term": "喜ぶ",
+      "role": "introduced",
+      "scope": "喜ぶ ialah verba untuk reaksi gembira. うれしい ialah adjektiva; 私はうれしいです mengungkapkan perasaan sendiri secara langsung.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "喜ぶ",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "喜ぶ",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-191",
+      "term": "揺れる",
+      "role": "introduced",
+      "scope": "枝が揺れる berfokus pada dahan yang bergoyang; 枝を揺らす berarti seseorang atau sesuatu menggoyangkan dahan.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "揺れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "揺れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
     }
   ],
   "remainingWork": [
@@ -4619,6 +4930,95 @@
         "terlambat",
         "tempat",
         "jemput"
+      ]
+    },
+    {
+      "unitId": "taman",
+      "stage": "10A-71",
+      "objective": "Follow park activity notices and spoken changes, identifying who participates, where to meet and what to do in each condition.",
+      "sourcePages": [
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+      ],
+      "reviewedRows": [
+        {
+          "row": 180,
+          "cardId": "n4-v-180",
+          "term": "捕まえる"
+        },
+        {
+          "row": 183,
+          "cardId": "n4-v-181",
+          "term": "連れる"
+        },
+        {
+          "row": 184,
+          "cardId": "n4-v-182",
+          "term": "釣る"
+        },
+        {
+          "row": 187,
+          "cardId": "n4-v-183",
+          "term": "植える"
+        },
+        {
+          "row": 191,
+          "cardId": "n4-v-184",
+          "term": "打つ"
+        },
+        {
+          "row": 194,
+          "cardId": "n4-v-185",
+          "term": "別れる"
+        },
+        {
+          "row": 197,
+          "cardId": "n4-v-186",
+          "term": "笑う"
+        },
+        {
+          "row": 201,
+          "cardId": "n4-v-187",
+          "term": "役に立つ"
+        },
+        {
+          "row": 203,
+          "cardId": "n4-v-188",
+          "term": "止む"
+        },
+        {
+          "row": 206,
+          "cardId": "n4-v-190",
+          "term": "喜ぶ"
+        },
+        {
+          "row": 212,
+          "cardId": "n4-v-191",
+          "term": "揺れる"
+        }
+      ],
+      "reused": [
+        "n4-v-177",
+        "n4-v-178"
+      ],
+      "outsideUnit": [
+        {
+          "row": 204,
+          "cardId": "n4-v-189",
+          "term": "痩せる"
+        }
+      ],
+      "remainingRows175to212": [],
+      "dispositions": "All twelve remaining source headwords match JLPT Sensei and JapaneseTest4You. 痩せる is taught separately in general flashcards and timed quizzes rather than as a park task. Earlier unit records retain their historical remaining-row snapshots.",
+      "reading": [
+        "kebun",
+        "kolam",
+        "bola"
+      ],
+      "listening": [
+        "berteduh",
+        "teman",
+        "foto"
       ]
     }
   ],
@@ -5219,6 +5619,178 @@
         {
           "term": "泊まる",
           "cardId": "n4-v-155"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-21",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 175,
+      "lastRow": 200,
+      "scope": "Consolidated from Stages 69–71. See each card’s referenceMatches for independent sense evidence and exceptions (止める, 漬ける, 伺う, 受ける). Existing IDs stay canonical.",
+      "rows": [
+        {
+          "term": "止める",
+          "cardId": "n4-v-156"
+        },
+        {
+          "term": "通る",
+          "cardId": "n4-v-168"
+        },
+        {
+          "term": "取り替える",
+          "cardId": "n4-v-157"
+        },
+        {
+          "term": "続ける",
+          "cardId": "n4-v-02"
+        },
+        {
+          "term": "続く",
+          "cardId": "n4-v-169"
+        },
+        {
+          "term": "捕まえる",
+          "cardId": "n4-v-180"
+        },
+        {
+          "term": "漬ける",
+          "cardId": "n4-v-158"
+        },
+        {
+          "term": "付く",
+          "cardId": "n4-v-159"
+        },
+        {
+          "term": "連れる",
+          "cardId": "n4-v-181"
+        },
+        {
+          "term": "釣る",
+          "cardId": "n4-v-182"
+        },
+        {
+          "term": "伝える",
+          "cardId": "n4-v-170"
+        },
+        {
+          "term": "包む",
+          "cardId": "n4-v-160"
+        },
+        {
+          "term": "植える",
+          "cardId": "n4-v-183"
+        },
+        {
+          "term": "動く",
+          "cardId": "n4-v-161"
+        },
+        {
+          "term": "伺う",
+          "cardId": "n4-v-171"
+        },
+        {
+          "term": "受ける",
+          "cardId": "n4-v-172"
+        },
+        {
+          "term": "打つ",
+          "cardId": "n4-v-184"
+        },
+        {
+          "term": "移る",
+          "cardId": "n4-v-173"
+        },
+        {
+          "term": "写す",
+          "cardId": "n4-v-174"
+        },
+        {
+          "term": "別れる",
+          "cardId": "n4-v-185"
+        },
+        {
+          "term": "沸かす",
+          "cardId": "n4-v-162"
+        },
+        {
+          "term": "沸く",
+          "cardId": "n4-v-163"
+        },
+        {
+          "term": "笑う",
+          "cardId": "n4-v-186"
+        },
+        {
+          "term": "割れる",
+          "cardId": "n4-v-164"
+        },
+        {
+          "term": "焼ける",
+          "cardId": "n4-v-165"
+        },
+        {
+          "term": "焼く",
+          "cardId": "n4-v-166"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-21",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 201,
+      "lastRow": 212,
+      "scope": "Consolidated from Stages 69–71. See each card’s referenceMatches for independent sense evidence and exceptions (止める, 漬ける, 伺う, 受ける). Existing IDs stay canonical.",
+      "rows": [
+        {
+          "term": "役に立つ",
+          "cardId": "n4-v-187"
+        },
+        {
+          "term": "約束",
+          "cardId": "n4-v-175"
+        },
+        {
+          "term": "止む",
+          "cardId": "n4-v-188"
+        },
+        {
+          "term": "痩せる",
+          "cardId": "n4-v-189"
+        },
+        {
+          "term": "汚れる",
+          "cardId": "n4-v-167"
+        },
+        {
+          "term": "喜ぶ",
+          "cardId": "n4-v-190"
+        },
+        {
+          "term": "寄る",
+          "cardId": "n4-v-176"
+        },
+        {
+          "term": "予習",
+          "cardId": "n4-v-32"
+        },
+        {
+          "term": "予定",
+          "cardId": "n4-v-177"
+        },
+        {
+          "term": "用意",
+          "cardId": "n4-v-178"
+        },
+        {
+          "term": "予約",
+          "cardId": "n4-v-179"
+        },
+        {
+          "term": "揺れる",
+          "cardId": "n4-v-191"
         }
       ]
     }

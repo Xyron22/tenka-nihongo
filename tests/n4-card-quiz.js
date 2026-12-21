@@ -2,6 +2,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('nod
 const load=require('./helpers/load-content'),boot=require('./helpers/boot-runtime'),coverage=require('../docs/n4-kotoba-coverage.json');
 require('./n4-kitchen-unit')();
 require('./n4-class-plan')();
+require('./n4-park-unit')();
 const {data:D,context,files}=load(),pack='content-pack-v51.js',policy=context.TENKA_N4_QUIZ;
 assert(files.includes(pack)&&policy,'the real manifest loads N4 lexical teaching and practice policy');
 const before={window:null};before.window=before;vm.createContext(before);
