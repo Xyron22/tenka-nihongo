@@ -1,0 +1,5798 @@
+{
+  "status": "OPEN",
+  "checked": "2026-12-21",
+  "officialJlptInventory": false,
+  "fullReferenceReconciliation": false,
+  "scope": "191 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
+  "entries": [
+    {
+      "cardId": "n4-v-01",
+      "term": "間に合う",
+      "role": "legacy-baseline",
+      "scope": "Arriving or finishing in time; original card fields retained. The added negative example describes missing a scheduled bus.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "間に合う",
+          "url": "https://bunpro.jp/vocabs/%E9%96%93%E3%81%AB%E5%90%88%E3%81%86?deck_id=43"
+        },
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "間に合う",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "間に合う",
+          "url": "https://japanesetest4you.com/flashcard/%E9%96%93%E3%81%AB%E5%90%88%E3%81%86-maniau/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-02",
+      "term": "続ける",
+      "role": "legacy-baseline",
+      "scope": "Standalone transitive continuation; distinct from stem compounds.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "続ける",
+          "url": "https://jlptsensei.com/learn-japanese-vocabulary/%E7%B6%9A%E3%81%91%E3%82%8B-%E3%81%A4%E3%81%A5%E3%81%91%E3%82%8B-tsudzukeru-meaning/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "続ける",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-03",
+      "term": "どんどん",
+      "role": "introduced",
+      "scope": "Ongoing energetic/rapid progression, contrasted with gradual だんだん.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "どんどん",
+          "url": "https://bunpro.jp/grammar_points/%E3%81%A9%E3%82%93%E3%81%A9%E3%82%93"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-04",
+      "term": "まず",
+      "role": "introduced",
+      "scope": "First step or topic, not first-place ranking.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "まず",
+          "url": "https://bunpro.jp/grammar_points/%E3%81%BE%E3%81%9A"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-05",
+      "term": "とうとう",
+      "role": "introduced",
+      "scope": "Eventual outcome, with original positive and negative contexts; not forced against overlapping やっと.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "とうとう",
+          "url": "https://bunpro.jp/grammar_points/%E3%81%A8%E3%81%86%E3%81%A8%E3%81%86"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-06",
+      "term": "なるべく",
+      "role": "introduced",
+      "scope": "Effort within practical limits; not guaranteed outcome.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "なるべく",
+          "url": "https://bunpro.jp/grammar_points/%E3%81%AA%E3%82%8B%E3%81%B9%E3%81%8F"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-07",
+      "term": "やっと",
+      "role": "introduced",
+      "scope": "Success after waiting/effort and barely being able, taught in separate contexts.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "やっと",
+          "url": "https://jlptsensei.com/jlpt-n4-grammar-list/page/4/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "やっと",
+          "url": "https://bunpro.jp/vocabs/%E3%82%84%E3%81%A3%E3%81%A8?deck_id=45"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-08",
+      "term": "きっと",
+      "role": "introduced",
+      "scope": "Strong speaker expectation, without turning a prediction into fact or assigning a fixed percentage.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "きっと",
+          "url": "https://jlptsensei.com/jlpt-n4-grammar-list/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "きっと",
+          "url": "https://bunpro.jp/vocabs/%E3%81%8D%E3%81%A3%E3%81%A8?deck_id=47"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-09",
+      "term": "急に",
+      "role": "introduced",
+      "scope": "Abrupt occurrence/change; distinguish hurried manner.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "急に",
+          "url": "https://jlptsensei.com/learn-japanese-grammar/%E6%80%A5%E3%81%AB-kyuu-ni-meaning/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-10",
+      "term": "さっき",
+      "role": "introduced",
+      "scope": "Recent past relative to context, with no invented fixed minute range.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "さっき",
+          "url": "https://jlptsensei.com/jlpt-n4-grammar-list/page/2/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-11",
+      "term": "ぜひ",
+      "role": "introduced",
+      "scope": "Strong desire and invitation, distinguished from prediction.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "ぜひ",
+          "url": "https://jlptsensei.com/learn-japanese-grammar/%E3%81%9C%E3%81%B2-zehi-meaning/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-12",
+      "term": "だいたい",
+      "role": "application-extension",
+      "scope": "Numeric/duration approximation extends the actual closed-N5 mostly example; not a new headword.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "だいたい",
+          "url": "https://bunpro.jp/grammar_points/%E3%81%A0%E3%81%84%E3%81%9F%E3%81%84"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ],
+      "canonicalCardId": "n5-v-22-gaps-030",
+      "countAsNewN4Word": false
+    },
+    {
+      "cardId": "n4-v-13",
+      "term": "また",
+      "role": "application-extension",
+      "scope": "Additive sentence connection extends the N5 repetition example; not a new headword.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "また",
+          "url": "https://bunpro.jp/grammar_points/%E3%81%BE%E3%81%9F"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ],
+      "canonicalCardId": "n5-v-22-gaps-032",
+      "countAsNewN4Word": false
+    },
+    {
+      "cardId": "n4-v-14",
+      "term": "取り出す",
+      "role": "construction-application",
+      "scope": "Representative outward-compound lexical application of the Sensei N4 出す construction. Bunpro classifies the standalone word N2; this is not claimed as Bunpro N4 lexical coverage or as development of the deferred N2 track.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "出す (parent outward construction, not an exact headword level claim)",
+          "url": "https://jlptsensei.com/learn-japanese-grammar/%E5%87%BA%E3%81%99-dasu-meaning/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N2",
+          "topic": "取り出す (meaning verification and recorded level difference)",
+          "url": "https://bunpro.jp/vocabs/%E5%8F%96%E3%82%8A%E5%87%BA%E3%81%99?deck_id=3467"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-15",
+      "term": "聞こえる",
+      "role": "introduced",
+      "scope": "Audibility with が, including loss of audibility; distinct from intentional listening.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "聞こえる",
+          "url": "https://bunpro.jp/ja/grammar_points/767"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-16",
+      "term": "見える",
+      "role": "introduced",
+      "scope": "Visibility from a position, not appearance with an adjective or deliberate viewing.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "見える",
+          "url": "https://bunpro.jp/grammar_points/768"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-17",
+      "term": "または",
+      "role": "introduced",
+      "scope": "Coordinates alternatives in written instructions; distinct from additive また.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "または",
+          "url": "https://jlptsensei.com/learn-japanese-grammar/または-matawa-meaning/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-18",
+      "term": "たとえば",
+      "role": "introduced",
+      "scope": "Introduces a concrete example, not an exhaustive list or first step.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "たとえば",
+          "url": "https://bunpro.jp/ja/grammar_points/たとえば"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-19",
+      "term": "そんなに",
+      "role": "introduced",
+      "scope": "Refers to degree with negative and affirmative predicates; distinct from noun-modifying そんな.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "そんなに",
+          "url": "https://bunpro.jp/grammar_points/144"
+        },
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "そんなに",
+          "url": "https://jlptsensei.com/jlpt-n4-grammar-list/page/2/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-20",
+      "term": "～代",
+      "role": "introduced",
+      "scope": "Age decade and chronological decade are both taught; exact age and fee-suffix uses are not inferred.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "～代",
+          "url": "https://bunpro.jp/grammar_points/668"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-21",
+      "term": "ほとんど",
+      "role": "introduced",
+      "scope": "Positive almost-all and negative almost-none contexts are both taught, distinct from numeric approximation.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "ほとんど",
+          "url": "https://bunpro.jp/grammar_points/%E3%81%BB%E3%81%A8%E3%82%93%E3%81%A9"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-22",
+      "term": "各",
+      "role": "introduced",
+      "scope": "Prefix use before a group noun is taught with per-member distribution contrasted explicitly.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "各",
+          "url": "https://bunpro.jp/ja/grammar_points/%E5%90%84"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-23",
+      "term": "ずっと",
+      "role": "introduced",
+      "scope": "Continuous time and ever-since use are taught; comparison-degree ずっと is explicitly excluded.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "ずっと",
+          "url": "https://bunpro.jp/grammar_points/%E3%81%9A%E3%81%A3%E3%81%A81"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-24",
+      "term": "少しも～ない",
+      "role": "introduced",
+      "scope": "Emphatic negative is taught with verb and adjective contexts and contrasted with positive 少し.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "少しも～ない",
+          "url": "https://bunpro.jp/ja/grammar_points/%E3%81%99%E3%81%93%E3%81%97%E3%82%82-%E3%81%AA%E3%81%84"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-25",
+      "term": "少なくない",
+      "role": "introduced",
+      "scope": "Not-few quantity is taught as quite many, contrasted with absence in 少しも～ない.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "少なくない",
+          "url": "https://bunpro.jp/ja/grammar_points/%E3%81%99%E3%81%8F%E3%81%AA%E3%81%8F%E3%81%AA%E3%81%84"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-26",
+      "term": "こんな・そんな・あんな・どんな",
+      "role": "introduced",
+      "scope": "All four noun-modifying demonstratives are taught across two original contexts, distinct from degree-marking そんなに.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "そんな・こんな・あんな・どんな",
+          "url": "https://bunpro.jp/grammar_points/%E3%81%9D%E3%82%93%E3%81%AA-%E3%81%93%E3%82%93%E3%81%AA-%E3%81%82%E3%82%93%E3%81%AA-%E3%81%A9%E3%82%93%E3%81%AA"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-27",
+      "term": "真（ま・まっ・まん）～",
+      "role": "introduced",
+      "scope": "Fixed emphatic compounds are taught with sound-shape caution; the prefix is not presented as freely productive.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "真(っ)",
+          "url": "https://bunpro.jp/ja/grammar_points/%E7%9C%9F%28%E3%81%A3%29"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-28",
+      "term": "ほかに（も）・ほかには",
+      "role": "application-extension",
+      "canonicalCardId": "n5-v-21-location-016",
+      "canonicalTerm": "ほか",
+      "countAsNewN4Word": false,
+      "scope": "Particle combinations for addition and other alternatives extend the real N5 ほか card without recounting its headword.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "ほかに(も)・ほか(に)は",
+          "url": "https://bunpro.jp/grammar_points/%E3%81%BB%E3%81%8B%E3%81%AB%E3%82%82-%E3%81%BB%E3%81%8B%E3%81%AB%E3%81%AF"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-29",
+      "term": "～化する",
+      "role": "introduced",
+      "scope": "Change suffix is taught in a transitive automation context and an ongoing internationalization context, without claiming free attachment.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "化する",
+          "url": "https://bunpro.jp/grammar_points/635"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-30",
+      "term": "～風",
+      "role": "introduced",
+      "scope": "Style suffix is taught with の/に functions and explicitly separated from wind 風（かぜ）.",
+      "referenceMatches": [
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "風（ふう）",
+          "url": "https://bunpro.jp/grammar_points/%E9%A2%A8"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-31",
+      "term": "さすが",
+      "role": "introduced",
+      "scope": "Expectation/reputation and さすがのNも limitation are taught; JLPT Sensei N4 versus Bunpro N2 placement is retained.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "さすが",
+          "url": "https://jlptsensei.com/learn-japanese-grammar/%E3%81%95%E3%81%99%E3%81%8C%E3%81%AB-sasuga-ni-meaning/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N2",
+          "topic": "さすが",
+          "url": "https://bunpro.jp/ja/grammar_points/%E3%81%95%E3%81%99%E3%81%8C"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-32",
+      "term": "予習",
+      "role": "introduced",
+      "scope": "Study new material ahead of instruction, not preparing equipment.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "予習",
+          "url": "https://jlptsensei.com/learn-japanese-vocabulary/%E4%BA%88%E7%BF%92-yoshuu-preparation-for-a-lesson/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "予習",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-33",
+      "term": "復習",
+      "role": "introduced",
+      "scope": "Revisit taught material, even before the next class.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "復習",
+          "url": "https://jlptsensei.com/learn-japanese-vocabulary/%E5%BE%A9%E7%BF%92-fukushuu-review/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "復習",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-34",
+      "term": "入学",
+      "role": "introduced",
+      "scope": "Enrollment as a new student, distinct from entering a building.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "入学",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "入学",
+          "url": "https://japanesetest4you.com/flashcard/%E5%85%A5%E5%AD%A6-nyuugaku/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-35",
+      "term": "卒業",
+      "role": "introduced",
+      "scope": "Graduation after completing schooling, distinct from passing an exam.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "卒業",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "卒業",
+          "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E5%8D%92%E6%A5%AD-sotsugyou/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-36",
+      "term": "乗り換える",
+      "role": "introduced",
+      "scope": "Transferring between services during a journey, distinct from simply boarding.",
+      "referenceMatches": [
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "乗り換える",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "japanesecompass",
+          "level": "N4",
+          "topic": "乗り換える",
+          "url": "https://japanesecompass.com/learn/vocabulary/n4/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-37",
+      "term": "乗り物",
+      "role": "introduced",
+      "scope": "Vehicle as a category; distinguished from the boarding location.",
+      "referenceMatches": [
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "乗り物",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "japanesecompass",
+          "level": "N4",
+          "topic": "乗り物",
+          "url": "https://japanesecompass.com/learn/vocabulary/n4/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-38",
+      "term": "決まる",
+      "role": "introduced",
+      "scope": "An arrangement becomes settled; the arrangement is the subject.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "決まる",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/page/3/"
+        },
+        {
+          "source": "e-japanese",
+          "level": "N4",
+          "topic": "決まる",
+          "url": "https://www.e-japanese.jp/n4.pdf"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-39",
+      "term": "決める",
+      "role": "introduced",
+      "scope": "A person or group makes a choice; distinguish the object and selected outcome.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "決める",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/page/3/"
+        },
+        {
+          "source": "e-japanese",
+          "level": "N4",
+          "topic": "決める",
+          "url": "https://www.e-japanese.jp/n4.pdf"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-40",
+      "term": "集まる",
+      "role": "introduced",
+      "scope": "People gather or items accumulate; the people/items are the subject.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "集まる",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "集る (atsumaru)",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-41",
+      "term": "集める",
+      "role": "introduced",
+      "scope": "A person gathers others or collects objects; what is gathered is the object.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "集める",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "集める",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-42",
+      "term": "直る",
+      "role": "introduced",
+      "scope": "A broken object returns to working order.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "直る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "直る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-43",
+      "term": "治る",
+      "role": "introduced",
+      "scope": "An illness or injury heals; distinct from mechanical repair.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "治る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "治る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-44",
+      "term": "落ちる",
+      "role": "introduced",
+      "scope": "An object falls; source and landing place can be specified.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "落ちる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "落ちる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-45",
+      "term": "落とす",
+      "role": "introduced",
+      "scope": "Someone drops an object, including by accident; contrasted with observing a fall.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "落とす",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "落とす",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-46",
+      "term": "案内",
+      "role": "introduced",
+      "scope": "Leading a visitor to a destination or showing them around a place.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "案内",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "案内",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-47",
+      "term": "安心",
+      "role": "introduced",
+      "scope": "Relief or peace of mind, including acting without worry.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "安心",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "安心",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-48",
+      "term": "安全",
+      "role": "introduced",
+      "scope": "Safety from danger, as a condition of a place or a situation.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "安全",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "安全",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-49",
+      "term": "浅い",
+      "role": "introduced",
+      "scope": "Shallow physical depth, distinct from width.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "浅い",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "浅い",
+          "url": "https://japanesetest4you.com/flashcard/%E6%B5%85%E3%81%84-asai/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-50",
+      "term": "深い",
+      "role": "introduced",
+      "scope": "Deep physical depth in a vessel or container; not exterior height.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "深い",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "深い",
+          "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E6%B7%B1%E3%81%84-fukai/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-51",
+      "term": "恥ずかしい",
+      "role": "introduced",
+      "scope": "Feeling embarrassed about a mistake or self-conscious about showing something personal.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "恥ずかしい",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "恥ずかしい",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-52",
+      "term": "悲しい",
+      "role": "introduced",
+      "scope": "Sadness at a separation or in response to a story.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "悲しい",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "悲しい",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-53",
+      "term": "硬い",
+      "role": "introduced",
+      "scope": "Physical hardness of bread and a chair seat.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "硬い",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "硬い",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-54",
+      "term": "柔らかい",
+      "role": "introduced",
+      "scope": "Physical softness of bread and vegetables after cooking.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "柔らかい",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "柔らかい",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-55",
+      "term": "眠い",
+      "role": "introduced",
+      "scope": "Feeling sleepy and becoming sleepy, distinct from going to sleep.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "眠い",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "眠い",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-56",
+      "term": "苦い",
+      "role": "introduced",
+      "scope": "Bitter taste, distinct from a personal dislike.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "苦い",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "苦い",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-57",
+      "term": "厳しい",
+      "role": "introduced",
+      "scope": "Strict expectations about punctuality or strict rules.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "厳しい",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "厳しい",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-58",
+      "term": "酷い",
+      "role": "introduced",
+      "scope": "Condemning cruel speech or treatment; not neutral strictness.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "酷い",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "酷い",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-59",
+      "term": "珍しい",
+      "role": "introduced",
+      "scope": "Rare occurrence or uncommon sight.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "珍しい",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "珍しい",
+          "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E7%8F%8D%E3%81%97%E3%81%84-mezurashii/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-60",
+      "term": "おかしい",
+      "role": "introduced",
+      "scope": "An apparent discrepancy; the humorous sense is not a separate practice target.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "可笑しい",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "可笑しい",
+          "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E5%8F%AF%E7%AC%91%E3%81%97%E3%81%84-okashii/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-61",
+      "term": "怖い",
+      "role": "introduced",
+      "scope": "Feeling afraid of something, or describing it as frightening.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "怖い",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "怖い",
+          "url": "https://japanesetest4you.com/flashcard/learn-japanese-vocabulary-flashcard-217/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-62",
+      "term": "寂しい",
+      "role": "introduced",
+      "scope": "Feeling lonely in the absence of company; distinct from simply being alone.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "寂しい",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "寂しい",
+          "url": "https://japanesetest4you.com/flashcard/learn-japanese-vocabulary-flashcard-209/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-63",
+      "term": "細かい",
+      "role": "introduced",
+      "scope": "Fine grains and cutting into small pieces; not overall object size.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "細かい",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "細かい",
+          "url": "https://japanesetest4you.com/flashcard/%E7%B4%B0%E3%81%8B%E3%81%84-komakai/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-64",
+      "term": "美しい",
+      "role": "introduced",
+      "scope": "Visual beauty of a landscape, distinct from cleanliness.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "美しい",
+          "url": "https://jlptsensei.com/jlpt-n4-i-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "美しい",
+          "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E7%BE%8E%E3%81%97%E3%81%84-utsukushii/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-65",
+      "term": "素晴らしい",
+      "role": "introduced",
+      "scope": "Positive evaluation of the quality of a performance or idea.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "素晴らしい",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/page/5/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "素晴らしい",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-66",
+      "term": "すごい",
+      "role": "introduced",
+      "scope": "Impressive intensity of rain and spontaneous admiration for a feat.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "凄い",
+          "url": "https://jlptsensei.com/jlpt-n4-vocabulary-list/page/5/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "凄い",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-67",
+      "term": "丁寧",
+      "role": "introduced",
+      "scope": "Polite wording and careful handling: adjective before a noun versus adverb before a verb.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "丁寧",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "丁寧",
+          "url": "https://japanesetest4you.com/flashcard/%E4%B8%81%E5%AF%A7-teinei/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-68",
+      "term": "不便",
+      "role": "introduced",
+      "scope": "Inconvenient transport and access to shops; a difficulty that need not prevent the activity.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "不便",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "不便",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-69",
+      "term": "無理",
+      "role": "introduced",
+      "scope": "Infeasibility under a specific strength or time constraint.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "無理",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "無理",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-70",
+      "term": "複雑",
+      "role": "introduced",
+      "scope": "Complex layout or rules, rather than difficulty of performance alone.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "複雑",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "複雑",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-71",
+      "term": "危険",
+      "role": "introduced",
+      "scope": "Describing danger in a road or a mapped place; contrast 危険な場所 with prerequisite 危ない場所.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "危険",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "危険",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-72",
+      "term": "自由",
+      "role": "introduced",
+      "scope": "Freedom of choice, rather than absence of a charge.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "自由",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "自由",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-73",
+      "term": "反対",
+      "role": "introduced",
+      "scope": "Opposition to a proposal; spatial opposition is a contrast, not a second counted objective.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "反対",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "反対",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-74",
+      "term": "大事",
+      "role": "introduced",
+      "scope": "Importance of an event and cherishing a belonging; overlap with N5 大切 is explicit.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "大事",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "大事",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-75",
+      "term": "急",
+      "role": "introduced",
+      "scope": "Unexpected change: 急な before a noun and 急に before an event, distinguished from hurrying.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "急",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "急",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-76",
+      "term": "盛ん",
+      "role": "introduced",
+      "scope": "A sport widely practiced locally and flourishing tea production; not personal proficiency.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "盛ん",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "盛ん",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-77",
+      "term": "一生懸命",
+      "role": "introduced",
+      "scope": "Degree of effort in swimming or searching without implying success.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "一生懸命",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "一生懸命",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-78",
+      "term": "十分",
+      "role": "introduced",
+      "scope": "Sufficiency (じゅうぶん), not the N5 ten-minute counter n5-v-20-counter-026 (じゅっぷん).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "十分",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "十分",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-79",
+      "term": "久しぶり",
+      "role": "introduced",
+      "scope": "Resuming an activity after an interval or greeting someone after a long absence.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "久しぶり",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "久しぶり",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-80",
+      "term": "親切",
+      "role": "introduced",
+      "scope": "Helpful treatment of another person (親切な and 親切に); N5 優しい is a related prerequisite, not the same ID.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "親切",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "親切",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-81",
+      "term": "楽しみ",
+      "role": "introduced",
+      "scope": "Positive anticipation (楽しみです and 楽しみにしています); N5 楽しい remains a distinct prerequisite. JapaneseTest4You maps the wider enjoyment sense; this card teaches anticipation.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "楽しみ",
+          "url": "https://jlptsensei.com/jlpt-n4-na-adjectives-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "楽しみ",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-82",
+      "term": "遅れる",
+      "role": "introduced",
+      "scope": "Arriving late to a scheduled activity or a train running late; contrast existing N4 間に合う and N5 遅い without reassigning their progress.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "遅れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "遅れる",
+          "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E9%81%85%E3%82%8C%E3%82%8B-okureru/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-83",
+      "term": "片付ける",
+      "role": "introduced",
+      "scope": "Tidying a surface or returning a book to its shelf; task completion and other figurative senses are outside this card.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "片付ける",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "片付ける",
+          "url": "https://japanesetest4you.com/flashcard/%E7%89%87%E4%BB%98%E3%81%91%E3%82%8B-katazukeru/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-84",
+      "term": "捨てる",
+      "role": "introduced",
+      "scope": "Discarding a physical item, contrasted with putting it away for later use.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "捨てる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "捨てる",
+          "url": "https://japanesetest4you.com/flashcard/learn-jlpt-n4-vocabulary-%E6%8D%A8%E3%81%A6%E3%82%8B-suteru/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-85",
+      "term": "見つかる",
+      "role": "introduced",
+      "scope": "Result of a search with the found item as subject (が); includes an unsuccessful search.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "見つかる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "見つかる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-86",
+      "term": "見つける",
+      "role": "introduced",
+      "scope": "An agent finds an object (を); includes an unplanned discovery.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "見つける",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "見つける",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-87",
+      "term": "回る",
+      "role": "introduced",
+      "scope": "Rotation of an object and a person visiting several places in succession; contrasts with turning an object (回す).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "回る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "回る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-88",
+      "term": "召し上がる",
+      "role": "introduced",
+      "scope": "Honorific eating and drinking with the respected person as subject; contrasts with reporting one’s own meal.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "召し上がる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "召し上がる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-89",
+      "term": "戻る",
+      "role": "introduced",
+      "scope": "Returning to a previous place or condition; contrasts with putting an object back (戻す).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "戻る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "戻る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-90",
+      "term": "申し上げる",
+      "role": "introduced",
+      "scope": "Humble speech directed to an honored recipient: thanking people and expressing an opinion to the company president.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "申し上げる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "申し上げる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-91",
+      "term": "申す",
+      "role": "introduced",
+      "scope": "Formal self-introduction and reporting one’s own earlier words; distinct from honoring the person one is quoting.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "申す",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "申す",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-92",
+      "term": "迎える",
+      "role": "introduced",
+      "scope": "Collecting an arriving person or welcoming a newcomer; contrasts with merely heading to a place.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "迎える",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "迎える",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-93",
+      "term": "向かう",
+      "role": "introduced",
+      "scope": "Moving towards a destination, without asserting arrival.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "向かう",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "向かう",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-94",
+      "term": "投げる",
+      "role": "introduced",
+      "scope": "Physical throwing to a recipient or towards a target; discarding an unwanted item is a different intent.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "投げる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "投げる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-95",
+      "term": "無くなる",
+      "role": "introduced",
+      "scope": "A possession goes missing or a supply runs out (が); contrasts with the existing N5 transitive 無くす (を) and the homophone 亡くなる.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "無くなる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "無くなる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-96",
+      "term": "亡くなる",
+      "role": "introduced",
+      "scope": "Gently reporting a person’s death; distinguished from the identically pronounced disappearance of an item.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "亡くなる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "亡くなる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-97",
+      "term": "慣れる",
+      "role": "introduced",
+      "scope": "Becoming accustomed to a situation or activity, with に marking what one adjusts to.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "慣れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "慣れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-98",
+      "term": "鳴る",
+      "role": "introduced",
+      "scope": "A telephone or bell sounds; contrasts with deliberately ringing it (鳴らす) and becoming something (なる).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "鳴る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "鳴る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-99",
+      "term": "寝坊",
+      "role": "introduced",
+      "scope": "Waking later than intended, distinguished from arriving late.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "寝坊",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "寝坊",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-100",
+      "term": "眠る",
+      "role": "introduced",
+      "scope": "Being asleep and being unable to sleep well; distinct from feeling sleepy and contrasted with going to bed.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "眠る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "眠る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-101",
+      "term": "逃げる",
+      "role": "introduced",
+      "scope": "Getting away from a source towards a destination; not limited to running.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "逃げる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "逃げる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-102",
+      "term": "似る",
+      "role": "introduced",
+      "scope": "Resemblance in facial features or colour, expressed with 似ている; does not imply identity.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "似る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "似る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-103",
+      "term": "残る",
+      "role": "introduced",
+      "scope": "Food is left over or people stay behind; contrasts an observed remainder with deliberately leaving something (残す).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "残る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "残る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-104",
+      "term": "濡れる",
+      "role": "introduced",
+      "scope": "Getting wet versus the resulting wet state; distinguishes 濡れる from wetting an object (濡らす).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "濡れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "濡れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-105",
+      "term": "盗む",
+      "role": "introduced",
+      "scope": "Taking another person’s property; distinguishes theft from a misplaced item.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "盗む",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "盗む",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-106",
+      "term": "入院",
+      "role": "introduced",
+      "scope": "An inpatient stay versus returning for outpatient visits; a planned admission and a contrasting weekly visit.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "入院",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "入院",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-107",
+      "term": "驚く",
+      "role": "introduced",
+      "scope": "Reacting to an unexpected sound or price; に marks the stimulus, and the note contrasts feeling surprise with surprising someone else.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "驚く",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "驚く",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-108",
+      "term": "踊る",
+      "role": "introduced",
+      "scope": "Dancing with other people at a festival and moving to a song; distinguishes the verb from 踊り and the similar-sounding 驚く.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "踊る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "踊る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-109",
+      "term": "お出でになる",
+      "role": "introduced",
+      "scope": "Honorific presence or movement of a respected person. A time limit and a destination here distinguish being present from coming.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "お出でになる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "お出でになる",
+          "url": "https://bunpro.jp/ja/vocabs/%E3%81%8A%E5%87%BA%E3%81%A7%E3%81%AB%E3%81%AA%E3%82%8B"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-110",
+      "term": "お祝い",
+      "role": "introduced",
+      "scope": "Celebrating a successful exam as a family and giving a pen to mark school entry; distinguishes the noun from a spoken congratulation.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "お祝い",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "お祝い",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "お祝い",
+          "url": "https://bunpro.jp/vocabs/%E3%81%8A%E7%A5%9D%E3%81%84"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-111",
+      "term": "行う",
+      "role": "introduced",
+      "scope": "Carrying out an organized activity. A school ceremony and a station survey distinguish 行った read おこなった from いった.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "行う",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "行う",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-112",
+      "term": "怒る",
+      "role": "introduced",
+      "scope": "Getting angry versus still feeling angry; distinguishes the homophone 起こる.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "怒る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "怒る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-113",
+      "term": "起こす",
+      "role": "introduced",
+      "scope": "Waking another person, contrasted with the existing N5 起きる card for waking up.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "起こす",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "起こす",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-114",
+      "term": "思い出す",
+      "role": "introduced",
+      "scope": "A song triggers a school memory; recall of a name contrasts with continued recognition of a face.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "思い出す",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "思い出す",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-115",
+      "term": "折れる",
+      "role": "introduced",
+      "scope": "A branch snaps in the wind; a pencil lead is already broken. Contrasts the changing object marked by が with an object someone breaks, marked by を.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "折れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "折れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-116",
+      "term": "折る",
+      "role": "introduced",
+      "scope": "Folding a sheet of paper and breaking a chocolate bar into two; contrasts the object marked by を and the forms 折って and 折れて.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "折る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "折る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-117",
+      "term": "仰る",
+      "role": "introduced",
+      "scope": "Respect the person who speaks; report a teacher’s words and ask a listener to repeat what they said. Contrast with one’s own 言います and 申します.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "仰る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "仰る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-118",
+      "term": "冷房",
+      "role": "introduced",
+      "scope": "Cooling on a bus and selecting the cooling mode on a remote; distinguish 冷房 from 暖房.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "冷房",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "冷房",
+          "url": "https://bunpro.jp/vocabs/%E5%86%B7%E6%88%BF"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-119",
+      "term": "連絡",
+      "role": "introduced",
+      "scope": "Contact a friend by phone and receive a notice from school; distinguish the recipient, means and source of contact.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "連絡",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "連絡",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-120",
+      "term": "利用",
+      "role": "introduced",
+      "scope": "Using a bus service and a library facility; contrasts を利用する and の利用 with everyday tool use (使う).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "利用",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "利用",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-121",
+      "term": "留守",
+      "role": "introduced",
+      "scope": "An unsuccessful visit and a neighbour watering flowers during an absence. Distinguishes 留守 from an empty room and 留守番.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "留守",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "留守",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-122",
+      "term": "下がる",
+      "role": "introduced",
+      "scope": "A fall in air temperature and a price drop, marked by が; contrast with lowering a price.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "下がる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "下がる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-123",
+      "term": "探す",
+      "role": "introduced",
+      "scope": "Searching a bag for keys and looking for a quiet room; distinguish the search from a successful find.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "探す",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "探す",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-124",
+      "term": "下げる",
+      "role": "introduced",
+      "scope": "A shop worker lowers a price and a listener requests a lower TV volume; the affected object takes を.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "下げる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "下げる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-125",
+      "term": "差し上げる",
+      "role": "introduced",
+      "scope": "Giving flowers to a teacher and handing a visitor a map; contrast the direction of the gift with くださる.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "差し上げる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "差し上げる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-126",
+      "term": "騒ぐ",
+      "role": "introduced",
+      "scope": "Children making noise and a request for quiet in a corridor; distinguish noisy behaviour from the adjective うるさい.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "騒ぐ",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "騒ぐ",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-127",
+      "term": "触る",
+      "role": "introduced",
+      "scope": "A museum-style request not to touch a painting and feeling the texture of cloth; compare touching with holding.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "触る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "触る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-128",
+      "term": "生活",
+      "role": "introduced",
+      "scope": "Daily life in a town and living alone; distinguish residence (住む) from how one lives (生活する).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "生活",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "生活",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-129",
+      "term": "生産",
+      "role": "introduced",
+      "scope": "Producing bicycles and growing vegetables as a local industry; contrast industrial or agricultural production with making a meal.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "生産",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "生産",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-130",
+      "term": "戦争",
+      "role": "introduced",
+      "scope": "A library book about war and peace, and rebuilding a village bridge after a war; distinguish war from an argument between friends.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "戦争",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "戦争",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-131",
+      "term": "説明",
+      "role": "introduced",
+      "scope": "Explaining a camera to a customer and listening to a teacher explain an answer; distinguish the recipient and the subject matter.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "説明",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "説明",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-132",
+      "term": "試合",
+      "role": "introduced",
+      "scope": "A baseball game cancelled by rain and a match against another school; distinguish a competitive match from practice.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "試合",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "試合",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-133",
+      "term": "叱る",
+      "role": "introduced",
+      "scope": "A teacher correcting a pupil and a younger brother being scolded for breaking a promise; contrast active and passive roles.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "叱る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "叱る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-134",
+      "term": "試験",
+      "role": "introduced",
+      "scope": "Taking an exam versus passing it; contrast を受ける with に合格する without changing the N5 テスト card.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "試験",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "試験",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-135",
+      "term": "失敗",
+      "role": "introduced",
+      "scope": "Learning from bread that did not rise and trying a cake again; distinguish an unsuccessful attempt from choosing a wrong answer.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "失敗",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "失敗",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-136",
+      "term": "調べる",
+      "role": "introduced",
+      "scope": "Using a dictionary and checking the last train time online; contrast looking for a dictionary (探す) with using it to look up a meaning.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "調べる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "調べる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-137",
+      "term": "知らせる",
+      "role": "introduced",
+      "scope": "人に内容を知らせる: に menandai penerima, を menandai informasi. 知る berarti mengetahui sendiri.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "知らせる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "知らせる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-138",
+      "term": "紹介",
+      "role": "introduced",
+      "scope": "紹介する dapat memperkenalkan orang atau merekomendasikan tempat; 自己紹介 khusus perkenalan diri.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "紹介",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "紹介",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-139",
+      "term": "育てる",
+      "role": "introduced",
+      "scope": "育てる memakai を untuk anak atau tanaman yang dirawat; 育つ berarti tumbuh.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "育てる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "育てる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-140",
+      "term": "相談",
+      "role": "introduced",
+      "scope": "相談する dapat dilakukan dengan に (meminta saran kepada orang) atau と (berunding bersama); belum tentu masalah selesai.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "相談",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "相談",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-141",
+      "term": "滑る",
+      "role": "introduced",
+      "scope": "滑る adalah gerak meluncur, bisa disengaja atau tidak; tidak selalu sampai jatuh.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "滑る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "滑る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-142",
+      "term": "水泳",
+      "role": "introduced",
+      "scope": "水泳 adalah nama kegiatan olahraga; 泳ぐ adalah kata kerja berenang.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "水泳",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "水泳",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-143",
+      "term": "空く",
+      "role": "introduced",
+      "scope": "空く（すく）dapat menunjukkan berkurangnya kepadatan atau お腹が空く. Jangan menyamaratakan bacaan 空く（あく）.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "空く",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "空く",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-144",
+      "term": "済む",
+      "role": "introduced",
+      "scope": "済む menyatakan urusan telah selesai; bedakan dari 住む（すむ）yang berarti tinggal.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "済む",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "済む",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-145",
+      "term": "進む",
+      "role": "introduced",
+      "scope": "進む menandai hal yang maju dengan が. 進める menyatakan memajukan atau mengerjakan sesuatu lebih lanjut.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "進む",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "進む",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-146",
+      "term": "退院",
+      "role": "introduced",
+      "scope": "退院 adalah keluar setelah dirawat inap; lawannya 入院. Kata ini tidak menjamin semua penyakit sembuh.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "退院",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "退院",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-147",
+      "term": "倒れる",
+      "role": "introduced",
+      "scope": "倒れる menunjukkan jatuh atau roboh dari posisi tegak; penyebab pada orang tidak bisa diketahui hanya dari kata ini.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "倒れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "倒れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-148",
+      "term": "足りる",
+      "role": "introduced",
+      "scope": "足りる adalah kata kerja kecukupan; bentuk negatif 足りない, bandingkan 十分（じゅうぶん, cukup）.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "足りる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "足りる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-149",
+      "term": "足す",
+      "role": "introduced",
+      "scope": "AにBを足す berarti menambahkan B pada A. Bedakan dari 足りる yang menyatakan cukup.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "足す",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "足す",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-150",
+      "term": "建てる",
+      "role": "introduced",
+      "scope": "建てる untuk mendirikan bangunan; 立てる（たてる）antara lain menegakkan benda atau menyusun rencana.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "建てる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "建てる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-151",
+      "term": "尋ねる",
+      "role": "introduced",
+      "scope": "尋ねる berarti bertanya; berbeda dengan 訪ねる yang memiliki bacaan sama tetapi berarti mengunjungi.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "尋ねる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "尋ねる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-152",
+      "term": "訪ねる",
+      "role": "introduced",
+      "scope": "訪ねる berarti mengunjungi orang atau tempat, berbeda dari 尋ねる (bertanya); bacaan keduanya たずねる.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "訪ねる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "訪ねる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-153",
+      "term": "手伝う",
+      "role": "introduced",
+      "scope": "手伝う biasanya memberi bantuan pada kegiatan atau tugas; 助ける lebih luas dan bisa berarti menolong dari kesulitan atau bahaya.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "手伝う",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "手伝う",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-154",
+      "term": "届ける",
+      "role": "introduced",
+      "scope": "届ける menekankan pengantaran atau penyerahan kepada tujuan; 送る menyatakan pengiriman, 届く menyatakan sesuatu sampai.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "届ける",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "届ける",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-155",
+      "term": "泊まる",
+      "role": "introduced",
+      "scope": "Tempat menginap ditandai に. Bedakan 泊まる dari 止まる（とまる）yang berarti berhenti.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "泊まる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "泊まる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-156",
+      "term": "止める",
+      "role": "introduced",
+      "scope": "Mesin atau aliran air menjadi objek を. 止まる berarti berhenti. Untuk berhenti melakukan kegiatan, baca やめる, bukan とめる.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "止める",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "jlptmatome",
+          "level": "N4",
+          "topic": "止める（とめる）",
+          "url": "https://www.jlptmatome.com/lessons/n4/vocabulary/6013-%E6%AD%A2%E3%82%81%E3%82%8B"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-157",
+      "term": "取り替える",
+      "role": "introduced",
+      "scope": "Dalam AをBに取り替える, A dilepas dan B penggantinya. 直す berarti memperbaiki, belum tentu mengganti bagian.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "取り替える",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "取り替える",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-158",
+      "term": "漬ける",
+      "role": "introduced",
+      "scope": "Bahan memakai を, cairannya に. Bunyinya sama dengan つける dalam 電気をつける (menyalakan lampu), tetapi maknanya berbeda.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "漬ける",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "漬ける",
+          "url": "https://bunpro.jp/vocabs/%E6%BC%AC%E3%81%91%E3%82%8B"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-159",
+      "term": "付く",
+      "role": "introduced",
+      "scope": "Yang menempel memakai が; permukaannya に. 着く juga dibaca つく, tetapi berarti tiba di suatu tempat.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "付く",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "付く",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-160",
+      "term": "包む",
+      "role": "introduced",
+      "scope": "Yang dibungkus memakai を, bahan pembungkus memakai で. 箱に入れる berarti memasukkan ke kotak, belum tentu membungkus.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "包む",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "包む",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-161",
+      "term": "動く",
+      "role": "introduced",
+      "scope": "Mesin atau benda yang bergerak memakai が. 紙を動かす menyatakan seseorang menggerakkan kertas.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "動く",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "動く",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-162",
+      "term": "沸かす",
+      "role": "introduced",
+      "scope": "お湯を沸かす menyatakan tindakan seseorang. お湯が沸く menyatakan airnya mendidih.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "沸かす",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "沸かす",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-163",
+      "term": "沸く",
+      "role": "introduced",
+      "scope": "お湯が沸いた memberitahu keadaan air. Permintaan untuk mendidihkannya memakai 沸かしてください.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "沸く",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "沸く",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-164",
+      "term": "割れる",
+      "role": "introduced",
+      "scope": "皿が割れる menjelaskan apa yang terjadi pada piring. 皿を割る menyebut tindakan seseorang, sengaja atau tidak.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "割れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "割れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-165",
+      "term": "焼ける",
+      "role": "introduced",
+      "scope": "Dalam konteks hasil, パンが焼けた berarti roti sudah matang. パンを焼いた berarti seseorang memanggangnya. 焼ける di sini tidak berarti gosong.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "焼ける",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "焼ける",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-166",
+      "term": "焼く",
+      "role": "introduced",
+      "scope": "Makanan yang dipanggang memakai を. Saat membicarakan hasilnya, gunakan 魚が焼けた (ikannya sudah matang dipanggang).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "焼く",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "焼く",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-167",
+      "term": "汚れる",
+      "role": "introduced",
+      "scope": "服が汚れる menyoroti pakaian yang menjadi kotor. 服を汚す berarti seseorang atau sesuatu mengotorinya.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "汚れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "汚れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-kitchen-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-168",
+      "term": "通る",
+      "role": "introduced",
+      "scope": "Tempat yang dilewati memakai を. 通る tidak berarti berhenti sebentar di sana; mampir dinyatakan dengan 寄る.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "通る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "通る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-169",
+      "term": "続く",
+      "role": "introduced",
+      "scope": "授業が続く menyoroti berlangsungnya kelas. 授業を続ける menyoroti orang yang meneruskan kelas itu.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "続く",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "続く",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-170",
+      "term": "伝える",
+      "role": "introduced",
+      "scope": "Isi pesan memakai を atau kutipan と; penerimanya に. 知らせる menekankan membuat orang tahu. Maknanya dapat beririsan saat memberi kabar.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "伝える",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "伝える",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-171",
+      "term": "伺う",
+      "role": "introduced",
+      "scope": "Bentuk rendah hati untuk tindakan diri sendiri atau pihak sendiri. Sebagai verba netral, 尋ねる berarti bertanya dan 訪ねる berarti berkunjung; jangan memakai 伺う untuk meninggikan tindakan guru.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "伺う",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "伺う",
+          "url": "https://bunpro.jp/ja/vocabs/1655"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-172",
+      "term": "受ける",
+      "role": "introduced",
+      "scope": "Dalam レッスンを受ける kita adalah peserta. 試験を受ける berarti mengikuti ujian; lulus dinyatakan dengan 試験に合格する.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "受ける",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "受ける",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N5",
+          "topic": "受ける",
+          "url": "https://bunpro.jp/ja/vocabs/%E5%8F%97%E3%81%91%E3%82%8B"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-173",
+      "term": "移る",
+      "role": "introduced",
+      "scope": "Orang atau kegiatan berpindah ke tujuan に. 移す dipakai bila seseorang memindahkan sesuatu, misalnya いすを隣の部屋に移す.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "移る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "移る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-174",
+      "term": "写す",
+      "role": "introduced",
+      "scope": "Yang disalin memakai を dan media tujuannya に. 写す di sini menghasilkan salinan. 移す juga dibaca うつす tetapi berarti memindahkan.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "写す",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "写す",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-175",
+      "term": "約束",
+      "role": "introduced",
+      "scope": "約束 melibatkan janji atau kesepakatan. 予定 bisa hanya rencana sendiri; untuk memesan tempat ke penyedia layanan gunakan 予約.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "約束",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "約束",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-176",
+      "term": "寄る",
+      "role": "introduced",
+      "scope": "Tempat yang disinggahi memakai に. 本屋の前を通る hanya mengatakan kita melewati depan toko; belum tentu mampir.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "寄る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "寄る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-177",
+      "term": "予定",
+      "role": "introduced",
+      "scope": "Bentuk kamus + 予定です menyatakan rencana. Rencana belum tentu janji dengan orang lain (約束) atau pemesanan (予約).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "予定",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "予定",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-178",
+      "term": "用意",
+      "role": "introduced",
+      "scope": "皿を用意する berarti menyiapkan piring. Tidak harus membeli piring baru. 予習 khusus untuk mempelajari bahan pelajaran sebelum kelas.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "用意",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "用意",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-179",
+      "term": "予約",
+      "role": "introduced",
+      "scope": "予約 membuat layanan atau tempat disediakan untuk kita. 行く予定です hanya menyatakan rencana pergi; tempatnya belum tentu dipesan.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "予約",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "予約",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-class-plan-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-180",
+      "term": "捕まえる",
+      "role": "introduced",
+      "scope": "Yang ditangkap ditandai を. 捕まえる tidak menyebut alat yang dipakai; 釣る khusus untuk memancing dalam konteks ikan.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "捕まえる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "捕まえる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-181",
+      "term": "連れる",
+      "role": "introduced",
+      "scope": "Orang atau hewan yang diajak memakai を. Untuk membawa barang ke suatu tempat, gunakan 持って行く.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "連れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "連れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-182",
+      "term": "釣る",
+      "role": "introduced",
+      "scope": "川で魚を釣る menyebut lokasi dengan で dan sasaran dengan を. 魚を捕まえる dapat berarti menangkap ikan dengan cara lain juga.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "釣る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "釣る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-183",
+      "term": "植える",
+      "role": "introduced",
+      "scope": "花を植える adalah tindakan menanam. 花が咲く berarti bunganya mekar; penyiraman setelah menanam disebut 水をやる.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "植える",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "植える",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-184",
+      "term": "打つ",
+      "role": "introduced",
+      "scope": "Yang dipukul memakai を; alat memakai で. ボールを打つ berarti memukul bola, berbeda dari ボールを投げる (melempar).",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "打つ",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "打つ",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-185",
+      "term": "別れる",
+      "role": "introduced",
+      "scope": "友達と別れる di tempat tertentu biasanya berarti mengambil jalan masing-masing; tidak otomatis berarti persahabatan berakhir.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "別れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "別れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-186",
+      "term": "笑う",
+      "role": "introduced",
+      "scope": "笑う menggambarkan ekspresi. 喜ぶ menekankan rasa senang terhadap sesuatu, meskipun orang itu tidak tertawa.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "笑う",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "笑う",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-187",
+      "term": "役に立つ",
+      "role": "introduced",
+      "scope": "Yang berguna ditandai が. 道を探すのに menyatakan tujuannya. 手伝う berarti seseorang melakukan sesuatu untuk membantu.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "役に立つ",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "役に立つ",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-188",
+      "term": "止む",
+      "role": "introduced",
+      "scope": "雨が止む menyoroti hujan yang berhenti sendiri. Untuk kendaraan yang berhenti gunakan 止まる; untuk tindakan menghentikan sesuatu gunakan 止める.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "止む",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "止む",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-189",
+      "term": "痩せる",
+      "role": "introduced",
+      "scope": "痩せる menyatakan perubahan; 痩せている menggambarkan keadaan. Kata ini sendiri tidak mengatakan penyebabnya atau apakah perubahan itu diinginkan.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "痩せる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "痩せる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review"
+      ]
+    },
+    {
+      "cardId": "n4-v-190",
+      "term": "喜ぶ",
+      "role": "introduced",
+      "scope": "喜ぶ ialah verba untuk reaksi gembira. うれしい ialah adjektiva; 私はうれしいです mengungkapkan perasaan sendiri secara langsung.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "喜ぶ",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "喜ぶ",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-191",
+      "term": "揺れる",
+      "role": "introduced",
+      "scope": "枝が揺れる berfokus pada dahan yang bergoyang; 枝を揺らす berarti seseorang atau sesuatu menggoyangkan dahan.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "揺れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "揺れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-park-flashcards"
+      ]
+    }
+  ],
+  "remainingWork": [
+    "Capture and reconcile full independent N4 vocabulary inventories and actual N5 overlaps.",
+    "Expand contextual comprehension, Kanji/Bushu and reading/listening objectives before N4 closure."
+  ],
+  "appliedUnits": [
+    {
+      "unitId": "dapur",
+      "stage": "10A-69",
+      "objective": "Interpret kitchen instructions and distinguish actions from results.",
+      "sourcePages": [
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+      ],
+      "reviewedRows": [
+        {
+          "row": 175,
+          "cardId": "n4-v-156",
+          "term": "止める"
+        },
+        {
+          "row": 177,
+          "cardId": "n4-v-157",
+          "term": "取り替える"
+        },
+        {
+          "row": 181,
+          "cardId": "n4-v-158",
+          "term": "漬ける"
+        },
+        {
+          "row": 182,
+          "cardId": "n4-v-159",
+          "term": "付く"
+        },
+        {
+          "row": 186,
+          "cardId": "n4-v-160",
+          "term": "包む"
+        },
+        {
+          "row": 188,
+          "cardId": "n4-v-161",
+          "term": "動く"
+        },
+        {
+          "row": 195,
+          "cardId": "n4-v-162",
+          "term": "沸かす"
+        },
+        {
+          "row": 196,
+          "cardId": "n4-v-163",
+          "term": "沸く"
+        },
+        {
+          "row": 198,
+          "cardId": "n4-v-164",
+          "term": "割れる"
+        },
+        {
+          "row": 199,
+          "cardId": "n4-v-165",
+          "term": "焼ける"
+        },
+        {
+          "row": 200,
+          "cardId": "n4-v-166",
+          "term": "焼く"
+        },
+        {
+          "row": 205,
+          "cardId": "n4-v-167",
+          "term": "汚れる"
+        }
+      ],
+      "reused": [
+        "n4-v-153",
+        "n4-v-148",
+        "n4-v-149",
+        "n4-v-83"
+      ],
+      "remainingRows175to212": [
+        176,
+        178,
+        179,
+        180,
+        183,
+        184,
+        185,
+        187,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        197,
+        201,
+        202,
+        203,
+        204,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212
+      ],
+      "dispositions": "Use JLPTMatome for とめる; the やめる entry at JapaneseTest4You is not evidence for this reading. Bunpro verifies the cooking sense of 漬ける. Remaining rows may already have a card; do not re-add by default.",
+      "reading": [
+        "bawaan",
+        "alat",
+        "titipan"
+      ],
+      "listening": [
+        "bungkus",
+        "belanja",
+        "piring"
+      ]
+    },
+    {
+      "unitId": "jadwal-kelas",
+      "stage": "10A-70",
+      "objective": "Follow registration instructions, relay messages and distinguish a changed room, route or meeting place from an unchanged time.",
+      "sourcePages": [
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+      ],
+      "reviewedRows": [
+        {
+          "row": 176,
+          "cardId": "n4-v-168",
+          "term": "通る"
+        },
+        {
+          "row": 178,
+          "cardId": "n4-v-02",
+          "term": "続ける"
+        },
+        {
+          "row": 179,
+          "cardId": "n4-v-169",
+          "term": "続く"
+        },
+        {
+          "row": 185,
+          "cardId": "n4-v-170",
+          "term": "伝える"
+        },
+        {
+          "row": 189,
+          "cardId": "n4-v-171",
+          "term": "伺う"
+        },
+        {
+          "row": 190,
+          "cardId": "n4-v-172",
+          "term": "受ける"
+        },
+        {
+          "row": 192,
+          "cardId": "n4-v-173",
+          "term": "移る"
+        },
+        {
+          "row": 193,
+          "cardId": "n4-v-174",
+          "term": "写す"
+        },
+        {
+          "row": 202,
+          "cardId": "n4-v-175",
+          "term": "約束"
+        },
+        {
+          "row": 207,
+          "cardId": "n4-v-176",
+          "term": "寄る"
+        },
+        {
+          "row": 208,
+          "cardId": "n4-v-32",
+          "term": "予習"
+        },
+        {
+          "row": 209,
+          "cardId": "n4-v-177",
+          "term": "予定"
+        },
+        {
+          "row": 210,
+          "cardId": "n4-v-178",
+          "term": "用意"
+        },
+        {
+          "row": 211,
+          "cardId": "n4-v-179",
+          "term": "予約"
+        }
+      ],
+      "reused": [
+        "n4-v-151",
+        "n4-v-152",
+        "n4-v-137",
+        "n4-v-01",
+        "n4-v-82"
+      ],
+      "remainingRows175to212": [
+        180,
+        183,
+        184,
+        187,
+        191,
+        194,
+        197,
+        201,
+        203,
+        204,
+        206,
+        212
+      ],
+      "dispositions": "Rows 178 and 208 retain their canonical SRS IDs. Bunpro confirms the humble asking and visiting senses of 伺う. For 受ける, JLPT Sensei teaches taking a lesson or test; JapaneseTest4You lists the headword more broadly, and Bunpro assigns it N5. This unit practices the lesson/test sense and adds no N5 record.",
+      "reading": [
+        "ruang",
+        "daftar",
+        "rute"
+      ],
+      "listening": [
+        "terlambat",
+        "tempat",
+        "jemput"
+      ]
+    },
+    {
+      "unitId": "taman",
+      "stage": "10A-71",
+      "objective": "Follow park activity notices and spoken changes, identifying who participates, where to meet and what to do in each condition.",
+      "sourcePages": [
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/"
+      ],
+      "reviewedRows": [
+        {
+          "row": 180,
+          "cardId": "n4-v-180",
+          "term": "捕まえる"
+        },
+        {
+          "row": 183,
+          "cardId": "n4-v-181",
+          "term": "連れる"
+        },
+        {
+          "row": 184,
+          "cardId": "n4-v-182",
+          "term": "釣る"
+        },
+        {
+          "row": 187,
+          "cardId": "n4-v-183",
+          "term": "植える"
+        },
+        {
+          "row": 191,
+          "cardId": "n4-v-184",
+          "term": "打つ"
+        },
+        {
+          "row": 194,
+          "cardId": "n4-v-185",
+          "term": "別れる"
+        },
+        {
+          "row": 197,
+          "cardId": "n4-v-186",
+          "term": "笑う"
+        },
+        {
+          "row": 201,
+          "cardId": "n4-v-187",
+          "term": "役に立つ"
+        },
+        {
+          "row": 203,
+          "cardId": "n4-v-188",
+          "term": "止む"
+        },
+        {
+          "row": 206,
+          "cardId": "n4-v-190",
+          "term": "喜ぶ"
+        },
+        {
+          "row": 212,
+          "cardId": "n4-v-191",
+          "term": "揺れる"
+        }
+      ],
+      "reused": [
+        "n4-v-177",
+        "n4-v-178"
+      ],
+      "outsideUnit": [
+        {
+          "row": 204,
+          "cardId": "n4-v-189",
+          "term": "痩せる"
+        }
+      ],
+      "remainingRows175to212": [],
+      "dispositions": "All twelve remaining source headwords match JLPT Sensei and JapaneseTest4You. 痩せる is taught separately in general flashcards and timed quizzes rather than as a park task. Earlier unit records retain their historical remaining-row snapshots.",
+      "reading": [
+        "kebun",
+        "kolam",
+        "bola"
+      ],
+      "listening": [
+        "berteduh",
+        "teman",
+        "foto"
+      ]
+    }
+  ],
+  "referenceWindows": [
+    {
+      "checked": "2026-12-11",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 86,
+      "lastRow": 92,
+      "scope": "Consecutive rows from the ordered source, all independently located in the comparison source. IDs map standalone TENKA vocabulary cards only; null means no such card yet, not absence from every example or grammar lesson.",
+      "rows": [
+        {
+          "term": "間に合う",
+          "cardId": "n4-v-01"
+        },
+        {
+          "term": "回る",
+          "cardId": "n4-v-87"
+        },
+        {
+          "term": "召し上がる",
+          "cardId": "n4-v-88"
+        },
+        {
+          "term": "見える",
+          "cardId": "n4-v-16"
+        },
+        {
+          "term": "見つかる",
+          "cardId": "n4-v-85"
+        },
+        {
+          "term": "見つける",
+          "cardId": "n4-v-86"
+        },
+        {
+          "term": "戻る",
+          "cardId": "n4-v-89"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-12",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 93,
+      "lastRow": 100,
+      "scope": "Consecutive rows from the ordered source, all independently located in the comparison source. IDs map standalone TENKA vocabulary cards only; null means no such card yet, not absence from every example or grammar lesson.",
+      "rows": [
+        {
+          "term": "申し上げる",
+          "cardId": "n4-v-90"
+        },
+        {
+          "term": "申す",
+          "cardId": "n4-v-91"
+        },
+        {
+          "term": "迎える",
+          "cardId": "n4-v-92"
+        },
+        {
+          "term": "向かう",
+          "cardId": "n4-v-93"
+        },
+        {
+          "term": "無理",
+          "cardId": "n4-v-69"
+        },
+        {
+          "term": "投げる",
+          "cardId": "n4-v-94"
+        },
+        {
+          "term": "泣く",
+          "cardId": "n5-v-19-verbs-a-013"
+        },
+        {
+          "term": "無くなる",
+          "cardId": "n4-v-95"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-12",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 101,
+      "lastRow": 105,
+      "scope": "Consecutive rows from the ordered source, all independently located in the comparison source. IDs map standalone TENKA vocabulary cards only; null means no such card yet, not absence from every example or grammar lesson.",
+      "rows": [
+        {
+          "term": "亡くなる",
+          "cardId": "n4-v-96"
+        },
+        {
+          "term": "直る",
+          "cardId": "n4-v-42"
+        },
+        {
+          "term": "治る",
+          "cardId": "n4-v-43"
+        },
+        {
+          "term": "慣れる",
+          "cardId": "n4-v-97"
+        },
+        {
+          "term": "鳴る",
+          "cardId": "n4-v-98"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-12",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 106,
+      "lastRow": 109,
+      "scope": "Consecutive rows from the ordered source, all independently located in the comparison source. IDs map standalone TENKA vocabulary cards only; null means no such card yet, not absence from every example or grammar lesson.",
+      "rows": [
+        {
+          "term": "寝坊",
+          "cardId": "n4-v-99"
+        },
+        {
+          "term": "眠る",
+          "cardId": "n4-v-100"
+        },
+        {
+          "term": "逃げる",
+          "cardId": "n4-v-101"
+        },
+        {
+          "term": "似る",
+          "cardId": "n4-v-102"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-13",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 110,
+      "lastRow": 114,
+      "scope": "Consecutive rows from the ordered source, all independently located in the comparison source. IDs map standalone TENKA vocabulary cards only; null means no such card yet, not absence from every example or grammar lesson.",
+      "rows": [
+        {
+          "term": "残る",
+          "cardId": "n4-v-103"
+        },
+        {
+          "term": "乗り換える",
+          "cardId": "n4-v-36"
+        },
+        {
+          "term": "濡れる",
+          "cardId": "n4-v-104"
+        },
+        {
+          "term": "塗る",
+          "cardId": "n5-v-22-gaps-023"
+        },
+        {
+          "term": "盗む",
+          "cardId": "n4-v-105"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-13",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 115,
+      "lastRow": 119,
+      "scope": "Consecutive rows from the ordered source, all independently located in the comparison source. IDs map standalone TENKA vocabulary cards only; null means no such card yet, not absence from every example or grammar lesson.",
+      "rows": [
+        {
+          "term": "入学",
+          "cardId": "n4-v-34"
+        },
+        {
+          "term": "入院",
+          "cardId": "n4-v-106"
+        },
+        {
+          "term": "落ちる",
+          "cardId": "n4-v-44"
+        },
+        {
+          "term": "驚く",
+          "cardId": "n4-v-107"
+        },
+        {
+          "term": "踊る",
+          "cardId": "n4-v-108"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-13",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://bunpro.jp/ja/vocabs/%E3%81%8A%E5%87%BA%E3%81%A7%E3%81%AB%E3%81%AA%E3%82%8B",
+      "firstRow": 120,
+      "lastRow": 120,
+      "scope": "JapaneseTest4You had no matching おいで / お出で headword in the checked list. Bunpro independently lists the expression at N4 with presence, coming and going senses.",
+      "rows": [
+        {
+          "term": "お出でになる",
+          "cardId": "n4-v-109"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-13",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 121,
+      "lastRow": 122,
+      "scope": "Consecutive rows from the ordered source, all independently located in the comparison source. IDs map standalone TENKA vocabulary cards only; null means no such card yet, not absence from every example or grammar lesson.",
+      "rows": [
+        {
+          "term": "お祝い",
+          "cardId": "n4-v-110"
+        },
+        {
+          "term": "行う",
+          "cardId": "n4-v-111"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-13",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 123,
+      "lastRow": 127,
+      "scope": "Consecutive rows from the ordered source, all independently located in the comparison source. IDs map standalone TENKA vocabulary cards only; null means no such card yet, not absence from every example or grammar lesson.",
+      "rows": [
+        {
+          "term": "怒る",
+          "cardId": "n4-v-112"
+        },
+        {
+          "term": "起こす",
+          "cardId": "n4-v-113"
+        },
+        {
+          "term": "遅れる",
+          "cardId": "n4-v-82"
+        },
+        {
+          "term": "送る",
+          "cardId": "n5-v-22-gaps-021"
+        },
+        {
+          "term": "思い出す",
+          "cardId": "n4-v-114"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-17",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 128,
+      "lastRow": 128,
+      "scope": "Both N4 lists include 折れる in the intransitive breaking sense.",
+      "rows": [
+        {
+          "term": "折れる",
+          "cardId": "n4-v-115"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-17",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/flashcard/learn-jlpt-n5-vocabulary-%E9%99%8D%E3%82%8A%E3%82%8B-oriru/",
+      "firstRow": 129,
+      "lastRow": 129,
+      "scope": "The ordered N4 source prints 下りる for getting off. The independent N5 entry lists both spellings and illustrates leaving a train with 降りる. Map only that vehicle sense to the existing N5 card; do not infer other senses or a new N4 review target.",
+      "usageSource": "https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93927001_12.pdf#page=14",
+      "rows": [
+        {
+          "term": "下りる",
+          "cardId": "n5-v-33",
+          "cardTerm": "降りる",
+          "reading": "おりる",
+          "cardMeaning": "turun dari kendaraan"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-17",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 130,
+      "lastRow": 130,
+      "scope": "Both N4 lists include the transitive verb. JLPT Sensei explicitly includes folding as well as breaking; JapaneseTest4You lists the breaking sense.",
+      "rows": [
+        {
+          "term": "折る",
+          "cardId": "n4-v-116"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-17",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 131,
+      "lastRow": 132,
+      "scope": "Both N4 inventories list the two headwords; the dropping sense of 落とす already has a card.",
+      "rows": [
+        {
+          "term": "仰る",
+          "cardId": "n4-v-117"
+        },
+        {
+          "term": "落とす",
+          "cardId": "n4-v-45"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-17",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://bunpro.jp/vocabs/%E5%86%B7%E6%88%BF",
+      "firstRow": 133,
+      "lastRow": 133,
+      "scope": "Bunpro independently lists the indoor cooling sense at N4.",
+      "rows": [
+        {
+          "term": "冷房",
+          "cardId": "n4-v-118"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-17",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 134,
+      "lastRow": 134,
+      "scope": "Both N4 inventories list contact or getting in touch.",
+      "rows": [
+        {
+          "term": "連絡",
+          "cardId": "n4-v-119"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-17",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 135,
+      "lastRow": 136,
+      "scope": "Both independent N4 inventories list these headwords. The reference window covers using a service or facility and being away from home.",
+      "rows": [
+        {
+          "term": "利用",
+          "cardId": "n4-v-120"
+        },
+        {
+          "term": "留守",
+          "cardId": "n4-v-121"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-18",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 137,
+      "lastRow": 139,
+      "scope": "Both independent N4 inventories list these headwords. The cards contrast a level falling with someone lowering it and distinguish searching from finding.",
+      "rows": [
+        {
+          "term": "下がる",
+          "cardId": "n4-v-122"
+        },
+        {
+          "term": "探す",
+          "cardId": "n4-v-123"
+        },
+        {
+          "term": "下げる",
+          "cardId": "n4-v-124"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-18",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 140,
+      "lastRow": 142,
+      "scope": "All three headwords appear in both N4 inventories. The new cards teach humble giving, noisy behaviour and physical touch.",
+      "rows": [
+        {
+          "term": "差し上げる",
+          "cardId": "n4-v-125"
+        },
+        {
+          "term": "騒ぐ",
+          "cardId": "n4-v-126"
+        },
+        {
+          "term": "触る",
+          "cardId": "n4-v-127"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-19",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 143,
+      "lastRow": 145,
+      "scope": "Both publishers list all three headwords. The daily-life and production cards also teach their する forms. The history card teaches 戦争 as a noun.",
+      "rows": [
+        {
+          "term": "生活",
+          "cardId": "n4-v-128"
+        },
+        {
+          "term": "生産",
+          "cardId": "n4-v-129"
+        },
+        {
+          "term": "戦争",
+          "cardId": "n4-v-130"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-19",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 146,
+      "lastRow": 148,
+      "scope": "Both publishers list 説明, 試合 and 叱る. The cards teach an explanation and its participants, a match and its opponent, and the two roles in a reprimand.",
+      "rows": [
+        {
+          "term": "説明",
+          "cardId": "n4-v-131"
+        },
+        {
+          "term": "試合",
+          "cardId": "n4-v-132"
+        },
+        {
+          "term": "叱る",
+          "cardId": "n4-v-133"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-19",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 149,
+      "lastRow": 151,
+      "scope": "Both publishers list 試験, 失敗 and 調べる. The exam card teaches taking versus passing; the other cards teach unsuccessful attempts and looking up information.",
+      "rows": [
+        {
+          "term": "試験",
+          "cardId": "n4-v-134"
+        },
+        {
+          "term": "失敗",
+          "cardId": "n4-v-135"
+        },
+        {
+          "term": "調べる",
+          "cardId": "n4-v-136"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-19",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 152,
+      "lastRow": 174,
+      "scope": "Adaptive first sub-unit: 19 new cards, two existing cards, two unresolved source-level disagreements. The 21 mapped headwords match both lists; 空く teaches both hunger and easing crowding. The window remains OPEN.",
+      "rows": [
+        {
+          "term": "知らせる",
+          "cardId": "n4-v-137"
+        },
+        {
+          "term": "生じる",
+          "cardId": null,
+          "reason": "Not found in JapaneseTest4You N4 list; Bunpro N1, defer pending level reconciliation.",
+          "levelDisagreement": {
+            "source": "bunpro",
+            "level": "N1",
+            "url": "https://bunpro.jp/vocabs/%E7%94%9F%E3%81%98%E3%82%8B"
+          }
+        },
+        {
+          "term": "紹介",
+          "cardId": "n4-v-138"
+        },
+        {
+          "term": "育てる",
+          "cardId": "n4-v-139"
+        },
+        {
+          "term": "卒業",
+          "cardId": "n4-v-35"
+        },
+        {
+          "term": "相談",
+          "cardId": "n4-v-140"
+        },
+        {
+          "term": "滑る",
+          "cardId": "n4-v-141"
+        },
+        {
+          "term": "水泳",
+          "cardId": "n4-v-142"
+        },
+        {
+          "term": "空く",
+          "cardId": "n4-v-143"
+        },
+        {
+          "term": "済む",
+          "cardId": "n4-v-144"
+        },
+        {
+          "term": "進む",
+          "cardId": "n4-v-145"
+        },
+        {
+          "term": "捨てる",
+          "cardId": "n4-v-84"
+        },
+        {
+          "term": "退院",
+          "cardId": "n4-v-146"
+        },
+        {
+          "term": "誕生",
+          "cardId": null,
+          "reason": "Not found in JapaneseTest4You N4 list; Meshclass N2, JLearn N3; defer pending level reconciliation.",
+          "levelDisagreements": [
+            {
+              "source": "meshclass",
+              "level": "N2",
+              "url": "https://meshclass.com/ja/vocabulary/detail/753474317936684d4d4b43393159354c6635745156673d3d"
+            },
+            {
+              "source": "jlearn",
+              "level": "N3",
+              "url": "https://jlearn.net/dictionary/%E8%AA%95%E7%94%9F"
+            }
+          ]
+        },
+        {
+          "term": "倒れる",
+          "cardId": "n4-v-147"
+        },
+        {
+          "term": "足りる",
+          "cardId": "n4-v-148"
+        },
+        {
+          "term": "足す",
+          "cardId": "n4-v-149"
+        },
+        {
+          "term": "建てる",
+          "cardId": "n4-v-150"
+        },
+        {
+          "term": "尋ねる",
+          "cardId": "n4-v-151"
+        },
+        {
+          "term": "訪ねる",
+          "cardId": "n4-v-152"
+        },
+        {
+          "term": "手伝う",
+          "cardId": "n4-v-153"
+        },
+        {
+          "term": "届ける",
+          "cardId": "n4-v-154"
+        },
+        {
+          "term": "泊まる",
+          "cardId": "n4-v-155"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-21",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/2/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 175,
+      "lastRow": 200,
+      "scope": "Consolidated from Stages 69–71. See each card’s referenceMatches for independent sense evidence and exceptions (止める, 漬ける, 伺う, 受ける). Existing IDs stay canonical.",
+      "rows": [
+        {
+          "term": "止める",
+          "cardId": "n4-v-156"
+        },
+        {
+          "term": "通る",
+          "cardId": "n4-v-168"
+        },
+        {
+          "term": "取り替える",
+          "cardId": "n4-v-157"
+        },
+        {
+          "term": "続ける",
+          "cardId": "n4-v-02"
+        },
+        {
+          "term": "続く",
+          "cardId": "n4-v-169"
+        },
+        {
+          "term": "捕まえる",
+          "cardId": "n4-v-180"
+        },
+        {
+          "term": "漬ける",
+          "cardId": "n4-v-158"
+        },
+        {
+          "term": "付く",
+          "cardId": "n4-v-159"
+        },
+        {
+          "term": "連れる",
+          "cardId": "n4-v-181"
+        },
+        {
+          "term": "釣る",
+          "cardId": "n4-v-182"
+        },
+        {
+          "term": "伝える",
+          "cardId": "n4-v-170"
+        },
+        {
+          "term": "包む",
+          "cardId": "n4-v-160"
+        },
+        {
+          "term": "植える",
+          "cardId": "n4-v-183"
+        },
+        {
+          "term": "動く",
+          "cardId": "n4-v-161"
+        },
+        {
+          "term": "伺う",
+          "cardId": "n4-v-171"
+        },
+        {
+          "term": "受ける",
+          "cardId": "n4-v-172"
+        },
+        {
+          "term": "打つ",
+          "cardId": "n4-v-184"
+        },
+        {
+          "term": "移る",
+          "cardId": "n4-v-173"
+        },
+        {
+          "term": "写す",
+          "cardId": "n4-v-174"
+        },
+        {
+          "term": "別れる",
+          "cardId": "n4-v-185"
+        },
+        {
+          "term": "沸かす",
+          "cardId": "n4-v-162"
+        },
+        {
+          "term": "沸く",
+          "cardId": "n4-v-163"
+        },
+        {
+          "term": "笑う",
+          "cardId": "n4-v-186"
+        },
+        {
+          "term": "割れる",
+          "cardId": "n4-v-164"
+        },
+        {
+          "term": "焼ける",
+          "cardId": "n4-v-165"
+        },
+        {
+          "term": "焼く",
+          "cardId": "n4-v-166"
+        }
+      ]
+    },
+    {
+      "checked": "2026-12-21",
+      "orderedSource": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/page/3/",
+      "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+      "firstRow": 201,
+      "lastRow": 212,
+      "scope": "Consolidated from Stages 69–71. See each card’s referenceMatches for independent sense evidence and exceptions (止める, 漬ける, 伺う, 受ける). Existing IDs stay canonical.",
+      "rows": [
+        {
+          "term": "役に立つ",
+          "cardId": "n4-v-187"
+        },
+        {
+          "term": "約束",
+          "cardId": "n4-v-175"
+        },
+        {
+          "term": "止む",
+          "cardId": "n4-v-188"
+        },
+        {
+          "term": "痩せる",
+          "cardId": "n4-v-189"
+        },
+        {
+          "term": "汚れる",
+          "cardId": "n4-v-167"
+        },
+        {
+          "term": "喜ぶ",
+          "cardId": "n4-v-190"
+        },
+        {
+          "term": "寄る",
+          "cardId": "n4-v-176"
+        },
+        {
+          "term": "予習",
+          "cardId": "n4-v-32"
+        },
+        {
+          "term": "予定",
+          "cardId": "n4-v-177"
+        },
+        {
+          "term": "用意",
+          "cardId": "n4-v-178"
+        },
+        {
+          "term": "予約",
+          "cardId": "n4-v-179"
+        },
+        {
+          "term": "揺れる",
+          "cardId": "n4-v-191"
+        }
+      ]
+    }
+  ]
+}
