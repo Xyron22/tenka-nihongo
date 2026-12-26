@@ -245,20 +245,21 @@ function level(){
     <button class="study-row tone-green" onclick="startQuiz('${l}','listening')"><span class="study-row-icon">🎧</span><div class="study-row-copy"><b>Listening Quiz</b><small>Dengar Jepang → pilih arti</small></div><span class="study-row-end">›</span></button>
   </div>${l==='N4'?appliedUnits().map(appliedMenu).join(''):''}`;
 }
-function appliedUnits(){return [window.TENKA_N4_KITCHEN,window.TENKA_N4_PLAN,window.TENKA_N4_PARK].filter(Boolean)}
+function appliedUnits(){return [window.TENKA_N4_KITCHEN,window.TENKA_N4_PLAN,window.TENKA_N4_PARK,window.TENKA_N4_TRANSIT].filter(Boolean)}
+function unitCardIds(u){return [...(u.kanji||[]),...u.vocab]}
 function appliedMenu(u){
   const btn=(mode,title,sub,disabled=false)=>`<button class="study-row tone-cyan" onclick="openN4Practice('${u.id}','${mode}')" ${disabled?'disabled':''}><div class="study-row-copy"><b>${htmlSafe(title)}</b><small>${htmlSafe(sub)}</small></div><span class="study-row-end">›</span></button>`;
   const practice=mode=>{
     const key=`N4-${u.id}-${mode}`,n=state.progress.quizRuns[key]||0,audio=mode==='listening',blocked=audio&&(!state.settings.voice||!('speechSynthesis' in window));
     return btn(mode,audio?(u.listeningLabel||'Simak pesan dari dapur'):(u.readingLabel||'Baca catatan kelas'),blocked?(state.settings.voice?'Pemutar suara tidak tersedia di browser ini.':'Aktifkan suara di Setting untuk menyimak.'):`${u[mode].length} soal tanpa timer · ${n?`${n} sesi selesai · terbaik ${state.progress.best[key]}%`:'Belum dikerjakan'}`,blocked);
   };
-  return `<section aria-label="Unit ${htmlSafe(u.id)}"><h3>${htmlSafe(u.title)}</h3><p>${htmlSafe(u.intro||'Ikuti instruksi dan cek hasilnya: apakah air harus dididihkan, atau sudah mendidih?')}</p><div class="study-list">${btn('cards',u.cardsLabel||'Pelajari kosakata dapur',`${u.vocab.length} kartu ${u.deckHint||'dari persiapan sampai beres-beres'}`)}${practice('reading')}${practice('listening')}</div></section>`;
+  return `<section aria-label="Unit ${htmlSafe(u.id)}"><h3>${htmlSafe(u.title)}</h3><p>${htmlSafe(u.intro||'Ikuti instruksi dan cek hasilnya: apakah air harus dididihkan, atau sudah mendidih?')}</p><div class="study-list">${btn('cards',u.cardsLabel||'Pelajari kosakata dapur',`${unitCardIds(u).length} kartu ${u.deckHint||'dari persiapan sampai beres-beres'}`)}${practice('reading')}${practice('listening')}</div></section>`;
 }
 function openKitchen(mode){openN4Practice('dapur',mode)}
 function openN4Practice(id,mode){
   const u=appliedUnits().find(unit=>unit.id===id);if(!u||state.level!=='N4'||state.view!=='level')return;
   if(mode==='cards'){
-    const byId=new Map(allLevelCards('N4').map(c=>[c.id,c]));openCustomFlash(u.vocab.map(id=>byId.get(id)),'level','vocab');return;
+    const byId=new Map(allLevelCards('N4').map(c=>[c.id,c]));openCustomFlash(unitCardIds(u).map(id=>byId.get(id)),'level','vocab');return;
   }
   if(!['reading','listening'].includes(mode)||mode==='listening'&&(!state.settings.voice||!('speechSynthesis' in window)))return;
   const items=u[mode].map(p=>{
@@ -286,9 +287,10 @@ function cardFront(c){
   if(c._kind==='tool')return `<img class="tool-flash-image" src="${htmlSafe(c.image||'')}" alt="${htmlSafe(c.term||'alat medis')}"><div class="tool-flash-term">${htmlSafe(c.term||'')}</div>`;
   return `<div class="term">${c.term}</div>`;
 }
+function richN4Card(c){return c._level==='N4'&&(c._kind==='vocab'||c.kanjiSource==='transit')}
 function cardBack(c){
   if(c._kind==='tool')return `<div class="reading">${htmlSafe(c.reading||'')}</div><div class="meaning">${htmlSafe(c.meaning||'')}</div><div class="tool-flash-block"><b>${htmlSafe(c.functionJP||'')}</b>${c.functionReading?`<small>${htmlSafe(c.functionReading)}</small>`:''}${c.functionID?`<div>🇮🇩 ${htmlSafe(c.functionID)}</div>`:''}</div><div class="example"><b>${htmlSafe(c.example||'')}</b>${c.exampleReading?`<br><small>${htmlSafe(c.exampleReading)}</small>`:''}<br>${htmlSafe(c.exampleMeaning||'')}</div>`;
-  const extra=c._level==='N4'&&c._kind==='vocab'&&c.extraExample?`<div class="example"><b>${htmlSafe(c.extraExample)}</b><br><small>${htmlSafe(c.extraExampleReading||'')}</small><br>${htmlSafe(c.extraExampleMeaning||'')}</div>`:'';
+  const extra=richN4Card(c)&&c.extraExample?`<div class="example"><b>${htmlSafe(c.extraExample)}</b><br><small>${htmlSafe(c.extraExampleReading||'')}</small><br>${htmlSafe(c.extraExampleMeaning||'')}</div>`:'';
   return `<div class="reading">${c.reading||''}</div>${c.romaji?`<div class="subtle">${c.romaji}</div>`:''}<div class="meaning">${c.meaning||''}</div><div class="example"><b>${c.example||''}</b>${c.exampleReading?`<br><small>${c.exampleReading}</small>`:''}<br>${c.exampleMeaning||''}</div>${extra}`;
 }
 function kanjiStudyNotes(c){
@@ -302,7 +304,7 @@ function kanjiStudyNotes(c){
   <p><b>Komponen visual:</b> ${htmlSafe((c.components||[]).join(' + '))}</p>
   <p><b>Mnemonic:</b> ${htmlSafe(c.mnemonic)}<br><small>Cerita ini alat bantu ingatan, bukan etimologi atau asal-usul historis kanji.</small></p>
   <p><b>Contoh kata:</b><br>${(c.words||[]).map(w=>`${htmlSafe(w.term)}（${htmlSafe(w.reading)}）— ${htmlSafe(w.meaning)}`).join('<br>')}</p>
-  <small>Metadata: <a href="https://www.edrdg.org/wiki/KANJIDIC_Project.html" target="_blank" rel="noopener">KANJIDIC2 / EDRDG</a> · Goresan: <a href="https://kanjivg.tagaini.net/" target="_blank" rel="noopener">KanjiVG</a>. <a href="./docs/N5_KANJI_SOURCES.md" target="_blank" rel="noopener">Sumber & lisensi</a>.</small></details>`;
+  ${c.kanjiSource==='transit'?'<small>'+c.strokeCount+' goresan · <a href="./docs/N4_TRANSIT_SOURCES.md" target="_blank" rel="noopener">Sumber unit perjalanan</a></small>':`<small>Metadata: <a href="https://www.edrdg.org/wiki/KANJIDIC_Project.html" target="_blank" rel="noopener">KANJIDIC2 / EDRDG</a> · Goresan: <a href="https://kanjivg.tagaini.net/" target="_blank" rel="noopener">KanjiVG</a>. <a href="./docs/N5_KANJI_SOURCES.md" target="_blank" rel="noopener">Sumber & lisensi</a>.</small>`}</details>`;
 }
 function flash(){
   const c=currentCard();if(!c)return `<section class="session-complete"><div class="session-complete-icon">🎉</div><span>SESSION COMPLETE</span><h2>Selesai</h2><p>Tidak ada kartu lagi di sesi ini.</p><button class="action primary" onclick="go('${state.returnView}')">Kembali</button></section>`;
@@ -312,12 +314,12 @@ function flash(){
   const srsHint=isToolMode?`<div class="subtle tool-srs-hint">Nilai kartu untuk memasukkannya ke jadwal review.</div>`:'';
   const reviewControls=`<div class="controls srs-controls"><button class="action bad" onclick="rateCard('again')"><span>😵</span>Lagi</button><button class="action blue" onclick="rateCard('good')"><span>🙂</span>Hafal</button><button class="action ok" onclick="rateCard('easy')"><span>✨</span>Mudah</button></div>`;
   const voicePolicy=c._kind==='vocab'?(c._level==='N5'?window.TENKA_N5_QUIZ:c._level==='N4'?window.TENKA_N4_QUIZ:c._level==='KAIGO'?window.TENKA_KAIGO_QUIZ:null):null;
-  const voiceText=voicePolicy?voicePolicy.primaryReading(c):isToolCard?(c.reading||c.term):(c.term||c.reading||c.kanji);
+  const voiceText=voicePolicy?voicePolicy.primaryReading(c):c.kanjiSource==='transit'?c.reading.split('・')[0]:isToolCard?(c.reading||c.term):(c.term||c.reading||c.kanji);
   return `<div class="study-session-head"><button class="back" onclick="go('${state.returnView}')">←</button><div class="study-session-meta"><span>${modeLabel.toUpperCase()}</span><b>${index}/${total}</b><div class="study-session-track"><i style="width:${pct}%"></i></div></div><button class="icon-btn session-audio" onclick="speakText('${esc(voiceText)}')" aria-label="Putar pengucapan">🔊</button></div>
-  <div class="flash-wrap"><div class="flash ${isToolCard?'tool-flash':''} ${isKaigoCard?'kaigo-flash':''} ${c._level==='N4'&&c._kind==='vocab'?'n4-vocab-flash':''} ${state.flipped?'flipped':''}" onclick="flipCard()"><div class="face"><div class="flash-side-label">QUESTION</div>${cardFront(c)}<div class="flash-tap-hint"><span>↻</span> Tap untuk balik</div></div><div class="face backface"><div class="flash-side-label">ANSWER</div>${cardBack(c)}</div></div></div>
+  <div class="flash-wrap"><div class="flash ${isToolCard?'tool-flash':''} ${isKaigoCard?'kaigo-flash':''} ${richN4Card(c)?'n4-vocab-flash':''} ${state.flipped?'flipped':''}" onclick="flipCard()"><div class="face"><div class="flash-side-label">QUESTION</div>${cardFront(c)}<div class="flash-tap-hint"><span>↻</span> Tap untuk balik</div></div><div class="face backface"><div class="flash-side-label">ANSWER</div>${cardBack(c)}</div></div></div>
   ${c.note?`<details class="muted-box"><summary>Catatan pemakaian</summary><p>${htmlSafe(c.note)}</p></details>`:''}
   ${c._kind==='kanji'?kanjiStudyNotes(c):''}
-  ${c._kind==='kanji'?`<div class="small-actions flash-extra-actions"><button class="pill" onclick="openKakijun('${c.id}')">✍️ Kakijun</button><button class="pill" onclick="speakText('${esc(c.example||c.kanji)}')">🔊 Contoh</button></div>`:''}
+  ${c._kind==='kanji'?`<div class="small-actions flash-extra-actions"><button class="pill" onclick="openKakijun('${c.id}')">✍️ Kakijun</button><button class="pill" onclick="speakText('${esc(c.kanjiSource==='transit'?c.exampleReading:(c.example||c.kanji))}')">🔊 Contoh</button></div>`:''}
   ${toolControls}${srsHint}
   <div class="srs-label"><span>Seberapa ingat?</span><small>Pilih untuk mengatur jadwal review berikutnya</small></div>
   ${reviewControls}

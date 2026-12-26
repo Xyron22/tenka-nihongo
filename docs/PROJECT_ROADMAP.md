@@ -26,12 +26,12 @@ The first contiguous N4 verb comparison (JLPT Sensei rows 86–92, checked again
 | --- | --- | --- |
 | N4 Kotoba | 191 cards; guided kitchen, registration/schedule and public-park units | Map earlier verb rows 1–85 and N5 overlaps; extend travel, school/work and public services, then reconcile the wider noun, adjective and adverb inventories. |
 | N4 Bunpou | 149 lessons with contextual practice | Validate sequence and contrast in unseen passages and a mixed exam. |
-| N4 Kanji/Bushu | One retained sample | Map independent references; teach readings/words, verified radicals, components and explicitly labelled memory aids. |
-| N4 reading/listening | Three situations: nine notices and nine different spoken messages with separate saved scores | Broaden to transport/services, extended dialogue, gist and sequencing; audit unseen tasks across topics. |
+| N4 Kanji/Bushu | One retained sample plus eight transport kanji with bushu, components and memory aids | Extend the reference map to other situations and audit coverage beyond this unit. |
+| N4 reading/listening | Four situations: twelve readings and twelve different spoken messages with separate saved scores | Broaden to public services, extended dialogue, gist and sequencing; audit unseen tasks across topics. |
 | N4 assessment/progress | Timed word/grammar drills, SRS and bounded comprehension practice | Build and validate the integrated exam; rerun returning-learner and phone/laptop acceptance with the completed curriculum. |
 | N3 | One retained sample each for vocabulary, grammar and Kanji | Inventory and develop N3 units after N4 Learning Ready. No N3 completion estimate yet. |
 
-N4 and N3 are OPEN; N5 and bounded Kaigo basic stay CLOSED. N2/N1 and the separate certification track remain deferred. [Stage 71 checkpoint](N4_CHECKPOINTS.md#stage-10a-71--sehari-di-taman-kota).
+N4 and N3 are OPEN; N5 and bounded Kaigo basic stay CLOSED. N2/N1 and the separate certification track remain deferred. [Stage 72 checkpoint](N4_CHECKPOINTS.md#stage-10a-72--mencari-jalan-dan-naik-kendaraan).
 
 ## Adaptive Development Workflow — owner approved 2026-12-19
 
@@ -43,7 +43,7 @@ Target: N4, then N3 Learning Ready by the end of February 2027 if feasible for t
 - Resume from current verified HEAD and keep only one writer. Use expected-head fast-forward updates; stop on concurrent changes, permission or release-boundary issues. Track scope, unresolved rows, throughput, obstacles and next work. No new scheduled workers or auto-merge.
 - Learning Ready requires audited curriculum and separately evidenced reading/listening, reliable practice, saved progress and usable study access. N5 and bounded Kaigo basic remain CLOSED. N2/N1 and certification work stay deferred until N3 Learning Ready.
 
-Throughput: Stages 63–67 added 15 cards in five accepted batches. [Stage 68](https://github.com/Xyron22/tenka-nihongo/actions/runs/50472798625) added 19 cards. [Stage 69](https://github.com/Xyron22/tenka-nihongo/actions/runs/50547192505) and [Stage 70](https://github.com/Xyron22/tenka-nihongo/actions/runs/50649457696) each added 12 words and six comprehension decisions. Stage 71 applies that size to a new setting and finishes the 175–212 reference window; accept its 12 words/six tasks only when its own CI passes. These vocabulary batches do not measure Kanji production time or size the remaining N3 curriculum. End-February is a planning target; a finish-date forecast is not yet supported. Next: map the directions/transport Kanji unit, including source agreement, actual N5 overlaps, Bushu, components and memory aids; use a smaller tested sub-unit if that new work is more expensive.
+Throughput: Stages 63–67 added 15 cards in five accepted batches. [Stage 68](https://github.com/Xyron22/tenka-nihongo/actions/runs/50472798625) added 19 cards. [Stage 69](https://github.com/Xyron22/tenka-nihongo/actions/runs/50547192505) and [Stage 70](https://github.com/Xyron22/tenka-nihongo/actions/runs/50649457696) each added 12 words and six comprehension decisions. [Stage 71](https://github.com/Xyron22/tenka-nihongo/actions/runs/50726855626) passed with 12 words and six park tasks. Stage 72 uses a smaller first Kanji batch: eight targets, four reused word cards and six original travel decisions. Accept it only after its exact-head CI passes. Use the source map and reusable passage/browser checks for the next unit. Next: reconcile earlier verb rows 1–85 and choose a coherent public-service situation. One transport unit does not establish a Kanji production rate or size the N3 backlog; there is no defensible end-February forecast yet.
 
 ## Quality gates for each level
 
