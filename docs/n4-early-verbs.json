@@ -1,0 +1,272 @@
+{
+  "stage": "10A-73",
+  "asOf": "2026-12-27",
+  "status": "OPEN",
+  "source": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/",
+  "comparisonSource": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+  "firstRow": 1,
+  "lastRow": 85,
+  "method": "Numbered rows in the linked publisher snapshot, not an official JLPT inventory. Compare standalone N5/N4 vocabulary by headword, kana (including kana-only spellings) and taught sense. A word inside an example or kanji compound is not a separate vocabulary objective. The comparison source confirms all eight newly taught entries; unfilled rows are planning leads, not level or mastery claims.",
+  "priorN5": [
+    {
+      "row": 1,
+      "cardId": "n5-v-22-gaps-018",
+      "term": "上がる",
+      "reading": "あがる"
+    },
+    {
+      "row": 15,
+      "cardId": "n5-v-22-gaps-019",
+      "term": "選ぶ",
+      "reading": "えらぶ"
+    },
+    {
+      "row": 30,
+      "cardId": "n5-v-22-gaps-022",
+      "term": "払う",
+      "reading": "はらう"
+    },
+    {
+      "row": 55,
+      "cardId": "n5-v-22-gaps-020",
+      "term": "考える",
+      "reading": "かんがえる"
+    }
+  ],
+  "priorN4": [
+    {
+      "row": 3,
+      "cardId": "n4-v-46",
+      "term": "案内",
+      "reading": "あんない"
+    },
+    {
+      "row": 4,
+      "cardId": "n4-v-47",
+      "term": "安心",
+      "reading": "あんしん"
+    },
+    {
+      "row": 6,
+      "cardId": "n4-v-40",
+      "term": "集まる",
+      "reading": "あつまる"
+    },
+    {
+      "row": 7,
+      "cardId": "n4-v-41",
+      "term": "集める",
+      "reading": "あつめる"
+    },
+    {
+      "row": 18,
+      "cardId": "n4-v-33",
+      "term": "復習",
+      "reading": "ふくしゅう"
+    },
+    {
+      "row": 29,
+      "cardId": "n4-v-73",
+      "term": "反対",
+      "reading": "はんたい"
+    },
+    {
+      "row": 57,
+      "cardId": "n4-v-83",
+      "term": "片付ける",
+      "reading": "かたづける"
+    },
+    {
+      "row": 69,
+      "cardId": "n4-v-15",
+      "term": "聞こえる",
+      "reading": "きこえる"
+    },
+    {
+      "row": 70,
+      "cardId": "n4-v-38",
+      "term": "決まる",
+      "reading": "きまる"
+    },
+    {
+      "row": 71,
+      "cardId": "n4-v-39",
+      "term": "決める",
+      "reading": "きめる"
+    }
+  ],
+  "addedAtThisStage": [
+    {
+      "row": 11,
+      "cardId": "n4-v-192",
+      "term": "注意",
+      "reading": "ちゅうい"
+    },
+    {
+      "row": 38,
+      "cardId": "n4-v-193",
+      "term": "拾う",
+      "reading": "ひろう"
+    },
+    {
+      "row": 32,
+      "cardId": "n4-v-194",
+      "term": "返事",
+      "reading": "へんじ"
+    },
+    {
+      "row": 49,
+      "cardId": "n4-v-195",
+      "term": "準備",
+      "reading": "じゅんび"
+    },
+    {
+      "row": 73,
+      "cardId": "n4-v-196",
+      "term": "故障",
+      "reading": "こしょう"
+    },
+    {
+      "row": 75,
+      "cardId": "n4-v-197",
+      "term": "壊れる",
+      "reading": "こわれる"
+    },
+    {
+      "row": 76,
+      "cardId": "n4-v-198",
+      "term": "壊す",
+      "reading": "こわす"
+    },
+    {
+      "row": 83,
+      "cardId": "n4-v-199",
+      "term": "間違える",
+      "reading": "まちがえる"
+    }
+  ],
+  "openAtThisStage": [
+    {
+      "topic": "Housing, moving and comparing services",
+      "rows": [
+        13,
+        16,
+        23,
+        33,
+        35,
+        36,
+        37,
+        50,
+        60,
+        61,
+        78
+      ]
+    },
+    {
+      "topic": "Requests, replies and formal interactions",
+      "rows": [
+        2,
+        8,
+        10,
+        14,
+        25,
+        26,
+        40,
+        47,
+        48,
+        52,
+        53,
+        77,
+        84
+      ]
+    },
+    {
+      "topic": "Study, work and planning",
+      "rows": [
+        5,
+        9,
+        31,
+        39,
+        43,
+        51,
+        56,
+        64,
+        65,
+        68,
+        74,
+        80
+      ]
+    },
+    {
+      "topic": "Getting around and following activity notices",
+      "rows": [
+        19,
+        20,
+        27,
+        28,
+        34,
+        41,
+        46,
+        59,
+        62,
+        66,
+        72,
+        79,
+        82
+      ]
+    },
+    {
+      "topic": "Health, events and competition (split by situation before authoring)",
+      "rows": [
+        12,
+        17,
+        21,
+        22,
+        24,
+        42,
+        44,
+        45,
+        54,
+        58,
+        63,
+        67,
+        81,
+        85
+      ]
+    }
+  ],
+  "senseNotes": [
+    {
+      "row": 29,
+      "reason": "The existing 反対 card teaches disagreement/opposition; this match does not cover every spatial or directional sense."
+    },
+    {
+      "row": 37,
+      "reason": "開く at this row is ひらく. The N5 card n5-v-19-verbs-b-001 teaches あく; keep the new reading and sense open."
+    },
+    {
+      "row": 50,
+      "reason": "変える is not 帰る (n5-v-13), despite the common reading かえる."
+    },
+    {
+      "row": 79,
+      "reason": "暮れる (the day ends) is not the beneficiary verb くれる on n5-v-19-verbs-b-024."
+    },
+    {
+      "row": 77,
+      "reason": "The finite polite request ください on n5-v-21-greetings-013 is not a standalone lesson on the respectful giving verb 下さる."
+    },
+    {
+      "row": 24,
+      "reason": "A set phrase after a meal is not standalone coverage of the headword ごちそう."
+    },
+    {
+      "row": 27,
+      "reason": "運ぶ is a word example on the transport kanji card n4-k-08, not a standalone vocabulary card."
+    },
+    {
+      "row": 61,
+      "reason": "通う is a word example on the transport kanji card n4-k-04, not a standalone vocabulary card."
+    }
+  ]
+}

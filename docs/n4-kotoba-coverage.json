@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-12-21",
+  "checked": "2026-12-27",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "191 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "199 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -4696,6 +4696,214 @@
         "translated-result-review",
         "guided-park-flashcards"
       ]
+    },
+    {
+      "cardId": "n4-v-192",
+      "term": "注意",
+      "role": "introduced",
+      "scope": "Dalam 段差に注意する, に menandai hal yang perlu diwaspadai. 注意 juga bisa berarti teguran; pada pengumuman di sini maksudnya agar pembaca berhati-hati.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "注意",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "注意",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-counter-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-193",
+      "term": "拾う",
+      "role": "introduced",
+      "scope": "拾う menyebut tindakan mengambil benda yang jatuh atau tercecer. 見つかる hanya menyatakan benda ditemukan; 届ける menyebut pengantaran setelahnya. Bentuk て dari 拾う adalah 拾って.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "拾う",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "拾う",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-counter-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-194",
+      "term": "返事",
+      "role": "introduced",
+      "scope": "返事 adalah tanggapan terhadap panggilan, pertanyaan atau pesan. 連絡 lebih luas: seseorang dapat menghubungi lebih dulu, sebelum ada sesuatu untuk dibalas.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "返事",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "返事",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-counter-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-195",
+      "term": "準備",
+      "role": "introduced",
+      "scope": "準備ができた berarti persiapan sudah selesai. Dalam 資料を準備する, を menandai yang disiapkan. 用意 sering juga cocok untuk menyiapkan perlengkapan; keduanya tidak selalu dapat dibedakan hanya dari terjemahan.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "準備",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "準備",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-counter-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-196",
+      "term": "故障",
+      "role": "introduced",
+      "scope": "故障する berfokus pada fungsi alat atau mesin. 故障中 pada papan berarti alat sedang tidak berfungsi. Kotak kardus yang rusak biasanya dijelaskan dengan 壊れる, bukan 故障する.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "故障",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "故障",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-counter-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-197",
+      "term": "壊れる",
+      "role": "introduced",
+      "scope": "椅子が壊れる menerangkan apa yang terjadi pada kursi tanpa menyebut siapa penyebabnya. 椅子を壊す menyebut tindakan yang menyebabkan kerusakan.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "壊れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "壊れる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-counter-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-198",
+      "term": "壊す",
+      "role": "introduced",
+      "scope": "取っ手を壊す menunjukkan bahwa tindakan seseorang merusakkan gagang. Tindakan itu dapat disengaja atau tidak. 取っ手が壊れる hanya menggambarkan perubahan pada gagangnya.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "壊す",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "壊す",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-counter-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-199",
+      "term": "間違える",
+      "role": "introduced",
+      "scope": "番号を間違える berarti keliru mengenai nomornya. 間違えて書く menerangkan bahwa sesuatu salah ditulis; 書き直す adalah menulisnya kembali untuk memperbaiki.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "間違える",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "間違える",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-counter-flashcards"
+      ]
     }
   ],
   "remainingWork": [
@@ -5019,6 +5227,74 @@
         "berteduh",
         "teman",
         "foto"
+      ]
+    },
+    {
+      "unitId": "loket-warga",
+      "stage": "10A-73",
+      "objective": "Use a community-centre counter: interpret notices, distinguish requests from confirmed bookings, identify found property and act on spoken corrections.",
+      "sourcePages": [
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/",
+        "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+      ],
+      "sourceWindow": "n4-early-verbs.json",
+      "reviewedRows": [
+        {
+          "row": 11,
+          "cardId": "n4-v-192",
+          "term": "注意"
+        },
+        {
+          "row": 38,
+          "cardId": "n4-v-193",
+          "term": "拾う"
+        },
+        {
+          "row": 32,
+          "cardId": "n4-v-194",
+          "term": "返事"
+        },
+        {
+          "row": 49,
+          "cardId": "n4-v-195",
+          "term": "準備"
+        },
+        {
+          "row": 73,
+          "cardId": "n4-v-196",
+          "term": "故障"
+        },
+        {
+          "row": 75,
+          "cardId": "n4-v-197",
+          "term": "壊れる"
+        },
+        {
+          "row": 76,
+          "cardId": "n4-v-198",
+          "term": "壊す"
+        },
+        {
+          "row": 83,
+          "cardId": "n4-v-199",
+          "term": "間違える"
+        }
+      ],
+      "reused": [
+        "n4-v-154",
+        "n4-v-179",
+        "n4-v-119",
+        "n4-v-85"
+      ],
+      "reading": [
+        "loker",
+        "konfirmasi",
+        "payung"
+      ],
+      "listening": [
+        "kotak",
+        "nomor",
+        "perlengkapan"
       ]
     }
   ],

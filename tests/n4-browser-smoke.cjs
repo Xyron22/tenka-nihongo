@@ -109,15 +109,16 @@ const {chromium}=playwright,base=path.resolve(__dirname,'..'),fonts=process.env.
   await page.getByRole('button',{name:/Hafal/}).click();
  }
  transitResult.kanjiCardsChecked=8;
+ const counterResult=await auditUnit('loket-warga',{cards:/Pelajari kosakata loket/,reading:/Baca pemberitahuan di loket/,listening:/Simak percakapan di loket/},12,{reading:1,listening:2});
 
  await page.reload();await page.waitForFunction(()=>window.TENKA_READY);await page.evaluate(()=>openLevel('N4'));
- for(const [id,scores]of [['dapur',[67,67]],['jadwal-kelas',[100,33]],['taman',[33,100]],['transportasi',[67,100]]]){
+ for(const [id,scores]of [['dapur',[67,67]],['jadwal-kelas',[100,33]],['taman',[33,100]],['transportasi',[67,100]],['loket-warga',[67,33]]]){
   const buttons=page.getByRole('region',{name:'Unit '+id,exact:true}).getByRole('button');
   for(const [i,score]of scores.entries())assert((await buttons.nth(i+1).innerText()).includes('3 soal tanpa timer · 1 sesi selesai · terbaik '+score+'%'),id+' persisted score '+score);
  }
  assert(await page.evaluate(()=>TENKA_N4_TRANSIT.kanji.every(id=>TENKA_CORE.state.progress.reviews[id])),'all transit kanji reviews survive reload');
- unitResult.separateScoresAfterReload=classPlanResult.separateScoresAfterReload=parkResult.separateScoresAfterReload=transitResult.separateScoresAfterReload=true;
+ unitResult.separateScoresAfterReload=classPlanResult.separateScoresAfterReload=parkResult.separateScoresAfterReload=transitResult.separateScoresAfterReload=counterResult.separateScoresAfterReload=true;
  assert.equal(errors.length,0,errors.join('\n'));const loaded=require('./helpers/load-content')(),names=['index.html','styles.css','app-v2.js',...loaded.files],sourceHashes=Object.fromEntries([...new Set(names)].map(name=>[name,crypto.createHash('sha256').update(fs.readFileSync(path.join(base,name))).digest('hex')]));
- const report={browser:'Chromium',font:fonts?'Noto Sans JP':'system font',scope:'Current N4 grammar and installed vocabulary; full N4 curriculum remains OPEN',errors,results,vocabularyResults,unitResult,classPlanResult,parkResult,transitResult,flows:{richGrammarCards:true,levelIsolatedQuiz:true,timeoutWrongCorrect:true,translatedResultReview:true,finiteExit:true,legacyAndNewProgressReload:true,vocabularyCardsAndExtraExamples:true,vocabularyKanaSpeech:true,vocabularySrsReload:true,writtenLexicalContext:true,listeningHiddenTargetAndKanaReplay:true,lexicalTimeoutWrongCorrectReview:true,lexicalFiniteExitAndProgressReload:true},sourceHashes};fs.writeFileSync(path.join(out,'n4-ui-audit.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({viewports:results.map(r=>r.width),grammarCards:results[0].grammarCardsChecked,vocabularyCards:vocabularyResults[0].vocabularyCardsChecked,errors}));
+ const report={browser:'Chromium',font:fonts?'Noto Sans JP':'system font',scope:'Current N4 grammar and installed vocabulary; full N4 curriculum remains OPEN',errors,results,vocabularyResults,unitResult,classPlanResult,parkResult,transitResult,counterResult,flows:{richGrammarCards:true,levelIsolatedQuiz:true,timeoutWrongCorrect:true,translatedResultReview:true,finiteExit:true,legacyAndNewProgressReload:true,vocabularyCardsAndExtraExamples:true,vocabularyKanaSpeech:true,vocabularySrsReload:true,writtenLexicalContext:true,listeningHiddenTargetAndKanaReplay:true,lexicalTimeoutWrongCorrectReview:true,lexicalFiniteExitAndProgressReload:true},sourceHashes};fs.writeFileSync(path.join(out,'n4-ui-audit.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({viewports:results.map(r=>r.width),grammarCards:results[0].grammarCardsChecked,vocabularyCards:vocabularyResults[0].vocabularyCardsChecked,errors}));
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
