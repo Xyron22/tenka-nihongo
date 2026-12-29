@@ -245,7 +245,7 @@ function level(){
     <button class="study-row tone-green" onclick="startQuiz('${l}','listening')"><span class="study-row-icon">🎧</span><div class="study-row-copy"><b>Listening Quiz</b><small>Dengar Jepang → pilih arti</small></div><span class="study-row-end">›</span></button>
   </div>${l==='N4'?appliedUnits().map(appliedMenu).join(''):''}`;
 }
-function appliedUnits(){return [window.TENKA_N4_KITCHEN,window.TENKA_N4_PLAN,window.TENKA_N4_PARK,window.TENKA_N4_TRANSIT,window.TENKA_N4_COUNTER,window.TENKA_N4_MOVING,window.TENKA_N4_MEETING].filter(Boolean)}
+function appliedUnits(){return [window.TENKA_N4_KITCHEN,window.TENKA_N4_PLAN,window.TENKA_N4_PARK,window.TENKA_N4_TRANSIT,window.TENKA_N4_COUNTER,window.TENKA_N4_MOVING,window.TENKA_N4_MEETING,window.TENKA_N4_SCHOOL].filter(Boolean)}
 function unitCardIds(u){return [...(u.kanji||[]),...u.vocab]}
 function appliedMenu(u){
   const btn=(mode,title,sub,disabled=false)=>`<button class="study-row tone-cyan" onclick="openN4Practice('${u.id}','${mode}')" ${disabled?'disabled':''}><div class="study-row-copy"><b>${htmlSafe(title)}</b><small>${htmlSafe(sub)}</small></div><span class="study-row-end">›</span></button>`;
@@ -287,7 +287,8 @@ function cardFront(c){
   if(c._kind==='tool')return `<img class="tool-flash-image" src="${htmlSafe(c.image||'')}" alt="${htmlSafe(c.term||'alat medis')}"><div class="tool-flash-term">${htmlSafe(c.term||'')}</div>`;
   return `<div class="term">${c.term}</div>`;
 }
-function richN4Card(c){return c._level==='N4'&&(c._kind==='vocab'||c.kanjiSource==='transit')}
+const n4KanjiSources={transit:['./docs/N4_TRANSIT_SOURCES.md','Sumber unit perjalanan'],'school-notices':['./docs/N4_SCHOOL_NOTICES.md','Sumber unit pengumuman sekolah']};
+function richN4Card(c){return c._level==='N4'&&(c._kind==='vocab'||Boolean(n4KanjiSources[c.kanjiSource]))}
 function cardBack(c){
   if(c._kind==='tool')return `<div class="reading">${htmlSafe(c.reading||'')}</div><div class="meaning">${htmlSafe(c.meaning||'')}</div><div class="tool-flash-block"><b>${htmlSafe(c.functionJP||'')}</b>${c.functionReading?`<small>${htmlSafe(c.functionReading)}</small>`:''}${c.functionID?`<div>🇮🇩 ${htmlSafe(c.functionID)}</div>`:''}</div><div class="example"><b>${htmlSafe(c.example||'')}</b>${c.exampleReading?`<br><small>${htmlSafe(c.exampleReading)}</small>`:''}<br>${htmlSafe(c.exampleMeaning||'')}</div>`;
   const extra=richN4Card(c)&&c.extraExample?`<div class="example"><b>${htmlSafe(c.extraExample)}</b><br><small>${htmlSafe(c.extraExampleReading||'')}</small><br>${htmlSafe(c.extraExampleMeaning||'')}</div>`:'';
@@ -295,7 +296,7 @@ function cardBack(c){
 }
 function kanjiStudyNotes(c){
   if(!c.bushu)return '';
-  const b=c.bushu;
+  const b=c.bushu,source=n4KanjiSources[c.kanjiSource];
   return `<details class="muted-box kanji-study-notes"><summary>Bushu, komponen & cara mengingat</summary>
   <p><b>Onyomi:</b> ${htmlSafe((c.onyomi||[]).join('・')||'—')}<br><b>Kunyomi:</b> ${htmlSafe((c.kunyomi||[]).join('・')||'—')}</p>
   <p>Bacaan umum untuk tahap ini. Bacaan kata utuh dapat berubah; pelajari juga contoh katanya.</p>
@@ -304,7 +305,7 @@ function kanjiStudyNotes(c){
   <p><b>Komponen visual:</b> ${htmlSafe((c.components||[]).join(' + '))}</p>
   <p><b>Mnemonic:</b> ${htmlSafe(c.mnemonic)}<br><small>Cerita ini alat bantu ingatan, bukan etimologi atau asal-usul historis kanji.</small></p>
   <p><b>Contoh kata:</b><br>${(c.words||[]).map(w=>`${htmlSafe(w.term)}（${htmlSafe(w.reading)}）— ${htmlSafe(w.meaning)}`).join('<br>')}</p>
-  ${c.kanjiSource==='transit'?'<small>'+c.strokeCount+' goresan · <a href="./docs/N4_TRANSIT_SOURCES.md" target="_blank" rel="noopener">Sumber unit perjalanan</a></small>':`<small>Metadata: <a href="https://www.edrdg.org/wiki/KANJIDIC_Project.html" target="_blank" rel="noopener">KANJIDIC2 / EDRDG</a> · Goresan: <a href="https://kanjivg.tagaini.net/" target="_blank" rel="noopener">KanjiVG</a>. <a href="./docs/N5_KANJI_SOURCES.md" target="_blank" rel="noopener">Sumber & lisensi</a>.</small>`}</details>`;
+  ${source?'<small>'+c.strokeCount+' goresan · <a href="'+source[0]+'" target="_blank" rel="noopener">'+source[1]+'</a></small>':`<small>Metadata: <a href="https://www.edrdg.org/wiki/KANJIDIC_Project.html" target="_blank" rel="noopener">KANJIDIC2 / EDRDG</a> · Goresan: <a href="https://kanjivg.tagaini.net/" target="_blank" rel="noopener">KanjiVG</a>. <a href="./docs/N5_KANJI_SOURCES.md" target="_blank" rel="noopener">Sumber & lisensi</a>.</small>`}</details>`;
 }
 function flash(){
   const c=currentCard();if(!c)return `<section class="session-complete"><div class="session-complete-icon">🎉</div><span>SESSION COMPLETE</span><h2>Selesai</h2><p>Tidak ada kartu lagi di sesi ini.</p><button class="action primary" onclick="go('${state.returnView}')">Kembali</button></section>`;
@@ -314,12 +315,12 @@ function flash(){
   const srsHint=isToolMode?`<div class="subtle tool-srs-hint">Nilai kartu untuk memasukkannya ke jadwal review.</div>`:'';
   const reviewControls=`<div class="controls srs-controls"><button class="action bad" onclick="rateCard('again')"><span>😵</span>Lagi</button><button class="action blue" onclick="rateCard('good')"><span>🙂</span>Hafal</button><button class="action ok" onclick="rateCard('easy')"><span>✨</span>Mudah</button></div>`;
   const voicePolicy=c._kind==='vocab'?(c._level==='N5'?window.TENKA_N5_QUIZ:c._level==='N4'?window.TENKA_N4_QUIZ:c._level==='KAIGO'?window.TENKA_KAIGO_QUIZ:null):null;
-  const voiceText=voicePolicy?voicePolicy.primaryReading(c):c.kanjiSource==='transit'?c.reading.split('・')[0]:isToolCard?(c.reading||c.term):(c.term||c.reading||c.kanji);
+  const voiceText=voicePolicy?voicePolicy.primaryReading(c):n4KanjiSources[c.kanjiSource]?c.reading.split('・')[0]:isToolCard?(c.reading||c.term):(c.term||c.reading||c.kanji);
   return `<div class="study-session-head"><button class="back" onclick="go('${state.returnView}')">←</button><div class="study-session-meta"><span>${modeLabel.toUpperCase()}</span><b>${index}/${total}</b><div class="study-session-track"><i style="width:${pct}%"></i></div></div><button class="icon-btn session-audio" onclick="speakText('${esc(voiceText)}')" aria-label="Putar pengucapan">🔊</button></div>
   <div class="flash-wrap"><div class="flash ${isToolCard?'tool-flash':''} ${isKaigoCard?'kaigo-flash':''} ${richN4Card(c)?'n4-vocab-flash':''} ${state.flipped?'flipped':''}" onclick="flipCard()"><div class="face"><div class="flash-side-label">QUESTION</div>${cardFront(c)}<div class="flash-tap-hint"><span>↻</span> Tap untuk balik</div></div><div class="face backface"><div class="flash-side-label">ANSWER</div>${cardBack(c)}</div></div></div>
   ${c.note?`<details class="muted-box"><summary>Catatan pemakaian</summary><p>${htmlSafe(c.note)}</p></details>`:''}
   ${c._kind==='kanji'?kanjiStudyNotes(c):''}
-  ${c._kind==='kanji'?`<div class="small-actions flash-extra-actions"><button class="pill" onclick="openKakijun('${c.id}')">✍️ Kakijun</button><button class="pill" onclick="speakText('${esc(c.kanjiSource==='transit'?c.exampleReading:(c.example||c.kanji))}')">🔊 Contoh</button></div>`:''}
+  ${c._kind==='kanji'?`<div class="small-actions flash-extra-actions"><button class="pill" onclick="openKakijun('${c.id}')">✍️ Kakijun</button><button class="pill" onclick="speakText('${esc(n4KanjiSources[c.kanjiSource]?c.exampleReading:(c.example||c.kanji))}')">🔊 Contoh</button></div>`:''}
   ${toolControls}${srsHint}
   <div class="srs-label"><span>Seberapa ingat?</span><small>Pilih untuk mengatur jadwal review berikutnya</small></div>
   ${reviewControls}

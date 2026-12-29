@@ -7,6 +7,7 @@ require('./n4-transit')();
 require('./n4-counter-unit')();
 require('./n4-moving-unit')();
 require('./n4-meeting-unit')();
+require('./n4-school-notices')();
 const {data:D,context,files}=load(),pack='content-pack-v51.js',policy=context.TENKA_N4_QUIZ;
 assert(files.includes(pack)&&policy,'the real manifest loads N4 lexical teaching and practice policy');
 const before={window:null};before.window=before;vm.createContext(before);
