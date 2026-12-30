@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-12-28",
+  "checked": "2026-12-30",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "217 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "228 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -5372,6 +5372,292 @@
         "translated-result-review",
         "guided-meeting-flashcards"
       ]
+    },
+    {
+      "cardId": "n4-v-218",
+      "term": "挨拶",
+      "role": "introduced",
+      "scope": "Pola: orang yang disapa + に挨拶する. Kata ini menyebut tindakan menyapa atau berpamitan; ucapan yang dipilih bergantung pada situasi.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "挨拶",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "挨拶",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-visitor-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-219",
+      "term": "チェック",
+      "role": "introduced",
+      "scope": "人数をチェックする berarti mengecek jumlah peserta. Kata yang sama dalam チェックのシャツ berarti motif kotak-kotak; itu bukan arti yang dimaksud di meja penerima tamu.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "チェック",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "チェック",
+          "url": "https://bunpro.jp/vocabs/%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF?deck_id=4179"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-visitor-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-220",
+      "term": "ご覧になる",
+      "role": "introduced",
+      "scope": "Yang melihat adalah tamu, guru, atau orang lain yang dihormati. ご覧ください mengundang orang itu untuk melihat. Kalau saya yang melihat undangan tamu, saya memakai 拝見します.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "ご覧になる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "ご覧になる",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-visitor-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-221",
+      "term": "拝見",
+      "role": "introduced",
+      "scope": "Dengan 拝見する, saya atau pihak saya yang melihat; rasa hormat ditujukan kepada orang yang terkait dengan apa yang dilihat. Untuk meminta tamu melihat sesuatu, katakan ご覧ください.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "拝見",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "拝見",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-visitor-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-222",
+      "term": "下さる",
+      "role": "introduced",
+      "scope": "Pemberi + が + benda + をくださる. Bentuk sopannya くださいます, bentuk lampau sopannya くださいました. Bedakan pernyataan tentang pemberian ini dari permintaan 地図をください.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "下さる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "下さる",
+          "url": "https://bunpro.jp/vocabs/%E4%B8%8B%E3%81%95%E3%82%8B"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-visitor-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-223",
+      "term": "頂く",
+      "role": "introduced",
+      "scope": "私が先生から地図をいただく dan 先生が私に地図をくださる menggambarkan pemberian yang sama dari dua sudut. Pada kalimat pertama, 私 yang menerima. Ungkapan いただきます sebelum makan punya fungsi tersendiri.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "頂く",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "頂く",
+          "url": "https://bunpro.jp/vocabs/%E9%A0%82%E3%81%8F"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-visitor-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-224",
+      "term": "遠慮",
+      "role": "introduced",
+      "scope": "ご遠慮ください meminta orang menahan diri dari tindakan yang disebut. 遠慮なく justru berarti “tanpa sungkan”. 遠慮します dapat dipakai untuk menolak tawaran dengan sopan.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "遠慮",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "遠慮",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-visitor-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-225",
+      "term": "構う",
+      "role": "introduced",
+      "scope": "Dalam pola ～ても構いません, bentuk negatif menyatakan bahwa tindakan itu tidak menjadi masalah. Jika ditambah か, pembicara menanyakan izin. Bedakan dari ご遠慮ください yang meminta agar tindakan itu dihindari.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "構う",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "構う",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-visitor-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-226",
+      "term": "謝る",
+      "role": "introduced",
+      "scope": "Orang yang dimintai maaf ditandai に. 謝る adalah tindakannya; 申し訳ありません adalah salah satu ucapan permintaan maaf yang bisa dipakai saat melakukannya.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "謝る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "謝る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-visitor-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-227",
+      "term": "致す",
+      "role": "introduced",
+      "scope": "いたします menyampaikan dengan hormat kepada lawan bicara apa yang saya atau pihak saya lakukan. Jangan gunakan bentuk ini untuk meninggikan tindakan tamu. Bentuk kana いたします sering dipakai dalam pesan.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "致す",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "致す",
+          "url": "https://bunpro.jp/vocabs/%E8%87%B4%E3%81%99?deck_id=31"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-visitor-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-228",
+      "term": "参る",
+      "role": "introduced",
+      "scope": "参ります menyatakan pergi atau datang dengan sopan kepada lawan bicara. 駅まで menyebut tujuan, インドネシアから menyebut asal. Untuk menghormati tamu yang datang, gunakan misalnya いらっしゃいます.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "参る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "参る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-visitor-flashcards"
+      ]
     }
   ],
   "remainingWork": [
@@ -6034,6 +6320,145 @@
         "tujuan-panduan"
       ],
       "dispositions": "Ten previously open publisher rows. These ten cards introduce nouns (many also occur with する); the name of the reference index does not make each headword a standalone verb. 予定 stays a separate existing card from 計画; their overlapping translations are excluded as quiz alternatives."
+    },
+    {
+      "unitId": "menerima-tamu",
+      "stage": "10A-77",
+      "objective": "Welcome a school visitor, match arrival time to the reception desk, distinguish a gift from a loan, and identify who looks at which document or changes an arrangement.",
+      "sourcePages": [
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/",
+        "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+        "https://bunpro.jp/vocabs/%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF?deck_id=4179",
+        "https://bunpro.jp/vocabs/%E4%B8%8B%E3%81%95%E3%82%8B",
+        "https://bunpro.jp/vocabs/%E9%A0%82%E3%81%8F",
+        "https://bunpro.jp/vocabs/%E8%87%B4%E3%81%99?deck_id=31"
+      ],
+      "usageSources": [
+        "https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter2/detail.html",
+        "https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/keigo/chapter6/detail.html"
+      ],
+      "sourceWindow": "n4-early-verbs.json",
+      "reviewedRows": [
+        {
+          "row": 2,
+          "term": "挨拶",
+          "reading": "あいさつ",
+          "cardId": "n4-v-218"
+        },
+        {
+          "row": 10,
+          "term": "チェック",
+          "reading": "ちぇっく",
+          "cardId": "n4-v-219"
+        },
+        {
+          "row": 25,
+          "term": "ご覧になる",
+          "reading": "ごらんになる",
+          "cardId": "n4-v-220"
+        },
+        {
+          "row": 26,
+          "term": "拝見",
+          "reading": "はいけん",
+          "cardId": "n4-v-221"
+        },
+        {
+          "row": 77,
+          "term": "下さる",
+          "reading": "くださる",
+          "cardId": "n4-v-222"
+        },
+        {
+          "row": 47,
+          "term": "頂く",
+          "reading": "いただく",
+          "cardId": "n4-v-223"
+        },
+        {
+          "row": 14,
+          "term": "遠慮",
+          "reading": "えんりょ",
+          "cardId": "n4-v-224"
+        },
+        {
+          "row": 53,
+          "term": "構う",
+          "reading": "かまう",
+          "cardId": "n4-v-225"
+        },
+        {
+          "row": 8,
+          "term": "謝る",
+          "reading": "あやまる",
+          "cardId": "n4-v-226"
+        },
+        {
+          "row": 48,
+          "term": "致す",
+          "reading": "いたす",
+          "cardId": "n4-v-227"
+        },
+        {
+          "row": 84,
+          "term": "参る",
+          "reading": "まいる",
+          "cardId": "n4-v-228"
+        }
+      ],
+      "reused": [
+        "n4-v-46",
+        "n4-v-179",
+        "n4-v-194",
+        "n4-v-171"
+      ],
+      "remainingEarlyRows": [
+        5,
+        9,
+        12,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        28,
+        34,
+        35,
+        37,
+        39,
+        41,
+        42,
+        44,
+        45,
+        46,
+        54,
+        58,
+        59,
+        62,
+        63,
+        66,
+        67,
+        72,
+        79,
+        80,
+        81,
+        82,
+        85
+      ],
+      "reading": [
+        "pintu-pagi",
+        "izin-foto",
+        "hadiah-pinjaman"
+      ],
+      "listening": [
+        "dua-rombongan",
+        "denah-kursi",
+        "pilihan-minum"
+      ],
+      "dispositions": "Eleven open rows in the requests/replies group; 34 remain in the wider 1–85 snapshot. Fixed N5 expressions ください, いただきます and どういたしまして keep their own IDs. These are standalone word targets, not new grammar targets. JLPT Sensei supplies the row numbers, JapaneseTest4You or Bunpro supplies the second lexical reference, and the Agency for Cultural Affairs describes usage, not JLPT membership."
     }
   ],
   "referenceWindows": [
