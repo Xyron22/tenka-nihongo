@@ -13,7 +13,7 @@ const SETTINGS_KEY='tenka-settings';
 const HAPTIC_SUPPORTED=typeof navigator!=='undefined'&&typeof navigator.vibrate==='function';
 
 const defaultProgress=()=>({
-  reviews:{},quizRuns:{},best:{},correct:0,total:0,streak:1,lastStudy:null,
+  reviews:{},quizRuns:{},best:{},diagnosticFirst:{},correct:0,total:0,streak:1,lastStudy:null,
   grammarDone:{},handoffDone:{},houkokuDone:{},houkokuEssayDone:{},daily:{}
 });
 const defaultSettings=()=>({voice:true,haptic:HAPTIC_SUPPORTED});
@@ -32,6 +32,7 @@ function mergeProgress(value){
     reviews:Object.assign({},base.reviews,value?.reviews||{}),
     quizRuns:Object.assign({},base.quizRuns,value?.quizRuns||{}),
     best:Object.assign({},base.best,value?.best||{}),
+    diagnosticFirst:Object.assign({},base.diagnosticFirst,value?.diagnosticFirst||{}),
     grammarDone:Object.assign({},base.grammarDone,value?.grammarDone||{}),
     handoffDone:Object.assign({},base.handoffDone,value?.handoffDone||{}),
     houkokuDone:Object.assign({},base.houkokuDone,value?.houkokuDone||{}),
@@ -245,30 +246,36 @@ function level(){
     <button class="study-row tone-green" onclick="startQuiz('${l}','listening')"><span class="study-row-icon">🎧</span><div class="study-row-copy"><b>Listening Quiz</b><small>Dengar Jepang → pilih arti</small></div><span class="study-row-end">›</span></button>
   </div>${l==='N4'?appliedUnits().map(appliedMenu).join(''):''}`;
 }
-function appliedUnits(){return [window.TENKA_N4_KITCHEN,window.TENKA_N4_PLAN,window.TENKA_N4_PARK,window.TENKA_N4_TRANSIT,window.TENKA_N4_COUNTER,window.TENKA_N4_MOVING,window.TENKA_N4_MEETING,window.TENKA_N4_SCHOOL,window.TENKA_N4_VISITORS].filter(Boolean)}
-function unitCardIds(u){return [...(u.kanji||[]),...u.vocab]}
+function appliedUnits(){return [window.TENKA_N4_KITCHEN,window.TENKA_N4_PLAN,window.TENKA_N4_PARK,window.TENKA_N4_TRANSIT,window.TENKA_N4_COUNTER,window.TENKA_N4_MOVING,window.TENKA_N4_MEETING,window.TENKA_N4_SCHOOL,window.TENKA_N4_VISITORS,window.TENKA_N4_CROSS_TOPIC].filter(Boolean)}
+function unitCardIds(u){return [...(u.kanji||[]),...(u.vocab||[])]}
 function appliedMenu(u){
   const btn=(mode,title,sub,disabled=false)=>`<button class="study-row tone-cyan" onclick="openN4Practice('${u.id}','${mode}')" ${disabled?'disabled':''}><div class="study-row-copy"><b>${htmlSafe(title)}</b><small>${htmlSafe(sub)}</small></div><span class="study-row-end">›</span></button>`;
   const practice=mode=>{
     const key=`N4-${u.id}-${mode}`,n=state.progress.quizRuns[key]||0,audio=mode==='listening',blocked=audio&&(!state.settings.voice||!('speechSynthesis' in window));
-    return btn(mode,audio?(u.listeningLabel||'Simak pesan dari dapur'):(u.readingLabel||'Baca catatan kelas'),blocked?(state.settings.voice?'Pemutar suara tidak tersedia di browser ini.':'Aktifkan suara di Setting untuk menyimak.'):`${u[mode].length} soal tanpa timer · ${n?`${n} sesi selesai · terbaik ${state.progress.best[key]}%`:'Belum dikerjakan'}`,blocked);
+    const first=u.diagnostic&&Number.isFinite(state.progress.diagnosticFirst[key])?` · pertama ${state.progress.diagnosticFirst[key]}%`:'';
+    const result=n?`${n} sesi selesai${first} · terbaik ${state.progress.best[key]}%`:(u.diagnostic?'Belum ada sesi selesai':'Belum dikerjakan');
+    return btn(mode,audio?(u.listeningLabel||'Simak pesan dari dapur'):(u.readingLabel||'Baca catatan kelas'),blocked?(state.settings.voice?'Pemutar suara tidak tersedia di browser ini.':'Aktifkan suara di Setting untuk menyimak.'):`${u[mode].length} soal tanpa timer · ${result}`,blocked);
   };
-  return `<section aria-label="Unit ${htmlSafe(u.id)}"><h3>${htmlSafe(u.title)}</h3><p>${htmlSafe(u.intro||'Ikuti instruksi dan cek hasilnya: apakah air harus dididihkan, atau sudah mendidih?')}</p><div class="study-list">${btn('cards',u.cardsLabel||'Pelajari kosakata dapur',`${unitCardIds(u).length} kartu ${u.deckHint||'dari persiapan sampai beres-beres'}`)}${practice('reading')}${practice('listening')}</div></section>`;
+  const count=unitCardIds(u).length;
+  const deck=count?btn('cards',u.cardsLabel||'Pelajari kosakata dapur',`${count} kartu ${u.deckHint||'dari persiapan sampai beres-beres'}`):'';
+  return `<section aria-label="Unit ${htmlSafe(u.id)}"><h3>${htmlSafe(u.title)}</h3><p>${htmlSafe(u.intro||'Ikuti instruksi dan cek hasilnya: apakah air harus dididihkan, atau sudah mendidih?')}</p><div class="study-list">${deck}${practice('reading')}${practice('listening')}</div></section>`;
 }
 function openKitchen(mode){openN4Practice('dapur',mode)}
 function openN4Practice(id,mode){
   const u=appliedUnits().find(unit=>unit.id===id);if(!u||state.level!=='N4'||state.view!=='level')return;
   if(mode==='cards'){
+    if(!unitCardIds(u).length)return;
     const byId=new Map(allLevelCards('N4').map(c=>[c.id,c]));openCustomFlash(unitCardIds(u).map(id=>byId.get(id)),'level','vocab');return;
   }
   if(!['reading','listening'].includes(mode)||mode==='listening'&&(!state.settings.voice||!('speechSynthesis' in window)))return;
   const items=u[mode].map(p=>{
     const choices=shuffle([p.correct,...p.wrong]);
+    const revisit=p.revisit&&appliedUnits().find(unit=>unit.id===p.revisit);
     return {passage:true,sourceId:`${u.id}/${mode}/${p.id}`,prompt:p.question,lessonTitle:p.title,
       choices,answer:choices.indexOf(p.correct),example:p.jp,exampleReading:p.kana,exampleMeaning:p.idn,
-      voiceText:p.kana,explanation:p.why};
+      voiceText:p.kana,explanation:revisit?`${p.why} Untuk berlatih lagi: ${revisit.title}.`:p.why};
   });
-  beginQuiz('N4',`${u.id}-${mode}`,items,'level');
+  beginQuiz('N4',`${u.id}-${mode}`,items,'level',u.diagnostic===true);
 }
 function replayPassage(){
   const q=state.quiz,item=q?.items[q.i];
@@ -406,7 +413,7 @@ function makeMedicalToolQuiz(){
 function startQuiz(level,type='mix'){state.level=level;const cards=type==='listening'?(D.jlpt[level]?.vocab||[]).map(c=>Object.assign({_kind:'vocab',_level:level},c)):allLevelCards(level);beginQuiz(level,type,makeCardQuiz(cards,type),'level')}
 function startKaigoQuiz(type='kaigo'){state.level='KAIGO';const quizType=(type==='listening'||type==='kaigo-listening')?'kaigo-listening':'kaigo';beginQuiz('KAIGO',quizType,makeCardQuiz(allKaigoCards(),quizType),'kaigo')}
 function startMedicalToolQuiz(){state.level='KAIGO';beginQuiz('KAIGO','medical-tools',makeMedicalToolQuiz(),'medicalTools')}
-function beginQuiz(level,type,items,returnView){clearTimer();if(!items.length){toast('Belum ada soal untuk sesi ini');return}state.level=level;state.returnView=returnView;state.quiz={items,i:0,score:0,type,finished:false,saved:false,resultSoundPlayed:false};state.quizAnswered=false;go('quiz')}
+function beginQuiz(level,type,items,returnView,diagnostic=false){clearTimer();if(!items.length){toast('Belum ada soal untuk sesi ini');return}state.level=level;state.returnView=returnView;state.quiz={items,i:0,score:0,type,diagnostic,finished:false,saved:false,resultSoundPlayed:false};state.quizAnswered=false;go('quiz')}
 function quizView(){
   const q=state.quiz;if(!q)return '';if(q.i>=q.items.length)return finishQuiz();const item=q.items[q.i],listening=q.type.includes('listening'),medicalTools=q.type==='medical-tools',index=q.i+1,total=q.items.length,pct=Math.round(q.i/Math.max(1,total)*100);
   const modeLabel=item.passage?(listening?'MENYIMAK':'MEMBACA'):medicalTools?'MEDICAL TOOLS':listening?'LISTENING':q.type==='grammar'?'BUNPOU QUIZ':'QUIZ';
@@ -436,7 +443,11 @@ function medicalToolQuizReview(item){
 }
 function finishQuiz(){
   const q=state.quiz;if(!q)return '';q.finished=true;clearTimer();const pct=Math.round(q.score/Math.max(1,q.items.length)*100),key=`${state.level}-${q.type}`;
-  if(!q.saved){q.saved=true;state.progress.quizRuns[key]=(state.progress.quizRuns[key]||0)+1;state.progress.best[key]=Math.max(state.progress.best[key]||0,pct);markStudy();markDaily('quizzes');save()}
+  if(!q.saved){
+    q.saved=true;
+    if(q.diagnostic&&!state.progress.quizRuns[key])state.progress.diagnosticFirst[key]=pct;
+    state.progress.quizRuns[key]=(state.progress.quizRuns[key]||0)+1;state.progress.best[key]=Math.max(state.progress.best[key]||0,pct);markStudy();markDaily('quizzes');save();
+  }
   if(!q.resultSoundPlayed){q.resultSoundPlayed=true;setTimeout(()=>{if(state.quiz===q&&state.view==='quiz')audioEvent(pct===100?'perfect':'finish')},80)}
   const message=pct===100?'パーフェクト！':pct>=70?'おめでとう！':'Sesi selesai',note=pct===100?'Semua jawaban benar. Mantap.':pct>=70?'Hasil bagus. Sedikit review lagi biar makin kuat.':'Nggak masalah, tandai bagian yang masih susah lalu coba lagi nanti.';
   const review=q.items.filter(item=>item.explanation).map((item,i)=>`<details class="muted-box quiz-review"><summary>${i+1}. ${htmlSafe(item.lessonTitle||item.prompt)} · ${item.selected===item.answer?'Benar':'Perlu diulang'}</summary>${item.type==='medical-tools'&&item.toolReview?medicalToolQuizReview(item):`<p>${htmlSafe(item.prompt)}<br><small>${htmlSafe(item.reading||'')}</small></p>${item.context?`<p>${htmlSafe(item.context)}</p>`:''}<p>Jawabanmu: ${htmlSafe(item.selected>=0?item.choices[item.selected]:'Waktu habis')}<br><b>Jawaban: ${htmlSafe(item.choices[item.answer])}</b></p>${item.example?`<p>${htmlSafe(item.example)}<br><small>${htmlSafe(item.exampleReading||'')}</small><br>${htmlSafe(item.exampleMeaning||'')}</p>`:''}<p>${htmlSafe(item.explanation)}</p>`}</details>`).join('');

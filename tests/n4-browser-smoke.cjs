@@ -67,16 +67,18 @@ const {chromium}=playwright,base=path.resolve(__dirname,'..'),fonts=process.env.
  await page.evaluate(()=>{window.__unitAudio=[];Object.defineProperty(speechSynthesis,'speak',{configurable:true,value:u=>window.__unitAudio.push(u.text)});Object.defineProperty(speechSynthesis,'cancel',{configurable:true,value:()=>{}})});
  const testedWidths=[320,390,720,1280,1440];
  const fits=()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth&&[...document.querySelectorAll('section[aria-label^="Unit "] .study-row-copy,.question,.choice-text')].every(el=>el.scrollWidth<=el.clientWidth+2));
- async function auditUnit(id,labels,count,misses){
+ async function auditUnit(id,labels,count,misses,taskCount=3){
   const region=page.getByRole('region',{name:'Unit '+id,exact:true});
   const button=mode=>region.getByRole('button',{name:labels[mode]});
   for(const width of testedWidths){
    await page.setViewportSize({width,height:844});await page.evaluate(()=>openLevel('N4'));assert(await fits(),id+' menu '+width);
-   await button('cards').click();assert.equal(await page.evaluate(()=>TENKA_CORE.state.cards.length),count);await page.locator('.study-session-head .back').click();
+   if(count){
+    await button('cards').click();assert.equal(await page.evaluate(()=>TENKA_CORE.state.cards.length),count);await page.locator('.study-session-head .back').click();
+   }else{assert.equal(await region.getByRole('button').count(),2,id+' comprehension only');}
   }
   const result={widths:testedWidths,readingTasks:0,listeningTasks:0,hiddenTranscript:true,kanaReplay:true,translatedReview:true};
   for(const mode of ['reading','listening']){
-   await button(mode).click();const size=await page.evaluate(()=>TENKA_CORE.state.quiz.items.length);assert.equal(size,3);
+   await button(mode).click();const size=await page.evaluate(()=>TENKA_CORE.state.quiz.items.length);assert.equal(size,taskCount);
    for(let i=0;i<size;i++){
     const item=await page.evaluate(i=>TENKA_CORE.state.quiz.items[i],i);assert(item.sourceId.startsWith(id+'/'+mode+'/'));
     if(mode==='listening'){
@@ -120,6 +122,16 @@ const {chromium}=playwright,base=path.resolve(__dirname,'..'),fonts=process.env.
  const schoolResult=await auditUnit('pengumuman-sekolah',{cards:/Pelajari kanji pengumuman sekolah/,reading:/Baca papan pengumuman/,listening:/Simak petunjuk guru/},14,{reading:1,listening:0});
  schoolResult.kanjiCardsChecked=await auditKanjiDeck('school-notices',/Pelajari kanji pengumuman sekolah/,10);
  const visitorResult=await auditUnit('menerima-tamu',{cards:/Pelajari kosakata menerima tamu/,reading:/Baca petunjuk kunjungan/,listening:/Simak percakapan penerima tamu/},15,{reading:0,listening:2});
+ const diagnosticId='cek-lintas-topik-1';
+ const diagnosticResult=await auditUnit(diagnosticId,{reading:/Coba lima bacaan/,listening:/Coba lima soal menyimak/},0,{reading:2,listening:1},5);
+ // A better second reading score must not replace the first score or alter listening.
+ const diagnosticMenu=page.getByRole('region',{name:'Unit '+diagnosticId,exact:true});
+ await diagnosticMenu.getByRole('button',{name:/Coba lima bacaan/}).click();
+ for(let i=0;i<5;i++){
+  const key=await page.evaluate(i=>TENKA_CORE.state.quiz.items[i].answer,i);
+  await page.locator('#choice-'+key).click();await page.waitForFunction(i=>TENKA_CORE.state.quiz.i===i+1,i);
+ }
+ await page.getByRole('button',{name:'Selesai',exact:true}).click();
 
  await page.reload();await page.waitForFunction(()=>window.TENKA_READY);await page.evaluate(()=>openLevel('N4'));
  for(const [id,scores]of [['dapur',[67,67]],['jadwal-kelas',[100,33]],['taman',[33,100]],['transportasi',[67,100]],['loket-warga',[67,33]],['pindah-rumah',[100,67]],['rapat-penyambutan',[33,67]],['pengumuman-sekolah',[67,100]],['menerima-tamu',[100,33]]]){
@@ -128,8 +140,14 @@ const {chromium}=playwright,base=path.resolve(__dirname,'..'),fonts=process.env.
  }
  assert(await page.evaluate(()=>TENKA_N4_SCHOOL.kanji.every(id=>TENKA_CORE.state.progress.reviews[id])),'school kanji reviews survive reload');
  assert(await page.evaluate(()=>TENKA_N4_TRANSIT.kanji.every(id=>TENKA_CORE.state.progress.reviews[id])),'all transit kanji reviews survive reload');
+ assert((await diagnosticMenu.getByRole('button',{name:/Coba lima bacaan/}).innerText()).includes('2 sesi selesai · pertama 60% · terbaik 100%'));
+ assert((await diagnosticMenu.getByRole('button',{name:/Coba lima soal menyimak/}).innerText()).includes('1 sesi selesai · pertama 80% · terbaik 80%'));
+ diagnosticResult.scoresAfterReload=await page.evaluate(id=>Object.fromEntries(['reading','listening'].map(mode=>{
+  const key='N4-'+id+'-'+mode,p=TENKA_CORE.state.progress;
+  return [mode,{first:p.diagnosticFirst[key],best:p.best[key],completed:p.quizRuns[key]}];
+ })),diagnosticId);
  unitResult.separateScoresAfterReload=classPlanResult.separateScoresAfterReload=parkResult.separateScoresAfterReload=transitResult.separateScoresAfterReload=counterResult.separateScoresAfterReload=movingResult.separateScoresAfterReload=meetingResult.separateScoresAfterReload=schoolResult.separateScoresAfterReload=visitorResult.separateScoresAfterReload=true;
  assert.equal(errors.length,0,errors.join('\n'));const loaded=require('./helpers/load-content')(),names=['index.html','styles.css','app-v2.js',...loaded.files],sourceHashes=Object.fromEntries([...new Set(names)].map(name=>[name,crypto.createHash('sha256').update(fs.readFileSync(path.join(base,name))).digest('hex')]));
- const report={browser:'Chromium',font:fonts?'Noto Sans JP':'system font',scope:'Current N4 grammar and installed vocabulary; full N4 curriculum remains OPEN',errors,results,vocabularyResults,unitResult,classPlanResult,parkResult,transitResult,counterResult,movingResult,meetingResult,schoolResult,visitorResult,flows:{richGrammarCards:true,levelIsolatedQuiz:true,timeoutWrongCorrect:true,translatedResultReview:true,finiteExit:true,legacyAndNewProgressReload:true,vocabularyCardsAndExtraExamples:true,vocabularyKanaSpeech:true,vocabularySrsReload:true,writtenLexicalContext:true,listeningHiddenTargetAndKanaReplay:true,lexicalTimeoutWrongCorrectReview:true,lexicalFiniteExitAndProgressReload:true},sourceHashes};fs.writeFileSync(path.join(out,'n4-ui-audit.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({viewports:results.map(r=>r.width),grammarCards:results[0].grammarCardsChecked,vocabularyCards:vocabularyResults[0].vocabularyCardsChecked,errors}));
+ const report={browser:'Chromium',font:fonts?'Noto Sans JP':'system font',scope:'Current N4 grammar and installed vocabulary; full N4 curriculum remains OPEN',errors,results,vocabularyResults,unitResult,classPlanResult,parkResult,transitResult,counterResult,movingResult,meetingResult,schoolResult,visitorResult,diagnosticResult,flows:{richGrammarCards:true,levelIsolatedQuiz:true,timeoutWrongCorrect:true,translatedResultReview:true,finiteExit:true,legacyAndNewProgressReload:true,vocabularyCardsAndExtraExamples:true,vocabularyKanaSpeech:true,vocabularySrsReload:true,writtenLexicalContext:true,listeningHiddenTargetAndKanaReplay:true,lexicalTimeoutWrongCorrectReview:true,lexicalFiniteExitAndProgressReload:true},sourceHashes};fs.writeFileSync(path.join(out,'n4-ui-audit.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({viewports:results.map(r=>r.width),grammarCards:results[0].grammarCardsChecked,vocabularyCards:vocabularyResults[0].vocabularyCardsChecked,errors}));
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
