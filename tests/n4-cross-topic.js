@@ -11,9 +11,12 @@ module.exports = function crossTopic() {
   };
   const first = boot({storedProgress:old}), c = first.context, u = c.TENKA_N4_CROSS_TOPIC;
   const guides = Object.values(c).filter(o=>o!==u && Array.isArray(o?.reading) && Array.isArray(o.listening));
-  assert.equal(guides.length,9);
+  // The fixed diagnostic samples the original nine units. Keep comparing it against later material, too.
+  const sourceIds = ['dapur','jadwal-kelas','taman','transportasi','loket-warga','pindah-rumah','rapat-penyambutan','pengumuman-sekolah','menerima-tamu'];
+  const original = sourceIds.map(id=>guides.find(g=>g.id===id));
+  assert(original.every(Boolean)); assert.equal(original.flatMap(g=>[...g.reading,...g.listening]).length,54);
   const prior = guides.flatMap(g=>[...g.reading,...g.listening]), fresh=[...u.reading,...u.listening];
-  assert.equal(prior.length,54); assert.equal(u.reading.length,5); assert.equal(u.listening.length,5);
+  assert.equal(u.reading.length,5); assert.equal(u.listening.length,5);
   for(const field of ['id','jp','kana','idn','question']) {
     assert.equal(new Set(fresh.map(p=>p[field])).size,10,field);
     for(const p of fresh) assert(!prior.some(old=>old[field]===p[field]),'repeated '+field+': '+p.id);
@@ -22,7 +25,7 @@ module.exports = function crossTopic() {
     assert.equal(new Set([p.correct,...p.wrong]).size,4);
     for(const k of ['title','jp','kana','idn','question','correct','why'])assert(p[k].trim().length>0,k);
     assert(!/[\p{Script=Han}0-9]/u.test(p.kana),p.id+' kana');
-    assert(guides.some(g=>g.id===p.revisit),p.id+' study target');
+    assert(original.some(g=>g.id===p.revisit),p.id+' study target');
   }
 
   // Recover the latest feasible departure from the Japanese timetable, not the authored key.

@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "228 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "239 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -5658,6 +5658,292 @@
         "translated-result-review",
         "guided-visitor-flashcards"
       ]
+    },
+    {
+      "cardId": "n4-v-229",
+      "term": "花見",
+      "role": "introduced",
+      "scope": "花見をする atau 花見に行く menyebut kegiatan menikmati bunga. Bekal atau piknik boleh menyertainya, tetapi bukan syarat. 見物 lebih luas: yang dilihat bisa juga pawai atau bangunan.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "花見",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "花見",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-hanami-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-230",
+      "term": "見物",
+      "role": "introduced",
+      "scope": "祭りを見物する berarti menonton festival. Dibanding 見る, 見物する menyoroti kegiatan datang untuk melihat-lihat. 花見 secara khusus bertujuan menikmati bunga.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "見物",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "見物",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-hanami-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-231",
+      "term": "踏む",
+      "role": "introduced",
+      "scope": "Yang diinjak memakai を: 根を踏む. 足を踏まれた adalah bentuk pasif dari sisi orang yang kakinya terinjak; orang itu bukan pelaku yang menginjak.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "踏む",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "踏む",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-hanami-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-232",
+      "term": "込む",
+      "role": "introduced",
+      "scope": "Untuk tempat atau jalan yang padat, こむ juga ditulis 混む. 出口が混んでいる menyatakan keadaan pintu keluar yang sesak. にぎやか menyebut suasana meriah, meski tempatnya tidak sesak.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "込む",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "込む",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-hanami-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-233",
+      "term": "急ぐ",
+      "role": "introduced",
+      "scope": "急いで来てください meminta orang datang bergegas. 急に雨が降った berarti hujan turun tiba-tiba; 急に tidak menyatakan seseorang buru-buru.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "急ぐ",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "急ぐ",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-hanami-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-234",
+      "term": "放送",
+      "role": "introduced",
+      "scope": "放送を聞く berarti mendengarkan siaran atau pengumuman. 放送する menyebarkannya lewat sarana seperti radio atau pengeras suara. Pesan pribadi ke seorang teman bisa disampaikan tanpa 放送.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "放送",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N3",
+          "topic": "放送",
+          "url": "https://bunpro.jp/vocabs/%E6%94%BE%E9%80%81?deck_id=2118"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-hanami-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-235",
+      "term": "降り出す",
+      "role": "introduced",
+      "scope": "雨が降り出す menandai awal hujan. 雨が降っている hanya menyebut hujan sedang turun. Kanji 降 pada kata ini dibaca ふ, bukan お seperti dalam バスを降りる.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "降り出す",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "降り出す",
+          "url": "https://bunpro.jp/vocabs/%E9%99%8D%E3%82%8A%E5%87%BA%E3%81%99?deck_id=19"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-hanami-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-236",
+      "term": "乾く",
+      "role": "introduced",
+      "scope": "シャツが乾く: kemejanya menjadi kering. シャツを乾かす: seseorang mengeringkannya. Untuk tenggorokan yang terasa haus, tulisan yang dipakai ialah のどが渇く.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "乾く",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "乾く",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-hanami-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-237",
+      "term": "飾る",
+      "role": "introduced",
+      "scope": "入口に花を飾る menyebut benda yang dipajang dengan を dan tempatnya dengan に. 部屋を星で飾る justru menandai ruangan yang dihias dengan を dan hiasannya dengan で.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "飾る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "飾る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-hanami-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-238",
+      "term": "光る",
+      "role": "introduced",
+      "scope": "Benda yang bersinar atau memantulkan cahaya memakai が: 水が光る. Bedakan dari 電気をつける, tindakan seseorang menyalakan lampu.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "光る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "光る",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-hanami-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-239",
+      "term": "暮れる",
+      "role": "introduced",
+      "scope": "日が暮れる berarti siang berakhir dan hari menjadi gelap. Bunyinya sama dengan くれる dalam 友だちが本をくれる (teman memberi saya buku); perhatikan subjek dan konteks.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "暮れる",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "bunpro",
+          "level": "usage only",
+          "topic": "日が暮れる",
+          "url": "https://bunpro.jp/ja/vocabs/%E6%97%A5%E3%81%8C%E6%9A%AE%E3%82%8C%E3%82%8B"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-hanami-flashcards"
+      ]
     }
   ],
   "remainingWork": [
@@ -6459,6 +6745,128 @@
         "pilihan-minum"
       ],
       "dispositions": "Eleven open rows in the requests/replies group; 34 remain in the wider 1–85 snapshot. Fixed N5 expressions ください, いただきます and どういたしまして keep their own IDs. These are standalone word targets, not new grammar targets. JLPT Sensei supplies the row numbers, JapaneseTest4You or Bunpro supplies the second lexical reference, and the Agency for Cultural Affairs describes usage, not JLPT membership."
+    },
+    {
+      "unitId": "hanami-senja",
+      "stage": "10A-79",
+      "objective": "Follow a cherry-blossom festival from afternoon to dusk: protect roots, time a photograph, find the return bus, adjust to rain, reclaim a lost bag and pack dry decorations.",
+      "sourcePages": [
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/",
+        "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+        "https://bunpro.jp/vocabs/%E6%94%BE%E9%80%81?deck_id=2118",
+        "https://bunpro.jp/vocabs/%E9%99%8D%E3%82%8A%E5%87%BA%E3%81%99?deck_id=19",
+        "https://bunpro.jp/ja/vocabs/%E6%97%A5%E3%81%8C%E6%9A%AE%E3%82%8C%E3%82%8B"
+      ],
+      "sourceWindow": "n4-early-verbs.json",
+      "reviewedRows": [
+        {
+          "row": 28,
+          "term": "花見",
+          "reading": "はなみ",
+          "cardId": "n4-v-229"
+        },
+        {
+          "row": 66,
+          "term": "見物",
+          "reading": "けんぶつ",
+          "cardId": "n4-v-230"
+        },
+        {
+          "row": 19,
+          "term": "踏む",
+          "reading": "ふむ",
+          "cardId": "n4-v-231"
+        },
+        {
+          "row": 72,
+          "term": "込む",
+          "reading": "こむ",
+          "cardId": "n4-v-232"
+        },
+        {
+          "row": 46,
+          "term": "急ぐ",
+          "reading": "いそぐ",
+          "cardId": "n4-v-233"
+        },
+        {
+          "row": 41,
+          "term": "放送",
+          "reading": "ほうそう",
+          "cardId": "n4-v-234"
+        },
+        {
+          "row": 20,
+          "term": "降り出す",
+          "reading": "ふりだす",
+          "cardId": "n4-v-235"
+        },
+        {
+          "row": 59,
+          "term": "乾く",
+          "reading": "かわく",
+          "cardId": "n4-v-236"
+        },
+        {
+          "row": 62,
+          "term": "飾る",
+          "reading": "かざる",
+          "cardId": "n4-v-237"
+        },
+        {
+          "row": 34,
+          "term": "光る",
+          "reading": "ひかる",
+          "cardId": "n4-v-238"
+        },
+        {
+          "row": 79,
+          "term": "暮れる",
+          "reading": "くれる",
+          "cardId": "n4-v-239"
+        }
+      ],
+      "reused": [
+        "n4-v-40",
+        "n4-v-01",
+        "n4-v-104"
+      ],
+      "remainingEarlyRows": [
+        5,
+        9,
+        12,
+        16,
+        17,
+        21,
+        22,
+        23,
+        24,
+        35,
+        37,
+        39,
+        42,
+        44,
+        45,
+        54,
+        58,
+        63,
+        67,
+        80,
+        81,
+        82,
+        85
+      ],
+      "reading": [
+        "akar-sakura",
+        "lampu-gerbang",
+        "tiket-pulang"
+      ],
+      "listening": [
+        "bekal-hujan",
+        "tas-kuning",
+        "bunga-kertas"
+      ],
+      "dispositions": "Eleven of the twelve still-open movement/activity rows now have standalone cards. Row 82 急行 remains open: the publisher row glosses hurrying to a destination, while the train-service noun needs a transport contrast. The 放送 entry records the N4/N3 difference between publishers. 日が暮れる corroborates the dusk sense only. The existing N5 giving verb くれる keeps its ID; do not mix the homophones as answer options."
     }
   ],
   "referenceWindows": [
