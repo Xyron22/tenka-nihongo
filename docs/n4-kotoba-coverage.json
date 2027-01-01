@@ -1,9 +1,9 @@
 {
   "status": "OPEN",
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "officialJlptInventory": false,
   "fullReferenceReconciliation": false,
-  "scope": "239 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
+  "scope": "247 installed vocabulary cards, including legacy cards and reviewed sense/application cards. The two captured grammar-library inventories are reconciled, but full independent N4 vocabulary inventory reconciliation and wider exercise coverage remain OPEN.",
   "sourcePolicy": "Publisher level/topic mappings and meaning verification only. TENKA examples, Indonesian notes and practice wording are original. Grammar-library lexical rows are not a complete vocabulary inventory.",
   "entries": [
     {
@@ -5944,6 +5944,214 @@
         "translated-result-review",
         "guided-hanami-flashcards"
       ]
+    },
+    {
+      "cardId": "n4-v-240",
+      "term": "競争",
+      "role": "introduced",
+      "scope": "相手と競争する: bersaing dengan seseorang. 競争 bisa mengenai kecepatan, jumlah, atau penjualan. 試合 menyebut pertandingan tertentu, sedangkan 競争 juga bisa berlangsung tanpa satu pertandingan resmi.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "競争",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "競争",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-sports-day-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-241",
+      "term": "勝つ",
+      "role": "introduced",
+      "scope": "Dalam 兄に勝つ, 兄 adalah lawan yang dikalahkan. Dalam 試合に勝つ, 試合 adalah pertandingan yang dimenangi. Bentuk lampau 勝った dibaca かった; perhatikan konteks karena 買った juga berbunyi かった.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "勝つ",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "勝つ",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-sports-day-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-242",
+      "term": "負ける",
+      "role": "introduced",
+      "scope": "赤組が白組に負けた: yang kalah adalah 赤組, bukan 白組. Jika sudut pandangnya dibalik, 白組が赤組に勝った menyatakan hasil yang sama.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "負ける",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "負ける",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-sports-day-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-243",
+      "term": "増える",
+      "role": "introduced",
+      "scope": "人が増える menyatakan jumlah orang bertambah. 参加者が十人増えた berarti bertambah sepuluh orang; 十人に増えた berarti jumlah akhirnya sepuluh. 増やす dipakai bila seseorang menambah jumlahnya.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "増える",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "増える",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-sports-day-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-244",
+      "term": "褒める",
+      "role": "introduced",
+      "scope": "先生が選手を褒めた: guru memuji atlet. 選手が先生に褒められた menceritakan hal yang sama dari sisi atlet. Orang yang dipuji belum tentu menang.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "褒める",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "japanesetest4you",
+          "level": "N4",
+          "topic": "褒める",
+          "url": "https://japanesetest4you.com/jlpt-n4-vocabulary-list/"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-sports-day-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-245",
+      "term": "祈る",
+      "role": "introduced",
+      "scope": "勝利を祈る mengungkapkan harapan untuk menang. 勝った melaporkan hasil yang sudah terjadi. Dari ～ようにと祈った saja, hasil akhirnya belum bisa diketahui.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "祈る",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "祈る",
+          "url": "https://bunpro.jp/vocabs/%E7%A5%88%E3%82%8B?deck_id=45"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-sports-day-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-246",
+      "term": "怪我",
+      "role": "introduced",
+      "scope": "Sering ditulis けが. けがをする berarti mengalami cedera; 足をけがする menyebut bagian yang cedera. 痛い menyatakan rasa sakit, sedangkan けが menyebut cederanya.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "怪我",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "怪我",
+          "url": "https://bunpro.jp/vocabs/%E6%80%AA%E6%88%91?deck_id=383"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-sports-day-flashcards"
+      ]
+    },
+    {
+      "cardId": "n4-v-247",
+      "term": "喧嘩",
+      "role": "introduced",
+      "scope": "Sering ditulis けんか. 友だちとけんかする berarti bertengkar dengan teman; bisa hanya adu mulut. Berkompetisi dengan tertib adalah 競争する, tidak otomatis けんかする.",
+      "referenceMatches": [
+        {
+          "source": "jlptsensei",
+          "level": "N4",
+          "topic": "喧嘩",
+          "url": "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/"
+        },
+        {
+          "source": "bunpro",
+          "level": "N4",
+          "topic": "喧嘩",
+          "url": "https://bunpro.jp/vocabs/%E5%96%A7%E5%98%A9?deck_id=4144"
+        }
+      ],
+      "practice": [
+        "written-meaning-with-context",
+        "kana-word-plus-example-listening",
+        "translated-result-review",
+        "guided-sports-day-flashcards"
+      ]
     }
   ],
   "remainingWork": [
@@ -6867,6 +7075,102 @@
         "bunga-kertas"
       ],
       "dispositions": "Eleven of the twelve still-open movement/activity rows now have standalone cards. Row 82 急行 remains open: the publisher row glosses hurrying to a destination, while the train-service noun needs a transport contrast. The 放送 entry records the N4/N3 difference between publishers. 日が暮れる corroborates the dusk sense only. The existing N5 giving verb くれる keeps its ID; do not mix the homophones as answer options."
+    },
+    {
+      "unitId": "hasil-lomba",
+      "stage": "10A-80",
+      "objective": "Read team totals and wave times, distinguish a wish from a result, and understand changes of role, praise and a disagreement at a school sports day.",
+      "sourcePages": [
+        "https://jlptsensei.com/jlpt-n4-verbs-vocabulary-list/",
+        "https://japanesetest4you.com/jlpt-n4-vocabulary-list/",
+        "https://bunpro.jp/vocabs/%E7%A5%88%E3%82%8B?deck_id=45",
+        "https://bunpro.jp/vocabs/%E6%80%AA%E6%88%91?deck_id=383",
+        "https://bunpro.jp/vocabs/%E5%96%A7%E5%98%A9?deck_id=4144"
+      ],
+      "sourceWindow": "n4-early-verbs.json",
+      "reviewedRows": [
+        {
+          "row": 81,
+          "term": "競争",
+          "reading": "きょうそう",
+          "cardId": "n4-v-240"
+        },
+        {
+          "row": 58,
+          "term": "勝つ",
+          "reading": "かつ",
+          "cardId": "n4-v-241"
+        },
+        {
+          "row": 85,
+          "term": "負ける",
+          "reading": "まける",
+          "cardId": "n4-v-242"
+        },
+        {
+          "row": 17,
+          "term": "増える",
+          "reading": "ふえる",
+          "cardId": "n4-v-243"
+        },
+        {
+          "row": 39,
+          "term": "褒める",
+          "reading": "ほめる",
+          "cardId": "n4-v-244"
+        },
+        {
+          "row": 45,
+          "term": "祈る",
+          "reading": "いのる",
+          "cardId": "n4-v-245"
+        },
+        {
+          "row": 63,
+          "term": "怪我",
+          "reading": "けが",
+          "cardId": "n4-v-246"
+        },
+        {
+          "row": 67,
+          "term": "喧嘩",
+          "reading": "けんか",
+          "cardId": "n4-v-247"
+        }
+      ],
+      "reused": [
+        "n4-v-132",
+        "n4-v-201",
+        "n4-v-234"
+      ],
+      "remainingEarlyRows": [
+        5,
+        9,
+        12,
+        16,
+        21,
+        22,
+        23,
+        24,
+        35,
+        37,
+        42,
+        44,
+        54,
+        80,
+        82
+      ],
+      "reading": [
+        "papan-poin",
+        "giliran-start",
+        "pesan-sebelum-lomba"
+      ],
+      "listening": [
+        "tugas-garis-akhir",
+        "pujian-pelatih",
+        "dua-pencatat"
+      ],
+      "dispositions": "Eight previously open rows are now specific teaching targets. 競争 is competition, not necessarily a single 試合; in patterns such as 白組に負けた, に marks the opponent; it does not mark the losing team. The injury card teaches けが as language for a role change. 祈る and 褒める do not establish who won. Entries without a natural role in the notices and conversations remain open."
     }
   ],
   "referenceWindows": [
