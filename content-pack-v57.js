@@ -1,0 +1,120 @@
+// Stage 10A-77: greeting visitors, following requests and identifying who does what.
+(() => {
+  'use strict';
+  const level = window.TENKA_DATA?.jlpt?.N4;
+  if (!level) return;
+
+  function word(n, term, reading, meaning, a, b, note, quizAvoid = []) {
+    return {id:'n4-v-'+n, term, reading, meaning, category:'Menerima tamu',
+      example:a[0], exampleReading:a[1], exampleMeaning:a[2],
+      extraExample:b[0], extraExampleReading:b[1], extraExampleMeaning:b[2], note, quizAvoid};
+  }
+  const cards = [
+    word(218, '挨拶', 'あいさつ', 'salam atau sapaan saat bertemu atau berpisah',
+      ['入口でお客様に挨拶をして、自分の名前を伝えました。','いりぐち で おきゃくさま に あいさつ を して、じぶん の なまえ を つたえました。','Di pintu masuk saya menyapa tamu, lalu memperkenalkan diri.'],
+      ['帰るときも、受付の人に挨拶しましょう。','かえる とき も、うけつけ の ひと に あいさつ しましょう。','Saat pulang pun, mari berpamitan kepada petugas penerima tamu.'],
+      'Pola: orang yang disapa + に挨拶する. Kata ini menyebut tindakan menyapa atau berpamitan; ucapan yang dipilih bergantung pada situasi.'),
+    word(219, 'チェック', 'ちぇっく', 'pengecekan untuk memastikan sesuatu sudah benar',
+      ['見学の前日に、予約の人数をチェックします。','けんがく の ぜんじつ に、よやく の にんずう を ちぇっく します。','Sehari sebelum kunjungan, kami mengecek jumlah orang yang terdaftar.'],
+      ['名札を渡す前に、名前に間違いがないかチェックしました。','なふだ を わたす まえ に、なまえ に まちがい が ない か ちぇっく しました。','Sebelum menyerahkan tanda nama, saya memeriksa apakah namanya sudah benar.'],
+      '人数をチェックする berarti mengecek jumlah peserta. Kata yang sama dalam チェックのシャツ berarti motif kotak-kotak; itu bukan arti yang dimaksud di meja penerima tamu.', ['n4-v-136']),
+    word(220, 'ご覧になる', 'ごらんになる', 'melihat (menghormati orang yang melihat)',
+      ['先生は入口の地図をご覧になりました。','せんせい は いりぐち の ちず を ごらん に なりました。','Guru sudah melihat peta di pintu masuk.'],
+      ['どうぞ奥の部屋もご覧ください。','どうぞ おく の へや も ごらん ください。','Silakan lihat juga ruang di bagian dalam.'],
+      'Yang melihat adalah tamu, guru, atau orang lain yang dihormati. ご覧ください mengundang orang itu untuk melihat. Kalau saya yang melihat undangan tamu, saya memakai 拝見します.', ['n4-v-221','n5-v-06','n4-v-16']),
+    word(221, '拝見', 'はいけん', 'melihat atau membaca dengan merendahkan diri',
+      ['お送りくださったメールを拝見しました。','おおくり くださった めーる を はいけん しました。','Saya sudah membaca surel yang Anda kirimkan.'],
+      ['招待状を拝見してもよろしいですか。','しょうたいじょう を はいけん しても よろしい です か。','Bolehkah saya melihat surat undangan Anda?'],
+      'Dengan 拝見する, saya atau pihak saya yang melihat; rasa hormat ditujukan kepada orang yang terkait dengan apa yang dilihat. Untuk meminta tamu melihat sesuatu, katakan ご覧ください.', ['n5-v-06','n4-v-16']),
+    word(222, '下さる', 'くださる', 'memberi kepada saya atau pihak saya (menghormati pemberi)',
+      ['森先生が受付の私たちに地図をくださいました。','もりせんせい が うけつけ の わたしたち に ちず を くださいました。','Pak/Bu Mori memberi kami, para petugas penerima tamu, sebuah peta.'],
+      ['お客様がくださった絵はがきを、入口に飾りました。','おきゃくさま が くださった えはがき を、いりぐち に かざりました。','Kami memajang kartu pos bergambar yang diberikan tamu di pintu masuk.'],
+      'Pemberi + が + benda + をくださる. Bentuk sopannya くださいます, bentuk lampau sopannya くださいました. Bedakan pernyataan tentang pemberian ini dari permintaan 地図をください.', ['n5-v-19-verbs-b-024','n5-v-19-verbs-b-023','n5-v-21-greetings-013','n4-v-223','n4-v-125']),
+    word(223, '頂く', 'いただく', 'menerima sesuatu dari orang yang dihormati',
+      ['校長先生から見学会の招待状をいただきました。','こうちょうせんせい から けんがくかい の しょうたいじょう を いただきました。','Saya menerima undangan untuk acara kunjungan dari kepala sekolah.'],
+      ['この案内を一枚いただいてもいいですか。','この あんない を いちまい いただいても いい です か。','Bolehkah saya meminta satu lembar panduan ini?'],
+      '私が先生から地図をいただく dan 先生が私に地図をくださる menggambarkan pemberian yang sama dari dua sudut. Pada kalimat pertama, 私 yang menerima. Ungkapan いただきます sebelum makan punya fungsi tersendiri.', ['n5-v-19-verbs-b-025','n5-v-21-greetings-019','n4-v-88']),
+    word(224, '遠慮', 'えんりょ', 'menahan diri karena pertimbangan terhadap orang lain',
+      ['展示室での飲食はご遠慮ください。','てんじしつ で の いんしょく は ごえんりょ ください。','Mohon tidak makan atau minum di ruang pamer.'],
+      ['質問があれば、遠慮なく聞いてください。','しつもん が あれば、えんりょ なく きいて ください。','Kalau ada pertanyaan, silakan bertanya tanpa sungkan.'],
+      'ご遠慮ください meminta orang menahan diri dari tindakan yang disebut. 遠慮なく justru berarti “tanpa sungkan”. 遠慮します dapat dipakai untuk menolak tawaran dengan sopan.'),
+    word(225, '構う', 'かまう', 'merasa keberatan atau mempersoalkan sesuatu',
+      ['「ここに座っても構いませんか。」「ええ、どうぞ。」','「ここ に すわっても かまいません か。」「ええ、どうぞ。」','“Bolehkah saya duduk di sini?” “Ya, silakan.”'],
+      ['お返事は明日でも構いません。','おへんじ は あした でも かまいません。','Tidak masalah jika Anda baru memberi jawaban besok.'],
+      'Dalam pola ～ても構いません, bentuk negatif menyatakan bahwa tindakan itu tidak menjadi masalah. Jika ditambah か, pembicara menanyakan izin. Bedakan dari ご遠慮ください yang meminta agar tindakan itu dihindari.', ['n5-v-19-feelings-028','n5-v-21-greetings-014']),
+    word(226, '謝る', 'あやまる', 'meminta maaf kepada seseorang atas kesalahan',
+      ['集合の時間を間違えて伝えたので、お客様に謝りました。','しゅうごう の じかん を まちがえて つたえた ので、おきゃくさま に あやまりました。','Karena salah menyampaikan waktu berkumpul, saya meminta maaf kepada tamu.'],
+      ['弟は姉の絵を破ってしまい、すぐに謝りました。','おとうと は あね の え を やぶって しまい、すぐ に あやまりました。','Adik laki-laki saya langsung meminta maaf setelah menyobek gambar kakak perempuan saya.'],
+      'Orang yang dimintai maaf ditandai に. 謝る adalah tindakannya; 申し訳ありません adalah salah satu ucapan permintaan maaf yang bisa dipakai saat melakukannya.', ['n5-v-21-greetings-008','n5-v-21-greetings-009']),
+    word(227, '致す', 'いたす', 'melakukan sesuatu (cara formal untuk menyebut tindakan pihak sendiri)',
+      ['受付の準備は私がいたします。','うけつけ の じゅんび は わたし が いたします。','Saya yang akan menyiapkan keperluan penerimaan tamu.'],
+      ['時間が決まりましたら、こちらからご連絡いたします。','じかん が きまりましたら、こちら から ごれんらく いたします。','Setelah waktunya diputuskan, kami akan menghubungi Anda.'],
+      'いたします menyampaikan dengan hormat kepada lawan bicara apa yang saya atau pihak saya lakukan. Jangan gunakan bentuk ini untuk meninggikan tindakan tamu. Bentuk kana いたします sering dipakai dalam pesan.', ['n5-v-22-gaps-024','n5-v-19-verbs-b-047','n5-v-21-greetings-007']),
+    word(228, '参る', 'まいる', 'pergi atau datang (cara formal untuk menyebut perpindahan pihak sendiri)',
+      ['お迎えには、私が駅まで参ります。','おむかえ に は、わたし が えき まで まいります。','Saya sendiri yang akan pergi ke stasiun untuk menjemput.'],
+      ['先月、インドネシアから参りました。','せんげつ、いんどねしあ から まいりました。','Saya datang dari Indonesia bulan lalu.'],
+      '参ります menyatakan pergi atau datang dengan sopan kepada lawan bicara. 駅まで menyebut tujuan, インドネシアから menyebut asal. Untuk menghormati tamu yang datang, gunakan misalnya いらっしゃいます.', ['n5-v-05','n5-v-23','n4-v-109','n4-v-171','n4-v-152'])
+  ];
+  for (const card of cards) if (!level.vocab.some(x=>x.id===card.id)) level.vocab.push(card);
+
+  const task = (id,title,jp,kana,idn,question,correct,wrong,why) => ({id,title,jp,kana,idn,question,correct,wrong,why});
+  window.TENKA_N4_VISITORS = {
+    id:'menerima-tamu', title:'Menerima tamu di sekolah',
+    intro:'Pilih pintu masuk, pahami izin dan permintaan, lalu dengarkan siapa yang mengambil tugas saat rencana berubah.',
+    cardsLabel:'Pelajari kosakata menerima tamu', deckHint:'untuk menyambut tamu dan menanggapi permintaan',
+    readingLabel:'Baca petunjuk kunjungan', listeningLabel:'Simak percakapan penerima tamu',
+    vocab:[...cards.map(c=>c.id),'n4-v-46','n4-v-179','n4-v-194','n4-v-171'],
+    reading:[
+      task('pintu-pagi','Dua pintu untuk satu kunjungan',
+        '見学の受付：午前10時より前に着いた方は西口で、午前10時以降に着いた方は正面入口で受付をしてください。どちらの入口でも予約のメールを拝見します。スマートフォンの画面でも構いません。',
+        'けんがく の うけつけ：ごぜん じゅうじ より まえ に ついた かた は にしぐち で、ごぜん じゅうじ いこう に ついた かた は しょうめんいりぐち で うけつけ を して ください。どちら の いりぐち でも よやく の めーる を はいけん します。すまーとふぉん の がめん でも かまいません。',
+        'Pendaftaran kunjungan: jika tiba sebelum pukul 10 pagi, daftarlah di pintu barat. Jika tiba pukul 10 atau sesudahnya, daftarlah di pintu utama. Di kedua pintu, petugas akan melihat surel reservasi. Menunjukkannya di layar ponsel juga boleh.',
+        'Ayu tiba pukul 09.55 dan Budi tepat pukul 10.00. Di mana mereka mendaftar?',
+        'Ayu di pintu barat; Budi di pintu utama.',
+        ['Keduanya di pintu barat.','Ayu di pintu utama; Budi di pintu barat.','Keduanya di pintu utama.'],
+        'より前 tidak mencakup pukul 10. Sebaliknya, 10時以降 mencakup tepat pukul 10. Aturan tentang layar ponsel berlaku di kedua pintu.'),
+      task('izin-foto','Tulisan di ruang pamer',
+        '作品の横には作者の名札があります。作品の写真は撮っても構いませんが、名札が写る写真はご遠慮ください。作品も名札も動かさないでください。',
+        'さくひん の よこ に は さくしゃ の なふだ が あります。さくひん の しゃしん は とっても かまいません が、なふだ が うつる しゃしん は ごえんりょ ください。さくひん も なふだ も うごかさないで ください。',
+        'Di samping karya ada tanda nama pembuatnya. Karya boleh difoto, tetapi mohon jangan mengambil foto yang memuat tanda nama. Jangan memindahkan karya maupun tanda nama.',
+        'Bagaimana cara mengambil foto sesuai petunjuk?',
+        'Pilih sudut yang hanya memuat karya, tanpa memindahkan apa pun.',
+        ['Geser tanda nama keluar dari bingkai, lalu foto karyanya.','Foto karya beserta tanda nama, lalu hapus nama setelahnya.','Pindahkan karyanya ke meja kosong, lalu ambil foto.'],
+        '撮っても構いません mengizinkan memotret karya. Yang harus dihindari ialah foto yang sejak awal memuat tanda nama. Kalimat terakhir melarang memindahkan kedua benda itu.'),
+      task('hadiah-pinjaman','Catatan untuk petugas',
+        '森先生が赤い絵本を二冊くださいました。この二冊は子どもたちへのプレゼントです。青い絵本は今日だけ先生からお借りしたものです。夕方、先生にお返しします。',
+        'もりせんせい が あかい えほん を にさつ くださいました。この にさつ は こどもたち へ の ぷれぜんと です。あおい えほん は きょう だけ せんせい から おかり した もの です。ゆうがた、せんせい に おかえし します。',
+        'Pak/Bu Mori memberi kami dua buku bergambar berwarna merah sebagai hadiah untuk anak-anak. Buku biru hanya kami pinjam dari beliau untuk hari ini. Sore nanti buku itu akan kami kembalikan.',
+        'Seorang anak memilih buku biru sebagai hadiahnya. Apa yang sebaiknya dilakukan petugas?',
+        'Tawarkan buku merah; buku biru harus dikembalikan kepada Mori.',
+        ['Berikan buku biru; kedua buku merah harus dikembalikan.','Berikan buku biru sekarang dan minta Mori menggantinya nanti.','Simpan semua buku karena ketiganya harus dikembalikan.'],
+        'Pada 先生が～くださいました, guru yang memberi dua buku merah. 青い絵本 adalah benda yang dipinjam hanya untuk hari itu. Janji pengembalian berlaku untuk buku biru.')
+    ],
+    listening:[
+      task('dua-rombongan','Dua rombongan datang',
+        '「受付の林です。山田先生、駅までのお迎えはどうしましょうか。」「私が行くつもりでしたが、もう一組、お客様が学校に来るんです。」「では、駅へは私が参ります。先生はこちらでお待ちください。」「助かります。私は学校の入口で待ちます。」',
+        '「うけつけ の はやし です。やまだせんせい、えき まで の おむかえ は どう しましょう か。」「わたし が いく つもり でした が、もう ひとくみ、おきゃくさま が がっこう に くる んです。」「では、えき へ は わたし が まいります。せんせい は こちら で おまち ください。」「たすかります。わたし は がっこう の いりぐち で まちます。」',
+        '“Saya Hayashi dari bagian penerima tamu. Pak/Bu Yamada, bagaimana penjemputan di stasiun?” “Tadinya saya akan berangkat, tetapi ada satu rombongan lagi yang akan datang ke sekolah.” “Kalau begitu, saya yang ke stasiun. Bapak/Ibu tunggu di sini.” “Terima kasih, itu membantu. Saya akan menunggu di pintu masuk sekolah.”',
+        'Bagaimana tugas penjemputan akhirnya dibagi?',
+        'Hayashi menjemput di stasiun; Yamada menunggu di sekolah.',
+        ['Yamada menjemput di stasiun; Hayashi menunggu di sekolah.','Keduanya menunggu di stasiun untuk menyambut dua rombongan.','Hayashi dan Yamada menunggu bersama di sekolah.'],
+        '行くつもりでした menyatakan rencana awal Yamada. Hayashi kemudian mengatakan 私が参ります dan mengambil tugas ke stasiun. Yamada menutup dengan memastikan akan menunggu di pintu sekolah.'),
+      task('denah-kursi','Di meja penerima tamu',
+        '「招待状を拝見してもよろしいですか。」「はい、どうぞ。」「ありがとうございます。こちらの座席表をご覧ください。」「席は窓側で合っていますが、私の名前の字が違います。」「失礼いたしました。席はそのままで、お名前を直します。」',
+        '「しょうたいじょう を はいけん しても よろしい です か。」「はい、どうぞ。」「ありがとうございます。こちら の ざせきひょう を ごらん ください。」「せき は まどがわ で あって います が、わたし の なまえ の じ が ちがいます。」「しつれい いたしました。せき は そのまま で、おなまえ を なおします。」',
+        '“Bolehkah saya melihat undangan Anda?” “Ya, silakan.” “Terima kasih. Silakan lihat denah tempat duduk ini.” “Kursi di dekat jendela sudah benar, tetapi penulisan nama saya keliru.” “Mohon maaf. Posisi kursinya tetap; saya akan memperbaiki penulisan nama Anda.”',
+        'Siapa melihat dokumen yang mana, dan apa yang perlu diubah?',
+        'Petugas melihat undangan, tamu melihat denah kursi; hanya penulisan nama yang diperbaiki.',
+        ['Tamu melihat undangan, petugas melihat denah kursi; hanya penulisan nama yang diperbaiki.','Petugas melihat undangan, tamu melihat denah kursi; kursinya dipindah dari jendela.','Petugas melihat kedua dokumen; nama dan kursi tamu diganti.'],
+        '拝見してもよろしいですか adalah permintaan petugas agar ia sendiri boleh melihat undangan. ご覧ください justru mengundang tamu melihat denah kursi. 席はそのままで menegaskan bahwa tempat duduknya tetap.'),
+      task('pilihan-minum','Tawaran untuk tamu',
+        '「お茶をお持ちしましょうか。」「ありがとうございます。でも、お茶は遠慮します。」「お水もありますよ。」「それでは、お水を少しいただきます。」「冷たいお水でよろしいですか。」「冷たくない方がいいです。」',
+        '「おちゃ を おもち しましょう か。」「ありがとうございます。でも、おちゃ は えんりょ します。」「おみず も あります よ。」「それでは、おみず を すこし いただきます。」「つめたい おみず で よろしい です か。」「つめたくない ほう が いい です。」',
+        '“Boleh saya bawakan teh?” “Terima kasih, tapi untuk teh saya tidak usah.” “Air putih juga ada.” “Kalau begitu, saya minta sedikit air putih.” “Air dingin boleh?” “Saya lebih suka yang tidak dingin.”',
+        'Minuman mana yang sesuai dengan permintaan terakhir tamu?',
+        'Sedikit air putih yang tidak dingin.',
+        ['Sedikit air putih dingin.','Teh yang tidak dingin.','Tidak ada minuman karena semua tawaran ditolak.'],
+        '遠慮します hanya menolak teh. Tamu menerima tawaran air lewat お水を少しいただきます, lalu menambahkan bahwa ia lebih suka air yang tidak dingin.')
+    ]
+  };
+})();
